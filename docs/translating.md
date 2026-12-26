@@ -1,14 +1,16 @@
 # Translating your app
 
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
 Program and data: [`examples/i18n.cpp`](examples/i18n.cpp), [`examples/po/`](examples/po). Translations use standard
-**gettext** catalogues (`.po` source, `.mo` compiled). ![The i18n example in Spanish](examples/screenshots/i18n_es.png)
+**[gettext](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22gettext%22%20is%20on%20Linux%20when%20I%20develop%20programs%2C%20with%20a%20real-life%20analogy%20and%20the%20most%20basic%20example%20commands. "Explain it with Google's AI (AI Mode)")<!--[[gettext|gettext]]-->** [catalogues](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22translation%20catalogue%22%20is%20on%20Linux%20when%20I%20develop%20programs%2C%20with%20a%20real-life%20analogy%20and%20the%20most%20basic%20example%20commands. "Explain it with Google's AI (AI Mode)")<!--[[catalogue|catalogues]]--> (`.po` source, `.mo` compiled). ![The i18n example in Spanish](examples/screenshots/i18n_es.png)
 
 English is the source language: the `msgid` is the English text
 in your code, and a string without translation is shown as written.
 
 ## What is translated automatically
 
-The text you give to widget constructors and builders is translated when the widget is created:
+The text you give to [widget](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22widget%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget|widget]]--> constructors and builders is translated when the widget is created:
 `Label("Open")`, `Button("Cancel")`, `MenuItem("Copy")`, `SidebarItem("id", "Music")`, `Toggle("Wi-Fi")`,
 `Checkbox("…")`, `TextField("Placeholder")`, `FormRow("Title", …)`, tooltips, segment titles, window titles of
 stock dialogs… Literal English text needs **no marker** in the source.
@@ -28,7 +30,7 @@ Label(i18n::tr("Hello")).verbatim();         // already translated by tr()
 | `i18n::addDomain("myapp")` | add your catalogue (`myapp.mo`). Call it **before** creating widgets. `"pulsar-uikit"` (stock strings) is always present |
 | `i18n::tr("text")` | translate a string built in code |
 | `i18n::trc("context", "text")` | disambiguate identical English text (`"verb"`/`"noun"`) via `msgctxt` |
-| `i18n::ntr("%d file", "%d files", n)` | plural form for `n`; **you** substitute the number (`snprintf`) |
+| `i18n::ntr("%d file", "%d files", n)` | [plural](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22plural%22%20is%20in%20computing%2C%20with%20an%20everyday%20analogy%20and%20a%20very%20simple%20example. "Explain it with Google's AI (AI Mode)")<!--[[plural|plural]]--> form for `n`; **you** substitute the number (`snprintf`) |
 | `i18n::message("Delete {name}?", {{"name", n}})` | translate, then replace named placeholders |
 | `i18n::language()` | the language codes being tried, e.g. `es_ES`, `es` |
 

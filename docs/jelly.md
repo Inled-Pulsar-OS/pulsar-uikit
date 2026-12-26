@@ -1,18 +1,20 @@
 # Jelly: elastic controls
 
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
 Jelly is the gelatin-like response of the stock controls. A button squashes under the pointer and wobbles back when
 released, a switch knob swells and stretches while you drag it, a slider grows a glass capsule, the window's
-traffic lights stretch towards the pointer and spring back, popovers and the segmented control overshoot a little.
+traffic lights stretch towards the pointer and [spring](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22spring%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[spring|spring]]--> back, popovers and the segmented control overshoot a little.
 
 The effect was **designed by Angelo Mario Pavia** ([@Agnell02010](https://github.com/Agnell02010)) for the Pulsar OS
 GTK theme (`pulsaros-gtk-jelly`, a patched GTK 4 with anisotropic spring physics) and ported to uikit from his
-version of the toolkit. The spring constants in the stock widgets are his.
+version of the toolkit. The spring constants in the stock [widgets](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22widget%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget|widgets]]--> are his.
 
 ## It costs nothing at rest
 
 Jelly never runs a timer. A widget asks for a frame (`requestAnimationFrame()`) only while one of its springs is
 still moving and stops asking the moment it settles (the drag release is the loosest and rings for about 1.5 s;
-a click is over in a third of a second). An idle window renders nothing, with jelly on or off. Frames are asked one
+a click is over in a third of a second). An idle window renders nothing, with [jelly](https://www.google.com/search?udm=50&q=I%27m%20a%20beginner%20at%20GUI%20programming%20with%20C%2B%2B.%20What%20is%20%22jelly%22%20%28in%20a%20widget%20library%20such%20as%20uikit%29%20and%20what%20is%20it%20used%20for%3F%20Give%20me%20an%20everyday%20analogy%20and%20a%20minimal%20example. "Explain it with Google's AI (AI Mode)")<!--[[jelly|jelly]]--> on or off. Frames are asked one
 display refresh apart, so a 60 Hz panel gets one sample per presented frame.
 
 ## Switching it on and off

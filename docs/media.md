@@ -1,8 +1,10 @@
 # Media
 
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
 Program: [`examples/media_player.cpp`](examples/media_player.cpp) (video file as the first argument; click to pause).
 
-Link `uikit::media` for the FFmpeg-based player:
+Link `uikit::media` for the [FFmpeg](https://www.google.com/search?udm=50&q=I%27m%20a%20beginner%20using%20Linux%20%28Arch%20or%20Debian%29.%20Explain%20what%20%22FFmpeg%22%20is%2C%20what%20it%20is%20for%20when%20programming%20and%20how%20it%20is%20used%2C%20with%20an%20everyday%20analogy%20and%20a%20very%20simple%20example. "Explain it with Google's AI (AI Mode)")<!--[[ffmpeg|FFmpeg]]-->-based player:
 
 ```cmake
 target_link_libraries(myplayer PRIVATE uikit::uikit uikit::media)
@@ -19,9 +21,9 @@ themselves.
 
 ## `MediaPlayer`
 
-Demuxing, video decoding and audio decoding each run on their own thread; the UI thread asks every frame for "the
+Demuxing, video decoding and audio decoding each run on their own thread; the [UI thread](https://www.google.com/search?udm=50&q=I%27m%20a%20beginner%20at%20GUI%20programming%20with%20C%2B%2B.%20What%20is%20%22UI%20thread%22%20%28in%20a%20widget%20library%20such%20as%20uikit%29%20and%20what%20is%20it%20used%20for%3F%20Give%20me%20an%20everyday%20analogy%20and%20a%20minimal%20example. "Explain it with Google's AI (AI Mode)")<!--[[ui-thread|UI thread]]--> asks every frame for "the
 frame to show now". Audio is the master clock (wall clock for silent files). Hardware decoding (VA-API zero-copy
-through dma-buf, CUDA, Vulkan, VDPAU) is used when available; `UIKIT_HWDEC=auto|none|vaapi|cuda|vulkan|vdpau`
+through dma-buf, CUDA, [Vulkan](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22Vulkan%22%20is%20on%20the%20Linux%20desktop%20and%20in%20graphical%20applications%2C%20with%20an%20everyday%20analogy%20and%20no%20jargon. "Explain it with Google's AI (AI Mode)")<!--[[vulkan|Vulkan]]-->, VDPAU) is used when available; `UIKIT_HWDEC=auto|none|vaapi|cuda|vulkan|vdpau`
 overrides it.
 
 | Call | Meaning |
@@ -50,7 +52,7 @@ selects the YUV matrix and range). UI thread only. Use this directly if you deco
 ## `AudioOutput`
 
 `AudioOutput(sampleRate = 48000, channels = 2)` streams interleaved float PCM to the default playback device:
-`write(span<const float>)` (thread-safe), `queuedSeconds()`, `pause()/resume()`, `clear()`, `setVolume()`.
+`write(span<const float>)` ([thread-safe](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22thread%22%20is%20in%20computing%2C%20with%20an%20everyday%20analogy%20and%20a%20very%20simple%20example. "Explain it with Google's AI (AI Mode)")<!--[[thread|thread-safe]]-->), `queuedSeconds()`, `pause()/resume()`, `clear()`, `setVolume()`.
 `isOpen()` is false when no device could be opened.
 
 ## Testing without sound

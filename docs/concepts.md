@@ -1,8 +1,10 @@
 # Concepts
 
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
 ## The widget tree is retained
 
-A uikit window owns a **tree of widgets** (`uikit::Widget`). You build it once and keep it; there is no
+A uikit window owns a **tree of [widgets](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22widget%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget|widgets]]-->** (`uikit::Widget`). You build it once and keep it; there is no
 "render function" that runs on every change. When something changes you call a setter (`label.node()->setText(...)`) and the
 widget invalidates itself; the window re-measures and repaints in the next frame. An idle window costs nothing.
 
@@ -18,11 +20,11 @@ Each widget has two classes:
 | Class | Role |
 |---|---|
 | `LabelView`, `ButtonView`, `StackView`… (the **node**) | the real `Widget` subclass: state, layout, drawing, events. Held in a `std::shared_ptr`. |
-| `Label`, `Button`, `VStack`… (the **handle**) | a thin value type returned by the constructor. It shares ownership of the node and offers the fluent builder API (`.font(...)`, `.onClick(...)`, `.padding(...)`). |
+| `Label`, `Button`, `VStack`… (the **[handle](https://www.google.com/search?udm=50&q=I%27m%20a%20beginner%20at%20GUI%20programming%20with%20C%2B%2B.%20What%20is%20%22handle%22%20%28in%20a%20widget%20library%20such%20as%20uikit%29%20and%20what%20is%20it%20used%20for%3F%20Give%20me%20an%20everyday%20analogy%20and%20a%20minimal%20example. "Explain it with Google's AI (AI Mode)")<!--[[handle|handle]]-->**) | a thin value type returned by the constructor. It shares ownership of the node and offers the fluent builder API (`.font(...)`, `.onClick(...)`, `.padding(...)`). |
 
 * Use **handles** in application code. `node()` (or `->`) gives the node when you need a node method that the
   handle does not forward: `label.node()->setText("…")`, `toolbar.node()->children()`.
-* Handles are cheap to copy; capture them **by value** in callbacks (`[=]`, `[label]`). The node lives as long as
+* Handles are cheap to copy; capture them **by value** in [callbacks](https://www.google.com/search?udm=50&q=I%27m%20new%20to%20programming.%20What%20does%20%22callback%22%20mean%3F%20Explain%20it%20in%20plain%20words%2C%20with%20an%20analogy%20and%20a%20short%20example. "Explain it with Google's AI (AI Mode)")<!--[[callback|callbacks]]--> (`[=]`, `[label]`). The node lives as long as
   any handle or the tree holds it.
 * `uikit::Element` is the type containers accept as children. Every handle converts to it implicitly, so
   `VStack({Label("a"), Button("b")})` just works, and so does a `std::shared_ptr<Widget>`.
@@ -34,7 +36,7 @@ Do not capture the *window* or a handle in a callback that outlives it: windows 
 
 ## Threads
 
-Everything runs on the **UI thread** that called `App::run()`. Widgets and `Window` are not thread-safe.
+Everything runs on the **[UI thread](https://www.google.com/search?udm=50&q=I%27m%20a%20beginner%20at%20GUI%20programming%20with%20C%2B%2B.%20What%20is%20%22UI%20thread%22%20%28in%20a%20widget%20library%20such%20as%20uikit%29%20and%20what%20is%20it%20used%20for%3F%20Give%20me%20an%20everyday%20analogy%20and%20a%20minimal%20example. "Explain it with Google's AI (AI Mode)")<!--[[ui-thread|UI thread]]-->** that called `App::run()`. Widgets and `Window` are not [thread-safe](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22thread%22%20is%20in%20computing%2C%20with%20an%20everyday%20analogy%20and%20a%20very%20simple%20example. "Explain it with Google's AI (AI Mode)")<!--[[thread|thread-safe]]-->.
 From other threads use `App::post(fn)` to run `fn` on the UI thread at the next loop iteration; `App::after(seconds, fn)`
 schedules a call on the UI thread. Typical pattern for background work:
 
@@ -68,7 +70,7 @@ Literal English strings you pass to `Label`, `Button`, `MenuItem`, `SidebarItem`
    re-measure).
 3. If layout is dirty the tree is **measured** (`measure(available)` → wanted size) and **arranged**
    (`arrange(frame)`), see [layout](layout.md).
-4. The tree is **painted** (`draw(Painter&)`): background modifier, the widget, children, then `drawOverlay`
+4. The tree is **painted** (`draw(Painter&)`): background [modifier](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22modifier%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[modifier|modifier]]-->, the widget, children, then `drawOverlay`
    (focus rings).
 5. Widgets with running animations ask for the next frame; otherwise rendering stops.
 
@@ -88,4 +90,4 @@ Literal English strings you pass to `Label`, `Button`, `MenuItem`, `SidebarItem`
 | `popup.hpp` | `PopupView` for menus and popovers |
 | `glass.hpp`, `icon.hpp`, `settings.hpp`, `i18n.hpp` | glass mode, `Icon`, `Settings`, translation |
 | `audio.hpp`, `video.hpp`, `media_player.hpp` | media (the last one needs `uikit::media`) |
-| `app_icons.hpp`, `json.hpp` | application/themed icons, JSON reader |
+| `app_icons.hpp`, `json.hpp` | application/themed icons, [JSON](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22JSON%22%20is%20in%20computing%2C%20with%20an%20everyday%20analogy%20and%20a%20very%20simple%20example. "Explain it with Google's AI (AI Mode)")<!--[[json|JSON]]--> reader |

@@ -1,9 +1,11 @@
 # App identity
 
-Every app has one reverse-DNS **app id**, for example `es.example.Notes`. Choose a domain you control; Pulsar OS's own
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
+Every app has one [reverse-DNS](https://www.google.com/search?udm=50&q=I%27m%20new%20to%20programming.%20What%20does%20%22reverse-DNS%20naming%22%20mean%3F%20Explain%20it%20in%20plain%20words%2C%20with%20an%20analogy%20and%20a%20short%20example. "Explain it with Google's AI (AI Mode)")<!--[[reverse-dns|reverse-DNS]]--> **[app id](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22app%20id%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[app-id|app id]]-->**, for example `es.example.Notes`. Choose a domain you control; Pulsar OS's own
 apps use `es.inled.pulsar.*`. The id is used for:
 
-* the Wayland `app_id` / X11 class (`uikit::App(name, UIKIT_DESKTOP_ID)`), which is how the shell matches a window to its
+* the [Wayland](https://www.google.com/search?udm=50&q=I%27m%20not%20an%20expert%3A%20what%20is%20%22Wayland%22%20in%20the%20world%20of%20desktop%20applications%20and%20graphics%3F%20Tell%20me%20with%20a%20simple%20analogy. "Explain it with Google's AI (AI Mode)")<!--[[wayland|Wayland]]--> `app_id` / X11 class (`uikit::App(name, UIKIT_DESKTOP_ID)`), which is how the shell matches a window to its
   dock icon, task switcher entry and notifications;
 * the desktop entry `data/<id>.desktop`, which **must** carry `StartupWMClass=<id>`;
 * the icon `data/<id>.svg`, installed as `<id>` in the hicolor theme.
@@ -20,7 +22,7 @@ Signature: `uikit_app(<binary> ID <app id> SOURCES <files…> [NO_ICON] [DESKTOP
   `bin/`, `data/<id>.desktop` to `share/applications/` and `data/<id>.svg` to `share/icons/hicolor/scalable/apps/`.
 * `DESKTOP_FILE <name>` installs the entry under another file name (`notes.desktop`) so existing launcher pins keep
   working; the entry still needs `StartupWMClass=<id>`.
-* `ICON_NAME <name>` installs the SVG a second time under that icon name.
+* `ICON_NAME <name>` installs the [SVG](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22SVG%22%20is%20on%20the%20Linux%20desktop%20and%20in%20graphical%20applications%2C%20with%20an%20everyday%20analogy%20and%20no%20jargon. "Explain it with Google's AI (AI Mode)")<!--[[svg|SVG]]--> a second time under that icon name.
 * `NO_ICON` skips the icon install (the entry then names a theme icon, e.g. `Icon=accessories-calculator`).
 
 ## The `.desktop` file

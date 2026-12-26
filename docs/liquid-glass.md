@@ -1,7 +1,9 @@
 # Liquid Glass
 
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
 The glass look lives in the library, not in the apps. An app asks for a *material*; the theme decides how it is drawn
-(lens, blur, tint, rim light, shadow) and follows light/dark mode and `UIKIT_NO_TRANSPARENCY`.
+(lens, [blur](https://www.google.com/search?udm=50&q=I%27m%20not%20an%20expert%3A%20what%20is%20%22blur%22%20in%20the%20world%20of%20desktop%20applications%20and%20graphics%3F%20Tell%20me%20with%20a%20simple%20analogy. "Explain it with Google's AI (AI Mode)")<!--[[blur|blur]]-->, tint, rim light, shadow) and follows light/[dark mode](https://www.google.com/search?udm=50&q=I%27m%20not%20an%20expert%3A%20what%20is%20%22dark%20mode%22%20in%20the%20world%20of%20desktop%20applications%20and%20graphics%3F%20Tell%20me%20with%20a%20simple%20analogy. "Explain it with Google's AI (AI Mode)")<!--[[dark-mode|dark mode]]--> and `UIKIT_NO_TRANSPARENCY`.
 
 `enum class Material` (`uikit/theme.hpp`):
 
@@ -11,11 +13,11 @@ The glass look lives in the library, not in the apps. An app asks for a *materia
 | `Titlebar` | toolbar / title bar over scrolled content (continuous bar: no outline, no drop shadow) |
 | `Popover` | popovers, tooltips, sheets, alerts |
 | `Menu` | menus and submenus |
-| `Glass` | Regular Liquid Glass: cards, toolbar groups, `ButtonStyle::Glass` buttons. Tone-compressed so text stays legible |
+| `Glass` | Regular [Liquid Glass](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22Liquid%20Glass%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[liquid-glass|Liquid Glass]]-->: cards, toolbar groups, `ButtonStyle::Glass` buttons. Tone-compressed so text stays legible |
 | `GlassClear` | Clear variant: almost no blur, no tone compression, optional dimming layer. For photos and video |
 | `Knob` | small lens of clear glass over a track: toggle and slider knobs, the segmented-control selection |
 
-Stock widgets use these automatically (sidebar, toolbar groups, popovers, menus, tooltips, glass buttons, toggles,
+Stock [widgets](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22widget%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget|widgets]]--> use these automatically (sidebar, toolbar groups, popovers, menus, tooltips, glass buttons, toggles,
 sliders, segmented controls). Custom drawing: `painter.drawMaterial(rect, radii, Material::Glass)`.
 Colours come from `theme().colors.*`; avoid hard-coded colours in apps.
 
@@ -23,7 +25,7 @@ Colours come from `theme().colors.*`; avoid hard-coded colours in apps.
 
 `#include <uikit/glass.hpp>`: `enum class GlassMode { Auto, On, Off }`, `GlassMode glassMode()`,
 `void setGlassMode(GlassMode)`, `bool liquidGlassActive()`, `int onGlassChanged(std::function<void()>)` /
-`removeGlassListener(id)` (callbacks run on the UI thread).
+`removeGlassListener(id)` ([callbacks](https://www.google.com/search?udm=50&q=I%27m%20new%20to%20programming.%20What%20does%20%22callback%22%20mean%3F%20Explain%20it%20in%20plain%20words%2C%20with%20an%20analogy%20and%20a%20short%20example. "Explain it with Google's AI (AI Mode)")<!--[[callback|callbacks]]--> run on the [UI thread](https://www.google.com/search?udm=50&q=I%27m%20a%20beginner%20at%20GUI%20programming%20with%20C%2B%2B.%20What%20is%20%22UI%20thread%22%20%28in%20a%20widget%20library%20such%20as%20uikit%29%20and%20what%20is%20it%20used%20for%3F%20Give%20me%20an%20everyday%20analogy%20and%20a%20minimal%20example. "Explain it with Google's AI (AI Mode)")<!--[[ui-thread|UI thread]]-->).
 
 - **Off** draws the classic 0.3-style material: a plain translucent blur with tint (no lens, dispersion, rim glow or
   adaptive tone), opaque knobs, flat glass buttons. `Theme::material()` returns that table, so custom code that starts from
@@ -32,7 +34,7 @@ Colours come from `theme().colors.*`; avoid hard-coded colours in apps.
   `~/.config/pulsar/uikit.conf` (INI; written by `setGlassMode()` and by Settings > Appearance > Liquid Glass), then Auto.
 - **Auto** follows the desktop. On GNOME with the Pulsar glass shell extension's schema installed
   (`org.gnome.shell.extensions.liquid-glass@thinkingcoding1231.gmail.com`) glass is on when the extension uuid is in
-  `org.gnome.shell enabled-extensions` and `enable-menu-glass` is true. Anywhere else (KDE, bare Wayland, tests) Auto is on.
+  `org.gnome.shell enabled-extensions` and `enable-menu-glass` is true. Anywhere else (KDE, bare [Wayland](https://www.google.com/search?udm=50&q=I%27m%20not%20an%20expert%3A%20what%20is%20%22Wayland%22%20in%20the%20world%20of%20desktop%20applications%20and%20graphics%3F%20Tell%20me%20with%20a%20simple%20analogy. "Explain it with Google's AI (AI Mode)")<!--[[wayland|Wayland]]-->, tests) Auto is on.
   A missing schema is never an error (it is looked up with `g_settings_schema_source_lookup`).
 - Changes are live: a GIO thread watches the conf file and the two GSettings schemas; every window repaints without
   restart. `UIKIT_NO_TRANSPARENCY=1` still turns materials into solid fills in either mode.
@@ -114,7 +116,7 @@ borders.
 
 `UIKIT_APPEARANCE=light|dark`, `UIKIT_SCALE=1|2` and `UIKIT_SCREENSHOT=file.png UIKIT_SCREENSHOT_FRAMES=10` render a
 window headlessly. A good test scene has colour gradients, text, sharp lines and a checkerboard behind each material
-(refraction is invisible over flat colour). Check light and dark at scale 1 and 2, on OpenGL and Vulkan
+(refraction is invisible over flat colour). Check light and dark at scale 1 and 2, on [OpenGL](https://www.google.com/search?udm=50&q=I%27m%20not%20an%20expert%3A%20what%20is%20%22OpenGL%22%20in%20the%20world%20of%20desktop%20applications%20and%20graphics%3F%20Tell%20me%20with%20a%20simple%20analogy. "Explain it with Google's AI (AI Mode)")<!--[[opengl|OpenGL]]--> and [Vulkan](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22Vulkan%22%20is%20on%20the%20Linux%20desktop%20and%20in%20graphical%20applications%2C%20with%20an%20everyday%20analogy%20and%20no%20jargon. "Explain it with Google's AI (AI Mode)")<!--[[vulkan|Vulkan]]-->
 (`UIKIT_RENDERER=opengl|vulkan`).
 
 ## Using glass in your app
@@ -139,5 +141,5 @@ Canvas([](Painter& p, const Rect& r) { p.drawMaterial(r, r.height / 2, Material:
 * React to the user switching glass on/off with `onGlassChanged()` only if you draw something special; materials
   re-resolve on their own.
 * A whole-window blur of the desktop behind your app (a translucent window) is a separate request:
-  `WindowOptions{.backgroundBlur = true, .backgroundOpacity = 0.6}`; the compositor does it where supported.
+  `WindowOptions{.backgroundBlur = true, .backgroundOpacity = 0.6}`; the [compositor](https://www.google.com/search?udm=50&q=I%27m%20not%20an%20expert%3A%20what%20is%20%22compositor%22%20in%20the%20world%20of%20desktop%20applications%20and%20graphics%3F%20Tell%20me%20with%20a%20simple%20analogy. "Explain it with Google's AI (AI Mode)")<!--[[compositor|compositor]]--> does it where supported.
 * Test both states: `UIKIT_LIQUID_GLASS=on` and `off`, and `UIKIT_NO_TRANSPARENCY=1`.

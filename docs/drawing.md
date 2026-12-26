@@ -1,5 +1,7 @@
 # Custom drawing and widgets
 
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
 Programs: [`examples/canvas.cpp`](examples/canvas.cpp), [`examples/custom_widget.cpp`](examples/custom_widget.cpp),
 [`examples/animation.cpp`](examples/animation.cpp).
 
@@ -16,7 +18,7 @@ auto c = Canvas([](Painter& p, const Rect& r) {
 c.redraw();     // after changing state captured by the draw function
 ```
 
-The callback receives the `Painter` and the canvas' content rect in **window points**. A Canvas expands to fill the
+The [callback](https://www.google.com/search?udm=50&q=I%27m%20new%20to%20programming.%20What%20does%20%22callback%22%20mean%3F%20Explain%20it%20in%20plain%20words%2C%20with%20an%20analogy%20and%20a%20short%20example. "Explain it with Google's AI (AI Mode)")<!--[[callback|callback]]--> receives the `Painter` and the canvas' content rect in **window points**. A Canvas expands to fill the
 available space unless you give it a size. `onClick`, `onDrag`, `onHover` get positions relative to the canvas.
 Capture state by `shared_ptr` or by reference to something that outlives the window.
 
@@ -43,7 +45,7 @@ with a `Label`, or break lines yourself with `measureText`.
 
 ## Writing a widget
 
-Subclass `Widget` (a *node*) and wrap it with `Custom<W>` to get the modifier API:
+Subclass `Widget` (a *node*) and wrap it with `Custom<W>` to get the [modifier](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22modifier%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[modifier|modifier]]--> API:
 
 ```cpp
 class RatingView : public Widget {
@@ -67,7 +69,7 @@ Things you can override (all in `<uikit/widget.hpp>`):
 | Keyboard | `onKeyDown`, `onTextInput`, `onTextEditing`; `acceptsFocus()`, `focusOnClick()` |
 | State | `onFocusChanged`, `onHoverChanged`, `onPressedChanged`, `onEnabledChanged`, `onThemeChanged` |
 
-Useful members: `contentRect()` (frame minus padding), `frame()`, `isHovered()`, `isPressed()`, `isFocused()`,
+Useful members: `contentRect()` (frame minus [padding](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22padding%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[padding|padding]]-->), `frame()`, `isHovered()`, `isPressed()`, `isFocused()`,
 `isEnabled()`, `invalidate()` (redraw), `invalidateLayout()` (re-measure), `host()` (window services: clipboard,
 cursor, overlays, redraw scheduling), `children()`, `addChild()`, `paintChildren(painter)`.
 
@@ -78,7 +80,7 @@ Rules:
   `pressAmount()`, `focusAmount()` and draws the keyboard focus ring (override `focusRingShape` to change it).
 * Read colours and metrics from `theme()` in `draw`, so light/dark and accent work.
 * Animate with `Animated<T>` and `sample()` ([animation](animation.md)).
-* Scrolling widgets can reuse `ScrollPhysics` (`<uikit/scroll_physics.hpp>`): feed events to `handle()`, call
+* Scrolling [widgets](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22widget%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget|widgets]]--> can reuse `ScrollPhysics` (`<uikit/scroll_physics.hpp>`): feed events to `handle()`, call
   `step(now)` each frame while `isAnimating()`, lay content out at `offset()`.
 * Popups (menus, popovers) derive from `PopupView` (`<uikit/popup.hpp>`): `showFrom(anchor, PopupEdge)`, `dismiss()`.
 

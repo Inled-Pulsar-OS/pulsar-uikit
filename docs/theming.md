@@ -1,10 +1,12 @@
 # Theme, colours and fonts
 
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
 Complete program: [`examples/theme.cpp`](examples/theme.cpp).
 
 ## Appearance and accent
 
-An app follows the desktop's light/dark preference and accent colour by default and switches **live** when they
+An app follows the desktop's light/dark preference and [accent colour](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22accent%20color%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[accent-color|accent colour]]--> by default and switches **live** when they
 change. The user's choice is stored in the app settings.
 
 ```cpp
@@ -23,7 +25,7 @@ with the Auto/Light/Dark and accent pickers.
 ## `Theme`
 
 `uikit::theme()` returns the live `const Theme&`; fetch it when you draw or build, never cache colours across
-appearance changes (override `onThemeChanged()` in a custom widget to refresh anything derived from it).
+appearance changes (override `onThemeChanged()` in a custom [widget](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22widget%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget|widget]]--> to refresh anything derived from it).
 
 ```cpp
 struct Theme { Appearance appearance; ThemeColors colors; ThemeMetrics metrics;

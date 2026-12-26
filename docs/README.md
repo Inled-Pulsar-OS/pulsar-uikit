@@ -1,12 +1,32 @@
 # uikit documentation
 
 uikit is the UI toolkit of Pulsar OS: a C++20 library (`libuikit`) that draws every Pulsar application with the
-Liquid Glass look. Applications link the shared library; none of them carries its own copy. This documentation is
-for people who want to **write apps with it**. Every code sample in these pages is a real program in
+Liquid Glass look. Applications link the shared library; none of them carries its own copy.
+
+## Learn it (for beginners)
+
+You do not need to know anything about programming interfaces. The learning path assumes nothing, explains every word
+(each technical term links to a [glossary](en/glossary.md) entry and to a ready-made question for Google AI Mode) and
+every program in it is compiled and run by [`tutorials/check.sh`](tutorials/check.sh).
+
+| | English | Español |
+|---|---|---|
+| Index | [Beginner path](en/README.md) | [Ruta para principiantes](es/README.md) |
+| Start | [What is uikit](en/start/what-is-uikit.md), [install](en/start/install.md), [first app](en/start/first-app.md) | [Qué es uikit](es/empieza/que-es-uikit.md), [instalar](es/empieza/instalar.md), [primera app](es/empieza/primera-app.md) |
+| Build 8 small apps | [Tutorials](en/tutorials/01-hello-world.md) | [Tutoriales](es/tutoriales/01-hola-mundo.md) |
+| Ideas explained | [Concepts](en/concepts/01-widget-tree.md) | [Conceptos](es/conceptos/01-arbol-de-widgets.md) |
+| Python and Rust | [Python](en/other-languages/python.md), [Rust](en/other-languages/rust.md) | [Python](es/otros-lenguajes/python.md), [Rust](es/otros-lenguajes/rust.md) |
+| Looks and help | [Gallery](en/gallery.md), [FAQ](en/help/faq.md), [Glossary](en/glossary.md) | [Galería](es/galeria.md), [Preguntas frecuentes](es/ayuda/preguntas-frecuentes.md), [Glosario](es/glosario.md) |
+
+Maintainers: [how the learning path is kept true](tutorials/README.md) (`tutorials/check.sh`, `tools/docs_glossary.py`).
+
+## Reference (technical, English)
+
+This part is for people who already write apps with it. Every code sample in these pages is a real program in
 [`examples/`](examples/) that is compiled and run by [`examples/check.sh`](examples/check.sh).
 
-> New here? Read [Getting started](getting-started.md), then [Concepts](concepts.md), then copy
-> [`../templates/hello-app`](../templates/hello-app) and start changing it.
+> New to this? Read the [beginner path](en/README.md) first. Otherwise: [Getting started](getting-started.md), then
+> [Concepts](concepts.md), then copy [`../templates/hello-app`](../templates/hello-app) and start changing it.
 
 ## Guides
 

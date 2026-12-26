@@ -1,11 +1,13 @@
 # Layout
 
-Layout is a two-pass, top-down/bottom-up system, like most retained toolkits:
+> Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
+
+Layout is a two-pass, top-down/bottom-up system, like most [retained](https://www.google.com/search?udm=50&q=I%27m%20a%20beginner%20at%20GUI%20programming%20with%20C%2B%2B.%20What%20is%20%22widget%20tree%22%20%28in%20a%20widget%20library%20such%20as%20uikit%29%20and%20what%20is%20it%20used%20for%3F%20Give%20me%20an%20everyday%20analogy%20and%20a%20minimal%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget-tree|retained]]--> toolkits:
 
 1. **Measure**: the parent offers `available` space (`kInfinity` = unconstrained) and the child answers with the
-   size it wants (`Widget::measure`). The answer includes the widget's padding and respects `frame`/`min`/`max`
-   modifiers.
-2. **Arrange**: the parent gives each child its final `Rect` in window points (`Widget::arrange`).
+   size it wants (`Widget::measure`). The answer includes the [widget](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22widget%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget|widget]]-->'s [padding](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22padding%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[padding|padding]]--> and respects `frame`/`min`/`max`
+   [modifiers](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22modifier%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[modifier|modifiers]]-->.
+2. **Arrange**: the parent gives each child its final `Rect` in window [points](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22point%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[point|points]]--> (`Widget::arrange`).
 
 All sizes are in **points**. `Size`, `Rect`, `Point`, `Insets` and `CornerRadii` are in `<uikit/geometry.hpp>`.
 
@@ -24,7 +26,7 @@ VStack({Label("Title"), Label("Subtitle").secondary(), Button("OK")})
     .padding(24);                      // space inside the stack
 ```
 
-`.add(child)`, `.remove(child)` and `.clear()` change the children after construction (call them on the handle).
+`.add(child)`, `.remove(child)` and `.clear()` change the children after construction (call them on the [handle](https://www.google.com/search?udm=50&q=I%27m%20a%20beginner%20at%20GUI%20programming%20with%20C%2B%2B.%20What%20is%20%22handle%22%20%28in%20a%20widget%20library%20such%20as%20uikit%29%20and%20what%20is%20it%20used%20for%3F%20Give%20me%20an%20everyday%20analogy%20and%20a%20minimal%20example. "Explain it with Google's AI (AI Mode)")<!--[[handle|handle]]-->).
 All the constructors also accept a `std::vector<Element>`, which is how you build lists:
 
 ```cpp
@@ -79,7 +81,7 @@ A widget's own `padding` is part of its size; the background is drawn behind the
 Label("Pill").padding(6, 14).background(theme().colors.accent).foreground(theme().colors.onAccent).cornerRadius(12)
 ```
 
-Take colours from `theme().colors` instead of hard-coding them, so your app follows light/dark mode, the accent
+Take colours from `theme().colors` instead of hard-coding them, so your app follows light/[dark mode](https://www.google.com/search?udm=50&q=I%27m%20not%20an%20expert%3A%20what%20is%20%22dark%20mode%22%20in%20the%20world%20of%20desktop%20applications%20and%20graphics%3F%20Tell%20me%20with%20a%20simple%20analogy. "Explain it with Google's AI (AI Mode)")<!--[[dark-mode|dark mode]]-->, the accent
 colour and high-contrast variants; see [theming](theming.md).
 
 ## Scrolling and sizing

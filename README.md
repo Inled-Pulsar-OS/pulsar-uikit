@@ -32,7 +32,10 @@ the Arch PKGBUILD is in the PKG repository (`arch/pkgbuilds/pulsar-uikit`).
 
 ## Documentation
 
-Start at [docs/README.md](docs/README.md): getting started, components, layout, theming, Liquid Glass, jelly effects,
+**New to programming?** The beginner path teaches uikit from zero, with eight small apps, explained concepts and a glossary:
+[English](docs/en/README.md) · [Español](docs/es/README.md).
+
+Reference: start at [docs/README.md](docs/README.md): getting started, components, layout, theming, Liquid Glass, jelly effects,
 translating, and the [C API and bindings](docs/bindings/README.md). A new app can start from
 [templates/hello-app](templates/hello-app). The `applications/component_gallery` app shows every component.
 
