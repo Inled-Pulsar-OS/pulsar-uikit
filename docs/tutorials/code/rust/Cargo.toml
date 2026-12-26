@@ -1,0 +1,12 @@
+[package]
+name = "uikit-tutorials-rust"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license-file = "../../../../LICENSE"
+
+[dependencies]
+pulsar-uikit = { path = "../../../../bindings/rust/pulsar-uikit" }
+
+# Not part of the bindings workspace: an empty table makes cargo treat this folder as its own workspace.
+[workspace]

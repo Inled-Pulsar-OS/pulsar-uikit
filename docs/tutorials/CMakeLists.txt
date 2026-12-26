@@ -15,3 +15,7 @@ foreach(src IN LISTS sources)
     target_link_libraries(tutorial-${name} PRIVATE uikit::media)
   endif()
 endforeach()
+
+# Unit test of the pure functions of tutorial 4 (run by check.sh; no window).
+add_executable(test-04-converter code/tests/04-converter-test.cpp)
+target_link_libraries(test-04-converter PRIVATE uikit::uikit)
