@@ -50,7 +50,7 @@ Register the suite in `tests/capi/CMakeLists.txt` like `uikit_python_bindings`.
 
 ## 6. Document and ship
 
-Add a page here, a row in [coverage](coverage.md), a licence line (GPL-3.0-or-later) and a package proposal in the
+Add a page here, a row in [coverage](coverage.md), a licence line (MIT-INLED) and a package proposal in the
 release notes. Keep the binding in this repository (`bindings/<language>`) so it moves with the header.
 
 ## Other languages we looked at

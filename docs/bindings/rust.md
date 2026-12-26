@@ -7,7 +7,7 @@ Two crates in the workspace `bindings/rust`:
 | `pulsar-uikit-sys` | Raw `unsafe extern "C"` declarations of `uikit_c.h`, no logic. For people writing their own wrapper. |
 | `pulsar-uikit` | The safe crate: builders, closures, `Result`, `!Send` handles. Use this one. |
 
-Both are GPL-3.0-or-later. They have **no dependencies** beyond each other and `std`, so they build offline.
+Both are MIT-INLED (`license-file`). They have **no dependencies** beyond each other and `std`, so they build offline.
 
 ## Building against the library
 

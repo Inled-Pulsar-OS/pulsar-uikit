@@ -50,6 +50,6 @@ The bindings' own test suites run through `ctest` (`uikit_python_bindings`, `uik
 
 ## Licence
 
-The bindings are part of pulsar-uikit and are licensed GPL-3.0-or-later like the rest of the toolkit
-(`LICENSE.txt`, `NOTICE`). The Python and Rust packages declare `GPL-3.0-or-later`. A program that links libuikit
-through any of these bindings is a combined work with a GPL-3 library; the usual GPL terms apply.
+The bindings are part of pulsar-uikit and are licensed MIT-INLED like the rest of the toolkit
+(`LICENSE`, `NOTICE`). The Python and Rust packages declare `MIT-INLED` (`license-file` in the Rust crates). Upstream and
+third-party notices are in `NOTICE`.

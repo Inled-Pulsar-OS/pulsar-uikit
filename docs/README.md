@@ -50,8 +50,8 @@ by the tests). Headless: `uikit-gallery --page button --screenshot button.png [-
 
 ## Licence
 
-`libuikit` is derived from the Forma / Mayonnaise C++ UI toolkit and stays under **GPL-3.0** (see
-[`../LICENSE.txt`](../LICENSE.txt) and [`../NOTICE`](../NOTICE)). Linking your application against it makes your
-application subject to the GPL-3.0 (or a compatible licence). The built-in icons are [Ionicons](https://ionic.io/ionicons)
-(MIT licence): keep the notice in `NOTICE` and `third_party/ionicons/LICENSE` when you redistribute. The licence of this documentation text is
-**TBD by the maintainer**.
+pulsar-uikit and this documentation are licensed under **[MIT-INLED](https://license.inled.es)** (see
+[`../LICENSE`](../LICENSE) and [`../NOTICE`](../NOTICE)): keep the copyright notice and attribute the authors, and note
+that works derived from it must also be MIT-INLED. The toolkit started as a fork of Forma / Mayonnaise (GPL-3.0; text in
+[`../LICENSES/GPL-3.0.txt`](../LICENSES/GPL-3.0.txt)), see `NOTICE`. The built-in icons are [Ionicons](https://ionic.io/ionicons)
+(MIT licence): keep the notice in `NOTICE` and `third_party/ionicons/LICENSE` when you redistribute.

@@ -25,7 +25,7 @@ pkgrel=1
 pkgdesc="Write and organise notes"
 arch=('x86_64')
 url="https://example.org/notes"
-license=('GPL-3.0-only')              # uikit is GPL-3.0: the combined work must be GPL-compatible
+license=('custom:MIT-INLED')           # your own licence; works derived from uikit itself must be MIT-INLED (see NOTICE)
 depends=('pulsar-uikit' 'glibc' 'gcc-libs' 'hicolor-icon-theme')
 makedepends=('cmake' 'ninja' 'gettext')
 source=("$pkgname-$pkgver.tar.gz")
@@ -73,6 +73,6 @@ Create the package with `dpkg-deb --build staging notes_1.0.0_amd64.deb` after r
   for Debian (list `pulsar-uikit` first when building several packages).
 * Bump the library's **major SONAME** only when the ABI breaks; apps then need a rebuild. Adding functions or
   enumerators at the end of an enum does not break source compatibility.
-* `libuikit` derives from GPL-3.0 code, see `NOTICE`.
+* `libuikit` is MIT-INLED; its upstream (Forma, GPL-3.0) and third-party notices are in `NOTICE`.
 * Optional CMake switches when building the library: `UIKIT_BUILD_APPS` (component gallery), `UIKIT_BUILD_TESTS`,
   `UIKIT_VULKAN` (Vulkan backend), `UIKIT_USE_SYSTEM_DEPS`, `UIKIT_SHARED`, `UIKIT_SANITIZE`.

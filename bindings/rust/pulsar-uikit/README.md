@@ -17,4 +17,4 @@ fn main() -> Result<()> {
 ```
 
 UI types are `!Send`; closures are `'static` and owned by the widget. Full guide: `docs/bindings/rust.md`.
-Requires the `pulsar-uikit` package (library, header and `uikit-c.pc`). GPL-3.0-or-later.
+Requires the `pulsar-uikit` package (library, header and `uikit-c.pc`). MIT-INLED (see `LICENSE` at the top of the repository).
