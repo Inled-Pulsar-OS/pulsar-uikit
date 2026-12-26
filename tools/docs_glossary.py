@@ -51,6 +51,7 @@ MARK = re.compile(r"\[\[([a-z0-9][a-z0-9+_-]*)(?:\|([^\]\n]*))?\]\]")
 # expanded forms: first use = link + hidden mark; next uses = text + hidden mark
 LINK = re.compile(r"\[([^\]\n]*)\]\((https://[^)\s]*[?&]udm=50[^)\n]*?)(?: \"[^\"\n]*\")?\)<!--(\[\[[^\]\n]+\]\])-->")
 HIDDEN = re.compile(r"<!--(\[\[([a-z0-9][a-z0-9+_-]*)\|([^\]\n]*)\]\])-->")
+TOKEN = re.compile(r"\[\[([a-z0-9][a-z0-9+_-]*)(?:\|([^\]\n]*))?\]\]|`[^`\n]*`")
 FENCE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
 SKIP_DIRS = {"build", "node_modules", ".git", "screenshots", "images", "target"}
 
@@ -137,25 +138,25 @@ def transform(text, gl, lang, on_unknown=None):
         return "".join(res)
 
     def expand_line(line):
-        parts = re.split(r"(`[^`\n]*`)", line)   # leave inline code alone
-        for i in range(0, len(parts), 2):
-            def sub(m):
-                tid, text = m.group(1), m.group(2)
-                if tid not in gl.terms:
-                    if on_unknown:
-                        on_unknown(tid)
-                    return m.group(0)
-                used.append(tid)
-                text = text if text else gl.name(tid, lang)
-                hidden = f"<!--[[{tid}|{text}]]-->"
-                if tid in seen:
-                    return text + hidden
-                seen.add(tid)
-                title = gl.languages[lang].get("ai_title", "")
-                title = f' "{title}"' if title else ""
-                return f"[{text}]({gl.link(tid, lang)}{title}){hidden}"
-            parts[i] = MARK.sub(sub, parts[i])
-        return "".join(parts)
+        # a mark may contain `code` in its shown text; code spans that are not inside a mark are left alone
+        def sub(m):
+            if m.group(0).startswith("`"):
+                return m.group(0)
+            tid, text = m.group(1), m.group(2)
+            if tid not in gl.terms:
+                if on_unknown:
+                    on_unknown(tid)
+                return m.group(0)
+            used.append(tid)
+            text = text if text else gl.name(tid, lang)
+            hidden = f"<!--[[{tid}|{text}]]-->"
+            if tid in seen:
+                return text + hidden
+            seen.add(tid)
+            title = gl.languages[lang].get("ai_title", "")
+            title = f' "{title}"' if title else ""
+            return f"[{text}]({gl.link(tid, lang)}{title}){hidden}"
+        return TOKEN.sub(sub, line)
 
     for line in text.split("\n"):
         f = FENCE.match(line)
@@ -169,10 +170,7 @@ def transform(text, gl, lang, on_unknown=None):
             out.append(line)
             continue
         # a link form's hidden mark carries the text in the mark; collapse works on plain lines only
-        parts = re.split(r"(`[^`\n]*`)", line)
-        for i in range(0, len(parts), 2):
-            parts[i] = collapse(parts[i])
-        out.append(expand_line("".join(parts)))
+        out.append(expand_line(collapse(line)))
     return "\n".join(out), used
 
 

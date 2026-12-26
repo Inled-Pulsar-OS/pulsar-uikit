@@ -1,29 +1,3365 @@
 {
-  "ai_url": "https://www.google.com/search?udm=50&q=",
-  "default_language": "en",
-  "languages": {
-    "es": {
-      "page": "es/glosario.md",
-      "title": "Glosario",
-      "intro": "Todas las palabras técnicas de esta documentación, por orden alfabético. Cada una tiene una definición corta y un enlace que abre **Google AI Mode** con una pregunta ya escrita para que te lo explique como a un principiante (necesitas un navegador y, según tu país, que AI Mode esté disponible; la definición corta de aquí funciona sin él).",
-      "ai_label": "Pídele a la IA que te lo explique",
-      "ai_title": "Explícamelo con la IA de Google (AI Mode)",
-      "see_also": "Mira también"
-    },
-    "en": {
-      "page": "en/glossary.md",
-      "title": "Glossary",
-      "intro": "Every technical word used in this documentation, in alphabetical order. Each has a short definition and a link that opens **Google AI Mode** with a ready-made question asking it to explain the word to a beginner (you need a browser and, depending on your country, AI Mode must be available; the short definition here works without it).",
-      "ai_label": "Ask the AI to explain it",
-      "ai_title": "Explain it with Google's AI (AI Mode)",
-      "see_also": "See also"
-    }
+ "ai_url": "https://www.google.com/search?udm=50&q=",
+ "default_language": "en",
+ "languages": {
+  "es": {
+   "page": "es/glosario.md",
+   "title": "Glosario",
+   "intro": "Todas las palabras técnicas de esta documentación, por orden alfabético. Cada una tiene una definición corta y un enlace que abre **Google AI Mode** con una pregunta ya escrita para que te lo explique como a un principiante (necesitas un navegador y, según tu país, que AI Mode esté disponible; la definición corta de aquí funciona sin él).",
+   "ai_label": "Pídele a la IA que te lo explique",
+   "ai_title": "Explícamelo con la IA de Google (AI Mode)",
+   "see_also": "Mira también"
   },
-  "terms": [
-    {"id": "callback",
-     "name": {"es": "callback (función de respuesta)", "en": "callback"},
-     "short": {"es": "Una función que le entregas a otra parte del programa para que la llame cuando ocurra algo, por ejemplo cuando se pulsa un botón.", "en": "A function you hand to another part of the program so it calls it back when something happens, for example when a button is pressed."},
-     "prompt": {"es": "Explícame como si fuera principiante qué es un callback en programación, con una analogía cotidiana y un ejemplo muy sencillo en C++ con un botón.", "en": "Explain to me like I'm a beginner what a callback is in programming, with an everyday analogy and a very simple C++ example with a button."},
-     "see_also": []}
-  ]
+  "en": {
+   "page": "en/glossary.md",
+   "title": "Glossary",
+   "intro": "Every technical word used in this documentation, in alphabetical order. Each has a short definition and a link that opens **Google AI Mode** with a ready-made question asking it to explain the word to a beginner (you need a browser and, depending on your country, AI Mode must be available; the short definition here works without it).",
+   "ai_label": "Ask the AI to explain it",
+   "ai_title": "Explain it with Google's AI (AI Mode)",
+   "see_also": "See also"
+  }
+ },
+ "terms": [
+  {
+   "id": "app",
+   "name": {
+    "es": "aplicación",
+    "en": "application"
+   },
+   "short": {
+    "es": "Un programa que el usuario abre para hacer algo (un reproductor, una calculadora). En uikit es el objeto `App`: arranca el motor, guarda los ajustes y es dueño de las ventanas.",
+    "en": "A program the user opens to do something (a player, a calculator). In uikit it is the `App` object: it starts the engine, keeps the settings and owns the windows."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «aplicación» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"application\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "window",
+    "event-loop",
+    "main-function"
+   ]
+  },
+  {
+   "id": "window",
+   "name": {
+    "es": "ventana",
+    "en": "window"
+   },
+   "short": {
+    "es": "El rectángulo con barra de título que ves en pantalla. En uikit se crea con `app.createWindow(...)` y dentro se pone el contenido con `setContent`.",
+    "en": "The rectangle with a title bar you see on screen. In uikit you create it with `app.createWindow(...)` and put the content inside with `setContent`."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «ventana» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"window\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "app",
+    "widget",
+    "widget-tree"
+   ]
+  },
+  {
+   "id": "widget",
+   "name": {
+    "es": "widget",
+    "en": "widget"
+   },
+   "short": {
+    "es": "Cada pieza visible de una interfaz: un texto, un botón, un deslizador. Son como las piezas de LEGO con las que montas la ventana.",
+    "en": "Each visible piece of an interface: a piece of text, a button, a slider. They are like LEGO bricks you assemble a window from."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «widget» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"widget\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "widget-tree",
+    "handle",
+    "layout"
+   ]
+  },
+  {
+   "id": "widget-tree",
+   "name": {
+    "es": "árbol de widgets",
+    "en": "widget tree"
+   },
+   "short": {
+    "es": "Los widgets de una ventana organizados como un árbol genealógico: la ventana contiene una pila, y la pila contiene un texto y un botón. uikit lo construye una vez y lo conserva.",
+    "en": "The widgets of a window organised like a family tree: the window holds a stack, and the stack holds a text and a button. uikit builds it once and keeps it."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «árbol de widgets» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"widget tree\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "widget",
+    "node",
+    "vstack"
+   ]
+  },
+  {
+   "id": "node",
+   "name": {
+    "es": "nodo",
+    "en": "node"
+   },
+   "short": {
+    "es": "El objeto real que hay dentro de un widget (por ejemplo `LabelView`) con su estado, su dibujo y sus eventos. Tú normalmente usas el asa (`Label`) y solo pides el nodo cuando necesitas algo más.",
+    "en": "The real object inside a widget (for example `LabelView`) holding its state, drawing and events. You normally use the handle (`Label`) and only ask for the node when you need more."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «nodo» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"node\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "handle",
+    "widget",
+    "widget-tree"
+   ]
+  },
+  {
+   "id": "handle",
+   "name": {
+    "es": "asa",
+    "en": "handle"
+   },
+   "short": {
+    "es": "Un objeto pequeño y barato de copiar que apunta a otro más grande, como el mando de la tele apunta a la tele. `Label` y `Button` son asas de sus nodos.",
+    "en": "A small object that is cheap to copy and points to a bigger one, like a TV remote points to the TV. `Label` and `Button` are handles to their nodes."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «asa» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"handle\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "node",
+    "shared-ptr",
+    "widget"
+   ]
+  },
+  {
+   "id": "element",
+   "name": {
+    "es": "elemento",
+    "en": "element"
+   },
+   "short": {
+    "es": "El tipo que aceptan los contenedores como hijo. Cualquier asa (`Label`, `Button`...) se convierte sola en `Element`, por eso puedes meterlas directamente en un `VStack`.",
+    "en": "The type containers accept as a child. Any handle (`Label`, `Button`...) converts to `Element` by itself, which is why you can drop them straight into a `VStack`."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «elemento» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"element\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "handle",
+    "vstack",
+    "widget"
+   ]
+  },
+  {
+   "id": "event",
+   "name": {
+    "es": "evento",
+    "en": "event"
+   },
+   "short": {
+    "es": "Algo que ocurre y a lo que el programa puede reaccionar: un clic, una tecla pulsada, un cambio de tamaño. Es como el timbre de tu casa: suena y tú decides qué hacer.",
+    "en": "Something that happens and the program can react to: a click, a key press, a resize. It is like your doorbell: it rings and you decide what to do."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «evento»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"event\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "callback",
+    "event-loop",
+    "pointer-event"
+   ]
+  },
+  {
+   "id": "event-loop",
+   "name": {
+    "es": "bucle de eventos",
+    "en": "event loop"
+   },
+   "short": {
+    "es": "Un bucle que repite sin parar «espera a que pase algo, avisa a quien le interese». `app.run()` arranca ese bucle y termina cuando se cierra la última ventana.",
+    "en": "A loop that repeats forever: \"wait for something to happen, tell whoever cares\". `app.run()` starts that loop and it ends when the last window closes."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «bucle de eventos» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"event loop\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "event",
+    "app",
+    "ui-thread"
+   ]
+  },
+  {
+   "id": "callback",
+   "name": {
+    "es": "callback",
+    "en": "callback"
+   },
+   "short": {
+    "es": "Una función que le entregas a otra parte del programa para que la llame cuando ocurra algo, por ejemplo cuando se pulsa un botón. Es como dejar tu número de teléfono: «llámame cuando esté listo».",
+    "en": "A function you hand to another part of the program so it calls it back when something happens, for example when a button is pressed. It is like leaving your phone number: \"call me when it's ready\"."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «callback»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"callback\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "lambda",
+    "event",
+    "capture"
+   ]
+  },
+  {
+   "id": "lambda",
+   "name": {
+    "es": "lambda",
+    "en": "lambda"
+   },
+   "short": {
+    "es": "Una función pequeña sin nombre que escribes justo donde la necesitas, con la forma `[](){ ... }`. Es la manera habitual de dar un callback en C++.",
+    "en": "A small nameless function you write right where you need it, shaped like `[](){ ... }`. It is the usual way to give a callback in C++."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «lambda» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"lambda\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "callback",
+    "capture",
+    "closure"
+   ]
+  },
+  {
+   "id": "capture",
+   "name": {
+    "es": "captura",
+    "en": "capture"
+   },
+   "short": {
+    "es": "Lo que escribes entre los corchetes `[ ]` de una lambda para decirle qué variables de fuera puede usar. `[=]` las copia, `[&]` usa las originales.",
+    "en": "What you write between the `[ ]` brackets of a lambda to say which outside variables it can use. `[=]` copies them, `[&]` uses the originals."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «captura», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"capture\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "lambda",
+    "variable",
+    "reference"
+   ]
+  },
+  {
+   "id": "thread",
+   "name": {
+    "es": "hilo",
+    "en": "thread"
+   },
+   "short": {
+    "es": "Una línea de ejecución dentro de un programa. Con varios hilos el programa hace varias cosas a la vez, como una cocina con varios cocineros.",
+    "en": "A line of execution inside a program. With several threads the program does several things at once, like a kitchen with several cooks."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «hilo» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"thread\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "ui-thread",
+    "post"
+   ]
+  },
+  {
+   "id": "ui-thread",
+   "name": {
+    "es": "hilo de la interfaz",
+    "en": "UI thread"
+   },
+   "short": {
+    "es": "El único hilo que puede tocar widgets y ventanas: el que llamó a `app.run()`. Es el único cocinero autorizado a tocar los platos que se sirven; los demás le piden las cosas con `App::post`.",
+    "en": "The only thread allowed to touch widgets and windows: the one that called `app.run()`. It is the only cook allowed to touch the plates being served; the others ask it through `App::post`."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «hilo de la interfaz» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"UI thread\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "thread",
+    "post",
+    "event-loop"
+   ]
+  },
+  {
+   "id": "post",
+   "name": {
+    "es": "post",
+    "en": "post"
+   },
+   "short": {
+    "es": "`App::post(fn)` pide que `fn` se ejecute en el hilo de la interfaz en cuanto pueda. Es la única llamada de uikit segura desde otros hilos: como dejar una nota en el buzón del hilo principal.",
+    "en": "`App::post(fn)` asks for `fn` to run on the UI thread as soon as it can. It is the only uikit call that is safe from other threads: like dropping a note in the main thread's mailbox."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «post» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"post\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "ui-thread",
+    "thread",
+    "callback"
+   ]
+  },
+  {
+   "id": "state",
+   "name": {
+    "es": "estado",
+    "en": "state"
+   },
+   "short": {
+    "es": "Los datos que tu programa recuerda en cada momento: el número del contador, el texto escrito, si un interruptor está activado. Cambiarlo es lo que hace que la pantalla cambie.",
+    "en": "The data your program remembers at each moment: the counter's number, the typed text, whether a switch is on. Changing it is what makes the screen change."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «estado»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"state\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "variable",
+    "callback"
+   ]
+  },
+  {
+   "id": "variable",
+   "name": {
+    "es": "variable",
+    "en": "variable"
+   },
+   "short": {
+    "es": "Una caja con nombre donde guardas un valor, como `int count = 0;`. Puedes mirar su contenido y cambiarlo.",
+    "en": "A named box where you keep a value, like `int count = 0;`. You can look at its contents and change them."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «variable» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"variable\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "state",
+    "integer",
+    "string"
+   ]
+  },
+  {
+   "id": "function",
+   "name": {
+    "es": "función",
+    "en": "function"
+   },
+   "short": {
+    "es": "Un trozo de código con nombre que puedes llamar cuando quieras, como una receta que sigues cada vez que la necesitas.",
+    "en": "A named piece of code you can call whenever you want, like a recipe you follow each time you need it."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «función», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"function\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "return-value",
+    "lambda",
+    "callback"
+   ]
+  },
+  {
+   "id": "class",
+   "name": {
+    "es": "clase",
+    "en": "class"
+   },
+   "short": {
+    "es": "El plano para fabricar objetos: dice qué datos tienen y qué pueden hacer. `Label` es una clase; cada texto que creas es un objeto hecho con ese plano.",
+    "en": "The blueprint for making objects: it says what data they hold and what they can do. `Label` is a class; every text you create is an object made from that blueprint."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «clase» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"class\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "struct"
+   ]
+  },
+  {
+   "id": "header",
+   "name": {
+    "es": "cabecera",
+    "en": "header"
+   },
+   "short": {
+    "es": "Un archivo `.hpp` que describe lo que ofrece una librería (sus clases y funciones) sin contener su código completo. Es el índice del libro; el libro está en la librería.",
+    "en": "An `.hpp` file describing what a library offers (its classes and functions) without holding the full code. It is the book's table of contents; the book itself is the library."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «cabecera», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"header\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "include",
+    "shared-library",
+    "compiler"
+   ]
+  },
+  {
+   "id": "include",
+   "name": {
+    "es": "include",
+    "en": "include"
+   },
+   "short": {
+    "es": "La línea `#include <uikit/uikit.hpp>` que copia una cabecera en tu archivo antes de compilar para que el compilador conozca lo que vas a usar.",
+    "en": "The line `#include <uikit/uikit.hpp>` that pulls a header into your file before compiling so the compiler knows what you are going to use."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «include» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"include\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "header",
+    "namespace"
+   ]
+  },
+  {
+   "id": "namespace",
+   "name": {
+    "es": "espacio de nombres",
+    "en": "namespace"
+   },
+   "short": {
+    "es": "Un apellido para agrupar nombres y que no choquen: todo uikit vive en `uikit`, así que su `Label` es `uikit::Label`. Con `using namespace uikit;` puedes omitirlo.",
+    "en": "A family name that groups names so they do not clash: all of uikit lives in `uikit`, so its `Label` is `uikit::Label`. With `using namespace uikit;` you can leave it out."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «espacio de nombres» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"namespace\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "include",
+    "class"
+   ]
+  },
+  {
+   "id": "shared-library",
+   "name": {
+    "es": "librería compartida",
+    "en": "shared library"
+   },
+   "short": {
+    "es": "Un archivo de código ya compilado (`libuikit.so`) que muchos programas usan a la vez en vez de llevar cada uno su copia. Como una biblioteca pública: un solo ejemplar para todos.",
+    "en": "A file of already compiled code (`libuikit.so`) that many programs use at once instead of each carrying its own copy. Like a public library: one copy for everybody."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «librería compartida» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"shared library\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "linking",
+    "soname"
+   ]
+  },
+  {
+   "id": "linking",
+   "name": {
+    "es": "enlazado",
+    "en": "linking"
+   },
+   "short": {
+    "es": "El último paso de la compilación: unir tu código con las librerías que usa para obtener un ejecutable. Si falta una pieza, el error se llama «undefined reference».",
+    "en": "The last step of building: joining your code with the libraries it uses to produce an executable. If a piece is missing the error is called \"undefined reference\"."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «enlazado» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"linking\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "compiler",
+    "linker-error",
+    "shared-library"
+   ]
+  },
+  {
+   "id": "compiler",
+   "name": {
+    "es": "compilador",
+    "en": "compiler"
+   },
+   "short": {
+    "es": "El programa que traduce tu código C++ a instrucciones que entiende el procesador (g++ o clang++). Si hay errores de escritura, te los explica.",
+    "en": "The program that translates your C++ code into instructions the processor understands (g++ or clang++). If there are mistakes in what you wrote, it explains them."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «compilador», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"compiler\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "linking",
+    "compile-error",
+    "cpp"
+   ]
+  },
+  {
+   "id": "cmake",
+   "name": {
+    "es": "cmake",
+    "en": "CMake"
+   },
+   "short": {
+    "es": "Una herramienta que lee el archivo `CMakeLists.txt` (la receta del proyecto) y prepara la compilación para tu sistema. No compila él mismo: le dice a Ninja o make cómo hacerlo.",
+    "en": "A tool that reads the `CMakeLists.txt` file (the project's recipe) and prepares the build for your system. It does not compile by itself: it tells Ninja or make how to."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «cmake» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"CMake\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "cmakelists",
+    "ninja",
+    "build-directory"
+   ]
+  },
+  {
+   "id": "cmakelists",
+   "name": {
+    "es": "CMakeLists.txt",
+    "en": "CMakeLists.txt"
+   },
+   "short": {
+    "es": "El archivo de texto donde escribes la receta de tu proyecto para CMake: cómo se llama, qué archivos tiene y qué librerías necesita.",
+    "en": "The text file where you write your project's recipe for CMake: its name, which files it has and which libraries it needs."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «CMakeLists.txt», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"CMakeLists.txt\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "cmake",
+    "target",
+    "find-package"
+   ]
+  },
+  {
+   "id": "ninja",
+   "name": {
+    "es": "ninja",
+    "en": "Ninja"
+   },
+   "short": {
+    "es": "Un programa que ejecuta rápido las órdenes de compilación que CMake le prepara, recompilando solo lo que cambió.",
+    "en": "A program that quickly runs the build commands CMake prepares for it, recompiling only what changed."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «ninja» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"Ninja\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "cmake",
+    "build-directory",
+    "compiler"
+   ]
+  },
+  {
+   "id": "build-directory",
+   "name": {
+    "es": "carpeta de compilación",
+    "en": "build directory"
+   },
+   "short": {
+    "es": "La carpeta (normalmente `build`) donde CMake y el compilador dejan los archivos generados, para no mezclarlos con tu código.",
+    "en": "The folder (usually `build`) where CMake and the compiler put generated files, so they do not mix with your code."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «carpeta de compilación», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"build directory\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "cmake",
+    "executable"
+   ]
+  },
+  {
+   "id": "target",
+   "name": {
+    "es": "objetivo de CMake",
+    "en": "CMake target"
+   },
+   "short": {
+    "es": "Una cosa que CMake sabe construir: un ejecutable o una librería. `add_executable(mi-app main.cpp)` crea el objetivo `mi-app`.",
+    "en": "A thing CMake knows how to build: an executable or a library. `add_executable(my-app main.cpp)` creates the target `my-app`."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «objetivo de CMake» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"CMake target\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "cmakelists",
+    "executable",
+    "linking"
+   ]
+  },
+  {
+   "id": "find-package",
+   "name": {
+    "es": "find_package",
+    "en": "find_package"
+   },
+   "short": {
+    "es": "La orden de CMake que busca una librería instalada en el sistema. `find_package(uikit REQUIRED)` busca uikit y falla si no está.",
+    "en": "The CMake command that looks for a library installed on the system. `find_package(uikit REQUIRED)` looks for uikit and fails if it is missing."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «find_package», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"find_package\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "cmakelists",
+    "dependency",
+    "target"
+   ]
+  },
+  {
+   "id": "dependency",
+   "name": {
+    "es": "dependencia",
+    "en": "dependency"
+   },
+   "short": {
+    "es": "Algo que tu programa necesita para compilarse o funcionar, normalmente otra librería. Como los ingredientes de una receta.",
+    "en": "Something your program needs to build or run, normally another library. Like the ingredients of a recipe."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «dependencia» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"dependency\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "package-manager",
+    "shared-library"
+   ]
+  },
+  {
+   "id": "package-manager",
+   "name": {
+    "es": "gestor de paquetes",
+    "en": "package manager"
+   },
+   "short": {
+    "es": "La herramienta del sistema que instala, actualiza y borra programas y librerías y se encarga de sus dependencias: `pacman` en Arch, `apt` en Debian.",
+    "en": "The system tool that installs, updates and removes programs and libraries and takes care of their dependencies: `pacman` on Arch, `apt` on Debian."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «gestor de paquetes», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"package manager\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "pacman",
+    "apt",
+    "dependency"
+   ]
+  },
+  {
+   "id": "pacman",
+   "name": {
+    "es": "pacman",
+    "en": "pacman"
+   },
+   "short": {
+    "es": "El gestor de paquetes de Arch Linux. `sudo pacman -S nombre` instala un paquete.",
+    "en": "Arch Linux's package manager. `sudo pacman -S name` installs a package."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «pacman» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"pacman\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "package-manager",
+    "root-privileges",
+    "apt"
+   ]
+  },
+  {
+   "id": "apt",
+   "name": {
+    "es": "apt",
+    "en": "apt"
+   },
+   "short": {
+    "es": "El gestor de paquetes de Debian y Ubuntu. `sudo apt install nombre` instala un paquete.",
+    "en": "The package manager of Debian and Ubuntu. `sudo apt install name` installs a package."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «apt», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"apt\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "package-manager",
+    "root-privileges",
+    "pacman"
+   ]
+  },
+  {
+   "id": "executable",
+   "name": {
+    "es": "ejecutable",
+    "en": "executable"
+   },
+   "short": {
+    "es": "El archivo final que resulta de compilar y que puedes lanzar, como `./build/hola`. Es tu programa listo para usarse.",
+    "en": "The final file that results from building and that you can launch, such as `./build/hello`. It is your program ready to use."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «ejecutable» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"executable\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "compiler",
+    "linking",
+    "target"
+   ]
+  },
+  {
+   "id": "cpp",
+   "name": {
+    "es": "C++",
+    "en": "C++"
+   },
+   "short": {
+    "es": "Un lenguaje de programación rápido y potente en el que está escrito uikit. Exige compilar el código antes de ejecutarlo. Usamos la versión C++20.",
+    "en": "A fast and powerful programming language uikit is written in. It requires compiling the code before running it. We use the C++20 version."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «C++», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"C++\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "compiler",
+    "function",
+    "class"
+   ]
+  },
+  {
+   "id": "std-string",
+   "name": {
+    "es": "std::string",
+    "en": "std::string"
+   },
+   "short": {
+    "es": "El tipo de C++ para guardar texto, por ejemplo `std::string nombre = \"Ana\";`.",
+    "en": "The C++ type for holding text, for example `std::string name = \"Ana\";`."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «std::string» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"std::string\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "string",
+    "std-vector",
+    "variable"
+   ]
+  },
+  {
+   "id": "std-vector",
+   "name": {
+    "es": "std::vector",
+    "en": "std::vector"
+   },
+   "short": {
+    "es": "Una lista que crece según la necesites, como una fila de cajas numeradas a la que puedes añadir más. Se escribe `std::vector<int>`.",
+    "en": "A list that grows as you need it, like a row of numbered boxes you can add more to. It is written `std::vector<int>`."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «std::vector» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"std::vector\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "loop"
+   ]
+  },
+  {
+   "id": "shared-ptr",
+   "name": {
+    "es": "std::shared_ptr",
+    "en": "std::shared_ptr"
+   },
+   "short": {
+    "es": "Un puntero inteligente que lleva la cuenta de quién usa un objeto y lo borra solo cuando ya nadie lo usa. Las asas de uikit funcionan así por dentro.",
+    "en": "A smart pointer that counts who is using an object and deletes it only when nobody does. uikit handles work like this inside."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «std::shared_ptr», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"std::shared_ptr\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "handle",
+    "reference",
+    "ownership"
+   ]
+  },
+  {
+   "id": "reference",
+   "name": {
+    "es": "referencia",
+    "en": "reference"
+   },
+   "short": {
+    "es": "Un segundo nombre para una variable que ya existe: no copia el valor, apunta al original. Se escribe con `&`, como en `auto& window = ...`.",
+    "en": "A second name for a variable that already exists: it does not copy the value, it points to the original. It is written with `&`, as in `auto& window = ...`."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «referencia» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"reference\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "variable",
+    "capture",
+    "const"
+   ]
+  },
+  {
+   "id": "const",
+   "name": {
+    "es": "const",
+    "en": "const"
+   },
+   "short": {
+    "es": "Una palabra que promete que algo no se va a modificar. El compilador te avisa si lo intentas.",
+    "en": "A word that promises something will not be changed. The compiler warns you if you try."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «const» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"const\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "variable",
+    "reference"
+   ]
+  },
+  {
+   "id": "auto",
+   "name": {
+    "es": "auto",
+    "en": "auto"
+   },
+   "short": {
+    "es": "Le dice al compilador «deduce tú el tipo». Con `auto x = 5;` sabe que `x` es un entero.",
+    "en": "Tells the compiler \"work out the type yourself\". With `auto x = 5;` it knows `x` is an integer."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «auto», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"auto\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "variable",
+    "cpp"
+   ]
+  },
+  {
+   "id": "initializer-list",
+   "name": {
+    "es": "lista de inicialización",
+    "en": "initializer list"
+   },
+   "short": {
+    "es": "Los valores entre llaves `{ }` que pasas de golpe a un constructor, como en `VStack({Label(\"a\"), Button(\"b\")})`.",
+    "en": "The values between braces `{ }` you pass all at once to a constructor, as in `VStack({Label(\"a\"), Button(\"b\")})`."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «lista de inicialización» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"initializer list\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "std-vector",
+    "vstack"
+   ]
+  },
+  {
+   "id": "designated-initializer",
+   "name": {
+    "es": "inicializador con nombres",
+    "en": "designated initializer"
+   },
+   "short": {
+    "es": "Rellenar un grupo de opciones escribiendo el nombre de cada una: `{.title = \"Hola\", .width = 360}`. Las que no nombras quedan con su valor por defecto.",
+    "en": "Filling in a group of options by writing each one's name: `{.title = \"Hello\", .width = 360}`. Those you do not name keep their default."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «inicializador con nombres» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"designated initializer\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "struct",
+    "window"
+   ]
+  },
+  {
+   "id": "fluent-api",
+   "name": {
+    "es": "API encadenada",
+    "en": "fluent API"
+   },
+   "short": {
+    "es": "Un estilo donde cada llamada devuelve el mismo objeto para que encadenes otra: `Button(\"OK\").style(...).onClick(...)`. Se lee como una frase.",
+    "en": "A style where each call returns the same object so you can chain another: `Button(\"OK\").style(...).onClick(...)`. It reads like a sentence."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «API encadenada», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"fluent API\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "modifier",
+    "handle"
+   ]
+  },
+  {
+   "id": "modifier",
+   "name": {
+    "es": "modificador",
+    "en": "modifier"
+   },
+   "short": {
+    "es": "Un método que cambia un detalle de un widget (relleno, tamaño, color) y devuelve el widget para encadenar más, como `.padding(24)` o `.width(120)`.",
+    "en": "A method that changes one detail of a widget (padding, size, colour) and returns the widget so you can chain more, like `.padding(24)` or `.width(120)`."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «modificador» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"modifier\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "fluent-api",
+    "padding",
+    "widget"
+   ]
+  },
+  {
+   "id": "layout",
+   "name": {
+    "es": "disposición",
+    "en": "layout"
+   },
+   "short": {
+    "es": "El proceso de decidir dónde va cada widget y qué tamaño tiene. uikit pregunta a cada widget cuánto quiere ocupar y luego le asigna su sitio.",
+    "en": "The process of deciding where each widget goes and how big it is. uikit asks each widget how much room it wants and then assigns its place."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «disposición» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"layout\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "vstack",
+    "hstack",
+    "flex"
+   ]
+  },
+  {
+   "id": "vstack",
+   "name": {
+    "es": "VStack",
+    "en": "VStack"
+   },
+   "short": {
+    "es": "Un contenedor que apila sus hijos de arriba abajo, como los pisos de un edificio.",
+    "en": "A container that stacks its children from top to bottom, like the floors of a building."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «VStack» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"VStack\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "hstack",
+    "zstack",
+    "spacer"
+   ]
+  },
+  {
+   "id": "hstack",
+   "name": {
+    "es": "HStack",
+    "en": "HStack"
+   },
+   "short": {
+    "es": "Un contenedor que coloca sus hijos de izquierda a derecha, como los vagones de un tren.",
+    "en": "A container that places its children from left to right, like the cars of a train."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «HStack» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"HStack\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "vstack",
+    "zstack",
+    "spacer"
+   ]
+  },
+  {
+   "id": "zstack",
+   "name": {
+    "es": "ZStack",
+    "en": "ZStack"
+   },
+   "short": {
+    "es": "Un contenedor que superpone sus hijos unos sobre otros, como pegatinas pegadas en el mismo sitio.",
+    "en": "A container that overlaps its children on top of each other, like stickers stuck in the same spot."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «ZStack» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"ZStack\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "vstack",
+    "hstack"
+   ]
+  },
+  {
+   "id": "spacer",
+   "name": {
+    "es": "Spacer",
+    "en": "Spacer"
+   },
+   "short": {
+    "es": "Un hueco elástico que se estira para ocupar el espacio libre, y empuja a los demás widgets hacia los lados.",
+    "en": "A stretchy gap that grows to fill the free space, pushing the other widgets towards the edges."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «Spacer» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"Spacer\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "hstack",
+    "flex",
+    "layout"
+   ]
+  },
+  {
+   "id": "padding",
+   "name": {
+    "es": "relleno",
+    "en": "padding"
+   },
+   "short": {
+    "es": "El espacio vacío entre el borde de un widget y su contenido, como el margen de una foto enmarcada.",
+    "en": "The empty space between a widget's edge and its content, like the border of a framed photo."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «relleno» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"padding\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "modifier",
+    "layout"
+   ]
+  },
+  {
+   "id": "flex",
+   "name": {
+    "es": "flex",
+    "en": "flex"
+   },
+   "short": {
+    "es": "Cómo se reparte el espacio libre entre widgets que se pueden estirar. Con `flex(1)` y `flex(2)` el segundo se lleva el doble.",
+    "en": "How free space is shared among widgets that can stretch. With `flex(1)` and `flex(2)` the second takes twice as much."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «flex» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"flex\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "spacer",
+    "layout",
+    "hstack"
+   ]
+  },
+  {
+   "id": "point",
+   "name": {
+    "es": "punto",
+    "en": "point"
+   },
+   "short": {
+    "es": "La unidad de tamaño de uikit. No es un píxel de pantalla: en una pantalla de alta densidad un punto ocupa varios píxeles, y por eso la interfaz se ve igual de grande.",
+    "en": "uikit's unit of size. It is not a screen pixel: on a high-density display one point covers several pixels, so the interface looks the same size."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «punto» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"point\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "hidpi",
+    "scale",
+    "layout"
+   ]
+  },
+  {
+   "id": "scale",
+   "name": {
+    "es": "factor de escala",
+    "en": "scale factor"
+   },
+   "short": {
+    "es": "El número por el que se multiplica el tamaño para que la interfaz sea cómoda en cada pantalla (1 normal, 2 en pantallas muy nítidas).",
+    "en": "The number the size is multiplied by so the interface is comfortable on every display (1 normal, 2 on very sharp displays)."
+   },
+   "prompt": {
+    "es": "No soy experto: ¿qué es «factor de escala» en el mundo de las aplicaciones de escritorio y los gráficos? Cuéntamelo con una analogía sencilla.",
+    "en": "I'm not an expert: what is \"scale factor\" in the world of desktop applications and graphics? Tell me with a simple analogy."
+   },
+   "see_also": [
+    "hidpi",
+    "point"
+   ]
+  },
+  {
+   "id": "label",
+   "name": {
+    "es": "Label",
+    "en": "Label"
+   },
+   "short": {
+    "es": "El widget que muestra un texto que el usuario no edita. `Label(\"Hola\")`.",
+    "en": "The widget that shows a piece of text the user cannot edit. `Label(\"Hello\")`."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «Label» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"Label\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "widget",
+    "text-field"
+   ]
+  },
+  {
+   "id": "button",
+   "name": {
+    "es": "Button",
+    "en": "Button"
+   },
+   "short": {
+    "es": "El widget que se pulsa. `Button(\"Guardar\").onClick(...)` ejecuta tu callback al hacer clic.",
+    "en": "The widget you press. `Button(\"Save\").onClick(...)` runs your callback on click."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «Button» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"Button\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "callback",
+    "widget",
+    "label"
+   ]
+  },
+  {
+   "id": "toggle",
+   "name": {
+    "es": "Toggle",
+    "en": "Toggle"
+   },
+   "short": {
+    "es": "Un interruptor de encendido y apagado, como el de la luz. Avisa con `onChange(bool)`.",
+    "en": "An on/off switch, like a light switch. It tells you through `onChange(bool)`."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «Toggle» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"Toggle\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "checkbox",
+    "widget",
+    "callback"
+   ]
+  },
+  {
+   "id": "slider",
+   "name": {
+    "es": "Slider",
+    "en": "Slider"
+   },
+   "short": {
+    "es": "Un deslizador para elegir un número arrastrando una pieza a lo largo de una línea, como el volumen. Avisa con `onChange(float)`.",
+    "en": "A slider to choose a number by dragging a handle along a line, like a volume control. It tells you through `onChange(float)`."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «Slider» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"Slider\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "widget",
+    "progress-bar",
+    "callback"
+   ]
+  },
+  {
+   "id": "checkbox",
+   "name": {
+    "es": "Checkbox",
+    "en": "Checkbox"
+   },
+   "short": {
+    "es": "Una casilla que se marca o se desmarca, para opciones del tipo sí o no.",
+    "en": "A box that is ticked or unticked, for yes-or-no options."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «Checkbox» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"Checkbox\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "toggle",
+    "widget"
+   ]
+  },
+  {
+   "id": "text-field",
+   "name": {
+    "es": "TextField",
+    "en": "TextField"
+   },
+   "short": {
+    "es": "La caja donde el usuario escribe texto. Avisa con `onChange` cuando teclea y con `onSubmit` cuando pulsa Intro.",
+    "en": "The box where the user types text. It tells you through `onChange` while typing and `onSubmit` on Enter."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «TextField» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"TextField\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "text-input",
+    "label",
+    "widget"
+   ]
+  },
+  {
+   "id": "segmented-control",
+   "name": {
+    "es": "SegmentedControl",
+    "en": "SegmentedControl"
+   },
+   "short": {
+    "es": "Una fila de botones pegados donde solo uno está elegido, ideal para cambiar de vista (Día, Semana, Mes).",
+    "en": "A row of joined buttons where only one is selected, ideal for switching views (Day, Week, Month)."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «SegmentedControl» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"SegmentedControl\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "widget",
+    "toggle"
+   ]
+  },
+  {
+   "id": "scroll-view",
+   "name": {
+    "es": "ScrollView",
+    "en": "ScrollView"
+   },
+   "short": {
+    "es": "Una ventana pequeña a un contenido más grande que se desplaza con la rueda o el dedo, como mirar un pergamino largo por un marco.",
+    "en": "A small window onto bigger content that moves with the wheel or the finger, like looking at a long scroll through a frame."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «ScrollView» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"ScrollView\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "scroll",
+    "vstack",
+    "widget"
+   ]
+  },
+  {
+   "id": "progress-bar",
+   "name": {
+    "es": "ProgressBar",
+    "en": "ProgressBar"
+   },
+   "short": {
+    "es": "Una barra que muestra cuánto falta para terminar algo. Sin valor muestra una animación de «espera».",
+    "en": "A bar showing how far along something is. With no value it shows a \"waiting\" animation."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «ProgressBar» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"ProgressBar\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "widget",
+    "slider"
+   ]
+  },
+  {
+   "id": "form",
+   "name": {
+    "es": "Form",
+    "en": "Form"
+   },
+   "short": {
+    "es": "Un contenedor que apila filas de ajustes (título a la izquierda, control a la derecha) en tarjetas redondeadas, como la app Ajustes.",
+    "en": "A container that stacks settings rows (title on the left, control on the right) in rounded cards, like a Settings app."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «Form» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"Form\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "settings",
+    "widget",
+    "toggle"
+   ]
+  },
+  {
+   "id": "sidebar",
+   "name": {
+    "es": "Sidebar",
+    "en": "Sidebar"
+   },
+   "short": {
+    "es": "La columna lateral con una lista de secciones para navegar, con un fondo de cristal.",
+    "en": "The side column with a list of sections to navigate, with a glass background."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «Sidebar» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"Sidebar\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "widget",
+    "liquid-glass"
+   ]
+  },
+  {
+   "id": "toolbar",
+   "name": {
+    "es": "Toolbar",
+    "en": "Toolbar"
+   },
+   "short": {
+    "es": "La barra de herramientas con botones que vive en la barra de título de la ventana.",
+    "en": "The strip of buttons that lives in the window's title bar."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «Toolbar» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"Toolbar\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "window",
+    "button"
+   ]
+  },
+  {
+   "id": "menu",
+   "name": {
+    "es": "menú",
+    "en": "menu"
+   },
+   "short": {
+    "es": "Una lista de acciones que aparece al hacer clic derecho o al pulsar un botón de menú. Cada elemento es un `MenuItem`.",
+    "en": "A list of actions that appears on right-click or when pressing a menu button. Each entry is a `MenuItem`."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «menú» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"menu\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "popover",
+    "shortcut"
+   ]
+  },
+  {
+   "id": "popover",
+   "name": {
+    "es": "Popover",
+    "en": "Popover"
+   },
+   "short": {
+    "es": "Una pequeña burbuja flotante junto a un widget con contenido extra, que desaparece al hacer clic fuera.",
+    "en": "A small floating bubble next to a widget with extra content, which goes away when you click outside."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «Popover» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"Popover\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "menu",
+    "dialog"
+   ]
+  },
+  {
+   "id": "dialog",
+   "name": {
+    "es": "diálogo",
+    "en": "dialog"
+   },
+   "short": {
+    "es": "Una ventana pequeña que pregunta o avisa de algo («¿Guardar cambios?»). En uikit se hace con una ventana con la opción `.dialog = true`.",
+    "en": "A small window that asks or warns about something (\"Save changes?\"). In uikit you make one with a window using the option `.dialog = true`."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «diálogo» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"dialog\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "window",
+    "button"
+   ]
+  },
+  {
+   "id": "canvas",
+   "name": {
+    "es": "Canvas",
+    "en": "Canvas"
+   },
+   "short": {
+    "es": "Un lienzo en blanco donde dibujas tú mismo con líneas, círculos y colores usando un `Painter`.",
+    "en": "A blank canvas where you draw yourself with lines, circles and colours using a `Painter`."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «Canvas» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"Canvas\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "painter",
+    "widget"
+   ]
+  },
+  {
+   "id": "painter",
+   "name": {
+    "es": "Painter",
+    "en": "Painter"
+   },
+   "short": {
+    "es": "El pincel que recibe un widget cuando le toca dibujarse: tiene métodos para rellenar formas, dibujar texto e imágenes.",
+    "en": "The brush a widget receives when it is its turn to draw itself: it has methods to fill shapes and draw text and images."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «Painter» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"Painter\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "canvas",
+    "widget"
+   ]
+  },
+  {
+   "id": "theme",
+   "name": {
+    "es": "tema",
+    "en": "theme"
+   },
+   "short": {
+    "es": "El conjunto de colores, tamaños y fuentes que usan todos los widgets. `theme()` te da el actual y cambia solo entre modo claro y oscuro.",
+    "en": "The set of colours, sizes and fonts all widgets use. `theme()` gives you the current one and it changes by itself between light and dark."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «tema» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"theme\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "appearance",
+    "accent-color",
+    "dark-mode"
+   ]
+  },
+  {
+   "id": "appearance",
+   "name": {
+    "es": "apariencia",
+    "en": "appearance"
+   },
+   "short": {
+    "es": "Si la interfaz se ve en modo claro o en modo oscuro. uikit sigue la del escritorio, o la que elija el usuario.",
+    "en": "Whether the interface looks light or dark. uikit follows the desktop's, or the one the user picks."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «apariencia» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"appearance\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "dark-mode",
+    "theme"
+   ]
+  },
+  {
+   "id": "dark-mode",
+   "name": {
+    "es": "modo oscuro",
+    "en": "dark mode"
+   },
+   "short": {
+    "es": "Una apariencia con fondos oscuros y texto claro, más cómoda de noche.",
+    "en": "An appearance with dark backgrounds and light text, more comfortable at night."
+   },
+   "prompt": {
+    "es": "No soy experto: ¿qué es «modo oscuro» en el mundo de las aplicaciones de escritorio y los gráficos? Cuéntamelo con una analogía sencilla.",
+    "en": "I'm not an expert: what is \"dark mode\" in the world of desktop applications and graphics? Tell me with a simple analogy."
+   },
+   "see_also": [
+    "appearance",
+    "theme"
+   ]
+  },
+  {
+   "id": "accent-color",
+   "name": {
+    "es": "color de acento",
+    "en": "accent color"
+   },
+   "short": {
+    "es": "El color destacado que el usuario elige para sus apps (azul, verde, rosa...), usado en botones principales y selecciones.",
+    "en": "The highlight colour the user picks for their apps (blue, green, pink...), used on main buttons and selections."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «color de acento» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"accent color\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "theme",
+    "appearance"
+   ]
+  },
+  {
+   "id": "material",
+   "name": {
+    "es": "material",
+    "en": "material"
+   },
+   "short": {
+    "es": "Un tipo de superficie de cristal con su propio desenfoque y brillo (`Sidebar`, `Popover`, `Glass`...). `theme().material(m)` te da sus valores.",
+    "en": "A kind of glass surface with its own blur and shine (`Sidebar`, `Popover`, `Glass`...). `theme().material(m)` gives you its values."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «material» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"material\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "liquid-glass",
+    "blur",
+    "theme"
+   ]
+  },
+  {
+   "id": "liquid-glass",
+   "name": {
+    "es": "Liquid Glass",
+    "en": "Liquid Glass"
+   },
+   "short": {
+    "es": "El aspecto de cristal líquido de Pulsar OS: superficies translúcidas que desenfocan y deforman lo que hay detrás, como mirar a través de una gota.",
+    "en": "Pulsar OS's liquid glass look: translucent surfaces that blur and bend what is behind them, like looking through a drop of water."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «Liquid Glass» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"Liquid Glass\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "material",
+    "blur",
+    "jelly"
+   ]
+  },
+  {
+   "id": "blur",
+   "name": {
+    "es": "desenfoque",
+    "en": "blur"
+   },
+   "short": {
+    "es": "Hacer borrosa una imagen. En el cristal, lo que hay detrás de un panel se ve difuminado, como un cristal esmerilado.",
+    "en": "Making an image fuzzy. In glass, what is behind a panel looks smeared, like frosted glass."
+   },
+   "prompt": {
+    "es": "No soy experto: ¿qué es «desenfoque» en el mundo de las aplicaciones de escritorio y los gráficos? Cuéntamelo con una analogía sencilla.",
+    "en": "I'm not an expert: what is \"blur\" in the world of desktop applications and graphics? Tell me with a simple analogy."
+   },
+   "see_also": [
+    "liquid-glass",
+    "material"
+   ]
+  },
+  {
+   "id": "animation",
+   "name": {
+    "es": "animación",
+    "en": "animation"
+   },
+   "short": {
+    "es": "Un cambio gradual de un valor en el tiempo (un botón que se agranda suavemente) en vez de un salto brusco.",
+    "en": "A gradual change of a value over time (a button growing smoothly) instead of a sudden jump."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «animación» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"animation\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "animated",
+    "transition",
+    "easing-curve"
+   ]
+  },
+  {
+   "id": "animated",
+   "name": {
+    "es": "Animated",
+    "en": "Animated"
+   },
+   "short": {
+    "es": "La caja `Animated<T>` guarda un valor que viaja hacia un destino con una animación. Al dibujar, preguntas por su valor de ahora mismo.",
+    "en": "The `Animated<T>` box holds a value that travels toward a target with an animation. When drawing, you ask for its value right now."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «Animated» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"Animated\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "animation",
+    "transition"
+   ]
+  },
+  {
+   "id": "transition",
+   "name": {
+    "es": "transición",
+    "en": "transition"
+   },
+   "short": {
+    "es": "La receta de una animación: cuánto dura y con qué curva. `Transition::spring()` o `Transition::fast()`.",
+    "en": "The recipe of an animation: how long it lasts and which curve it follows. `Transition::spring()` or `Transition::fast()`."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «transición» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"transition\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "animation",
+    "easing-curve",
+    "spring"
+   ]
+  },
+  {
+   "id": "easing-curve",
+   "name": {
+    "es": "curva de suavizado",
+    "en": "easing curve"
+   },
+   "short": {
+    "es": "La forma en que cambia la velocidad durante una animación: empezar despacio y acabar frenando es más natural que ir a velocidad constante.",
+    "en": "The way speed changes during an animation: starting slowly and braking at the end feels more natural than constant speed."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «curva de suavizado»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"easing curve\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "animation",
+    "transition",
+    "spring"
+   ]
+  },
+  {
+   "id": "spring",
+   "name": {
+    "es": "muelle",
+    "en": "spring"
+   },
+   "short": {
+    "es": "Una animación que se pasa un poquito del destino y vuelve, como un muelle. Da sensación de objeto físico.",
+    "en": "An animation that overshoots the target a little and comes back, like a spring. It feels like a physical object."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «muelle» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"spring\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "easing-curve",
+    "jelly"
+   ]
+  },
+  {
+   "id": "jelly",
+   "name": {
+    "es": "jelly",
+    "en": "jelly"
+   },
+   "short": {
+    "es": "El efecto de gelatina de los controles: un botón se aplasta al pulsarlo y se bambolea al soltarlo. Diseñado por Angelo Mario Pavia.",
+    "en": "The gelatin effect of the controls: a button squashes when pressed and wobbles when released. Designed by Angelo Mario Pavia."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «jelly» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"jelly\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "spring",
+    "reduce-motion",
+    "animation"
+   ]
+  },
+  {
+   "id": "reduce-motion",
+   "name": {
+    "es": "reducir movimiento",
+    "en": "reduce motion"
+   },
+   "short": {
+    "es": "Un ajuste de accesibilidad para quien se marea o distrae con animaciones. Cuando está activo, uikit apaga el jelly y los rebotes.",
+    "en": "An accessibility setting for people who get dizzy or distracted by animations. When on, uikit turns off jelly and bounces."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «reducir movimiento» en el escritorio de Linux y en las aplicaciones gráficas, con una analogía cotidiana y sin jerga.",
+    "en": "Explain to me like I'm a beginner what \"reduce motion\" is on the Linux desktop and in graphical applications, with an everyday analogy and no jargon."
+   },
+   "see_also": [
+    "jelly",
+    "animation"
+   ]
+  },
+  {
+   "id": "frame",
+   "name": {
+    "es": "fotograma",
+    "en": "frame"
+   },
+   "short": {
+    "es": "Una imagen de las muchas que se dibujan por segundo para dar sensación de movimiento. uikit solo dibuja cuando algo cambia.",
+    "en": "One of the many images drawn each second to give a feeling of movement. uikit only draws when something changes."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «fotograma»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"frame\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "animation",
+    "renderer"
+   ]
+  },
+  {
+   "id": "renderer",
+   "name": {
+    "es": "renderizador",
+    "en": "renderer"
+   },
+   "short": {
+    "es": "La parte que convierte tus widgets en píxeles usando la tarjeta gráfica. uikit usa Vulkan u OpenGL.",
+    "en": "The part that turns your widgets into pixels using the graphics card. uikit uses Vulkan or OpenGL."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «renderizador» en el escritorio de Linux y en las aplicaciones gráficas, con una analogía cotidiana y sin jerga.",
+    "en": "Explain to me like I'm a beginner what \"renderer\" is on the Linux desktop and in graphical applications, with an everyday analogy and no jargon."
+   },
+   "see_also": [
+    "gpu",
+    "vulkan",
+    "opengl"
+   ]
+  },
+  {
+   "id": "opengl",
+   "name": {
+    "es": "OpenGL",
+    "en": "OpenGL"
+   },
+   "short": {
+    "es": "Una forma clásica y muy extendida de hablar con la tarjeta gráfica para dibujar.",
+    "en": "A classic and widespread way of talking to the graphics card to draw."
+   },
+   "prompt": {
+    "es": "No soy experto: ¿qué es «OpenGL» en el mundo de las aplicaciones de escritorio y los gráficos? Cuéntamelo con una analogía sencilla.",
+    "en": "I'm not an expert: what is \"OpenGL\" in the world of desktop applications and graphics? Tell me with a simple analogy."
+   },
+   "see_also": [
+    "renderer",
+    "vulkan",
+    "gpu"
+   ]
+  },
+  {
+   "id": "vulkan",
+   "name": {
+    "es": "Vulkan",
+    "en": "Vulkan"
+   },
+   "short": {
+    "es": "Una forma moderna de hablar con la tarjeta gráfica, más directa. uikit la prefiere si está disponible.",
+    "en": "A modern, more direct way of talking to the graphics card. uikit prefers it when available."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «Vulkan» en el escritorio de Linux y en las aplicaciones gráficas, con una analogía cotidiana y sin jerga.",
+    "en": "Explain to me like I'm a beginner what \"Vulkan\" is on the Linux desktop and in graphical applications, with an everyday analogy and no jargon."
+   },
+   "see_also": [
+    "renderer",
+    "opengl",
+    "gpu"
+   ]
+  },
+  {
+   "id": "wayland",
+   "name": {
+    "es": "Wayland",
+    "en": "Wayland"
+   },
+   "short": {
+    "es": "El sistema moderno de Linux para mostrar ventanas en pantalla. Reemplaza a X11.",
+    "en": "Linux's modern system for showing windows on screen. It replaces X11."
+   },
+   "prompt": {
+    "es": "No soy experto: ¿qué es «Wayland» en el mundo de las aplicaciones de escritorio y los gráficos? Cuéntamelo con una analogía sencilla.",
+    "en": "I'm not an expert: what is \"Wayland\" in the world of desktop applications and graphics? Tell me with a simple analogy."
+   },
+   "see_also": [
+    "compositor",
+    "x11"
+   ]
+  },
+  {
+   "id": "x11",
+   "name": {
+    "es": "X11",
+    "en": "X11"
+   },
+   "short": {
+    "es": "El sistema clásico de Linux para mostrar ventanas, más antiguo que Wayland. Aún se usa.",
+    "en": "Linux's classic system for showing windows, older than Wayland. Still in use."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «X11» en el escritorio de Linux y en las aplicaciones gráficas, con una analogía cotidiana y sin jerga.",
+    "en": "Explain to me like I'm a beginner what \"X11\" is on the Linux desktop and in graphical applications, with an everyday analogy and no jargon."
+   },
+   "see_also": [
+    "wayland",
+    "xvfb"
+   ]
+  },
+  {
+   "id": "compositor",
+   "name": {
+    "es": "compositor",
+    "en": "compositor"
+   },
+   "short": {
+    "es": "El programa del escritorio que junta las ventanas de todas las apps y las pone en pantalla, con sombras y efectos. Como el montador de una película.",
+    "en": "The desktop program that gathers every app's windows and puts them on screen, with shadows and effects. Like a film editor."
+   },
+   "prompt": {
+    "es": "No soy experto: ¿qué es «compositor» en el mundo de las aplicaciones de escritorio y los gráficos? Cuéntamelo con una analogía sencilla.",
+    "en": "I'm not an expert: what is \"compositor\" in the world of desktop applications and graphics? Tell me with a simple analogy."
+   },
+   "see_also": [
+    "wayland",
+    "window"
+   ]
+  },
+  {
+   "id": "headless",
+   "name": {
+    "es": "sin pantalla",
+    "en": "headless"
+   },
+   "short": {
+    "es": "Ejecutar algo sin monitor real, en una pantalla virtual invisible. Sirve para probar y sacar capturas sin abrir ventanas en tu escritorio.",
+    "en": "Running something without a real monitor, on an invisible virtual screen. Useful for testing and taking screenshots without opening windows on your desktop."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «sin pantalla», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"headless\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "xvfb",
+    "screenshot",
+    "compositor"
+   ]
+  },
+  {
+   "id": "xvfb",
+   "name": {
+    "es": "Xvfb",
+    "en": "Xvfb"
+   },
+   "short": {
+    "es": "Un servidor X11 de mentira que dibuja en memoria en vez de en un monitor. Lo usamos para probar las apps sin pantalla.",
+    "en": "A fake X11 server that draws in memory instead of on a monitor. We use it to test apps without a screen."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «Xvfb» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"Xvfb\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "headless",
+    "x11"
+   ]
+  },
+  {
+   "id": "dbus",
+   "name": {
+    "es": "D-Bus",
+    "en": "D-Bus"
+   },
+   "short": {
+    "es": "El sistema por el que los programas de Linux se mandan mensajes entre sí, como un cartero interno del ordenador.",
+    "en": "The system programs on Linux use to send messages to each other, like the computer's internal mail carrier."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «D-Bus» en el escritorio de Linux y en las aplicaciones gráficas, con una analogía cotidiana y sin jerga.",
+    "en": "Explain to me like I'm a beginner what \"D-Bus\" is on the Linux desktop and in graphical applications, with an everyday analogy and no jargon."
+   },
+   "see_also": [
+    "app",
+    "environment-variable"
+   ]
+  },
+  {
+   "id": "screenshot",
+   "name": {
+    "es": "captura de pantalla",
+    "en": "screenshot"
+   },
+   "short": {
+    "es": "Una imagen PNG de lo que muestra la ventana. Con `UIKIT_SCREENSHOT=archivo.png` cualquier app de uikit guarda una y se cierra.",
+    "en": "A PNG image of what the window shows. With `UIKIT_SCREENSHOT=file.png` any uikit app saves one and quits."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «captura de pantalla» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"screenshot\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "headless",
+    "environment-variable"
+   ]
+  },
+  {
+   "id": "environment-variable",
+   "name": {
+    "es": "variable de entorno",
+    "en": "environment variable"
+   },
+   "short": {
+    "es": "Un ajuste con nombre que el sistema entrega a cada programa que lanzas, como `HOME` o `UIKIT_SCALE=2`. Se escribe antes del comando.",
+    "en": "A named setting the system hands to each program you launch, like `HOME` or `UIKIT_SCALE=2`. It is written before the command."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «variable de entorno», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"environment variable\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "shell",
+    "screenshot"
+   ]
+  },
+  {
+   "id": "gettext",
+   "name": {
+    "es": "gettext",
+    "en": "gettext"
+   },
+   "short": {
+    "es": "El sistema estándar de traducción de programas: el código lleva frases en un idioma y un archivo por idioma da la traducción.",
+    "en": "The standard program-translation system: the code carries phrases in one language and a file per language provides the translation."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «gettext» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"gettext\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "i18n",
+    "po-file",
+    "catalogue"
+   ]
+  },
+  {
+   "id": "i18n",
+   "name": {
+    "es": "i18n",
+    "en": "i18n"
+   },
+   "short": {
+    "es": "Abreviatura de «internacionalización» (18 letras entre la i y la n): preparar un programa para que pueda traducirse a otros idiomas.",
+    "en": "Short for \"internationalization\" (18 letters between the i and the n): preparing a program so it can be translated into other languages."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «i18n» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"i18n\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "gettext",
+    "locale",
+    "catalogue"
+   ]
+  },
+  {
+   "id": "catalogue",
+   "name": {
+    "es": "catálogo de traducciones",
+    "en": "translation catalogue"
+   },
+   "short": {
+    "es": "El archivo de un idioma con todas las frases traducidas. El programa lo consulta al mostrar cada texto.",
+    "en": "A language's file holding all the translated phrases. The program looks it up whenever it shows a text."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «catálogo de traducciones» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"translation catalogue\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "po-file",
+    "gettext",
+    "locale"
+   ]
+  },
+  {
+   "id": "po-file",
+   "name": {
+    "es": "archivo po",
+    "en": "po file"
+   },
+   "short": {
+    "es": "Un archivo de texto `.po` con pares «frase original / traducción» que escribe el traductor. Se compila a `.mo` para usarlo.",
+    "en": "A `.po` text file of \"original phrase / translation\" pairs written by the translator. It is compiled to `.mo` to be used."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «archivo po», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"po file\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "catalogue",
+    "gettext"
+   ]
+  },
+  {
+   "id": "locale",
+   "name": {
+    "es": "configuración regional",
+    "en": "locale"
+   },
+   "short": {
+    "es": "El idioma y las costumbres de un usuario (`es_ES`, `en_US`): textos, fechas y números.",
+    "en": "A user's language and customs (`es_ES`, `en_US`): texts, dates and numbers."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «configuración regional» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"locale\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "i18n",
+    "environment-variable"
+   ]
+  },
+  {
+   "id": "plural",
+   "name": {
+    "es": "plural",
+    "en": "plural"
+   },
+   "short": {
+    "es": "Los idiomas cambian la frase según la cantidad («1 archivo», «2 archivos»). Algunos idiomas tienen más formas que dos, y gettext las gestiona.",
+    "en": "Languages change the phrase with the quantity (\"1 file\", \"2 files\"). Some languages have more than two forms, and gettext handles them."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «plural» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"plural\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "gettext",
+    "i18n"
+   ]
+  },
+  {
+   "id": "settings",
+   "name": {
+    "es": "ajustes",
+    "en": "settings"
+   },
+   "short": {
+    "es": "Datos pequeños que tu app guarda entre ejecuciones (zoom, última carpeta). En uikit, `app.settings()` y un archivo en `~/.config/uikit/<nombre>/`.",
+    "en": "Small data your app keeps between runs (zoom, last folder). In uikit, `app.settings()` and a file in `~/.config/uikit/<name>/`."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «ajustes» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"settings\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "app",
+    "json"
+   ]
+  },
+  {
+   "id": "json",
+   "name": {
+    "es": "JSON",
+    "en": "JSON"
+   },
+   "short": {
+    "es": "Un formato de texto sencillo para guardar datos con nombres, como `{\"nombre\": \"Ana\", \"edad\": 12}`. Lo leen casi todos los lenguajes.",
+    "en": "A simple text format for storing named data, like `{\"name\": \"Ana\", \"age\": 12}`. Almost every language can read it."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «JSON» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"JSON\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "settings",
+    "string"
+   ]
+  },
+  {
+   "id": "icon",
+   "name": {
+    "es": "icono",
+    "en": "icon"
+   },
+   "short": {
+    "es": "Un dibujo pequeño que representa una acción o una app. uikit trae iconos propios (`Icon::Plus`) y puede usar los del tema del sistema.",
+    "en": "A small picture representing an action or an app. uikit ships its own icons (`Icon::Plus`) and can use the system theme's."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «icono» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"icon\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "svg"
+   ]
+  },
+  {
+   "id": "svg",
+   "name": {
+    "es": "SVG",
+    "en": "SVG"
+   },
+   "short": {
+    "es": "Un formato de imagen hecho de formas matemáticas, no de píxeles, así que se ve nítido a cualquier tamaño.",
+    "en": "An image format made of mathematical shapes, not pixels, so it stays sharp at any size."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «SVG» en el escritorio de Linux y en las aplicaciones gráficas, con una analogía cotidiana y sin jerga.",
+    "en": "Explain to me like I'm a beginner what \"SVG\" is on the Linux desktop and in graphical applications, with an everyday analogy and no jargon."
+   },
+   "see_also": [
+    "icon",
+    "hidpi"
+   ]
+  },
+  {
+   "id": "app-id",
+   "name": {
+    "es": "id de la aplicación",
+    "en": "app id"
+   },
+   "short": {
+    "es": "El nombre único de tu app, tipo `es.example.MiApp`, con el que el escritorio la reconoce para agrupar ventanas e iconos.",
+    "en": "The unique name of your app, like `es.example.MyApp`, by which the desktop recognises it to group windows and icons."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «id de la aplicación» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"app id\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "reverse-dns"
+   ]
+  },
+  {
+   "id": "reverse-dns",
+   "name": {
+    "es": "DNS inverso",
+    "en": "reverse-DNS naming"
+   },
+   "short": {
+    "es": "Una costumbre para nombres únicos: tu dominio al revés (`inled.es` pasa a `es.inled`) más el nombre de la app.",
+    "en": "A convention for unique names: your domain backwards (`inled.es` becomes `es.inled`) plus the app name."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «DNS inverso»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"reverse-DNS naming\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "app-id"
+   ]
+  },
+  {
+   "id": "soname",
+   "name": {
+    "es": "soname",
+    "en": "soname"
+   },
+   "short": {
+    "es": "El nombre con número de versión de una librería compartida (`libuikit.so.0`). Cambia cuando se rompe la compatibilidad.",
+    "en": "The version-numbered name of a shared library (`libuikit.so.0`). It changes when compatibility breaks."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «soname» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"soname\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "shared-library",
+    "abi"
+   ]
+  },
+  {
+   "id": "abi",
+   "name": {
+    "es": "ABI",
+    "en": "ABI"
+   },
+   "short": {
+    "es": "El «contrato» binario de una librería ya compilada: cómo se llaman sus funciones y cómo se colocan sus datos. Si cambia, los programas antiguos dejan de funcionar.",
+    "en": "The binary \"contract\" of an already compiled library: how its functions are called and how its data is laid out. If it changes, old programs stop working."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «ABI», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"ABI\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "soname",
+    "c-api"
+   ]
+  },
+  {
+   "id": "c-api",
+   "name": {
+    "es": "API de C",
+    "en": "C API"
+   },
+   "short": {
+    "es": "La puerta de entrada a uikit pensada para otros lenguajes: funciones simples de C (`uikit_c.h`) que Python y Rust pueden llamar.",
+    "en": "uikit's entry point meant for other languages: plain C functions (`uikit_c.h`) that Python and Rust can call."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «API de C» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"C API\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "binding",
+    "abi"
+   ]
+  },
+  {
+   "id": "binding",
+   "name": {
+    "es": "binding",
+    "en": "binding"
+   },
+   "short": {
+    "es": "Un puente que te permite usar una librería escrita en un lenguaje desde otro. Los de uikit permiten usarlo desde Python y Rust.",
+    "en": "A bridge that lets you use a library written in one language from another. uikit's let you use it from Python and Rust."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «binding» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"binding\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "c-api",
+    "ctypes",
+    "python"
+   ]
+  },
+  {
+   "id": "ctypes",
+   "name": {
+    "es": "ctypes",
+    "en": "ctypes"
+   },
+   "short": {
+    "es": "El módulo de Python que permite llamar funciones de librerías compartidas hechas en C. Así funciona el binding de Python de uikit.",
+    "en": "The Python module that lets you call functions of C shared libraries. This is how uikit's Python binding works."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo Python desde cero. ¿Qué es «ctypes» y para qué sirve? Explícalo con una analogía y un ejemplo corto comentado.",
+    "en": "I'm learning Python from scratch. What is \"ctypes\" and what is it for? Explain it with an analogy and a short commented example."
+   },
+   "see_also": [
+    "python",
+    "binding"
+   ]
+  },
+  {
+   "id": "python",
+   "name": {
+    "es": "Python",
+    "en": "Python"
+   },
+   "short": {
+    "es": "Un lenguaje de programación muy legible, ideal para aprender. Con `pulsar_uikit` creas ventanas de uikit sin compilar nada.",
+    "en": "A very readable programming language, ideal for learning. With `pulsar_uikit` you create uikit windows without compiling anything."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «Python» en Python, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"Python\" is in Python, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "ctypes",
+    "virtual-environment",
+    "pip"
+   ]
+  },
+  {
+   "id": "virtual-environment",
+   "name": {
+    "es": "entorno virtual",
+    "en": "virtual environment"
+   },
+   "short": {
+    "es": "Una carpeta con su propia copia de Python y de paquetes para un proyecto, para no mezclarlos con los del sistema.",
+    "en": "A folder with its own Python and packages for one project, so they do not mix with the system's."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo Python desde cero. ¿Qué es «entorno virtual» y para qué sirve? Explícalo con una analogía y un ejemplo corto comentado.",
+    "en": "I'm learning Python from scratch. What is \"virtual environment\" and what is it for? Explain it with an analogy and a short commented example."
+   },
+   "see_also": [
+    "python",
+    "pip"
+   ]
+  },
+  {
+   "id": "pip",
+   "name": {
+    "es": "pip",
+    "en": "pip"
+   },
+   "short": {
+    "es": "El instalador de paquetes de Python. `pip install nombre` baja e instala una librería de Python.",
+    "en": "Python's package installer. `pip install name` downloads and installs a Python library."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «pip» en Python, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"pip\" is in Python, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "python",
+    "virtual-environment",
+    "package-manager"
+   ]
+  },
+  {
+   "id": "rust",
+   "name": {
+    "es": "Rust",
+    "en": "Rust"
+   },
+   "short": {
+    "es": "Un lenguaje rápido y seguro: su compilador impide muchos fallos de memoria antes de que ejecutes nada.",
+    "en": "A fast and safe language: its compiler prevents many memory bugs before you run anything."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo Rust desde cero. ¿Qué es «Rust»? Explícalo con una analogía de la vida diaria y un ejemplo corto comentado.",
+    "en": "I'm learning Rust from scratch. What is \"Rust\"? Explain it with a real-life analogy and a short commented example."
+   },
+   "see_also": [
+    "cargo",
+    "ownership",
+    "crate"
+   ]
+  },
+  {
+   "id": "cargo",
+   "name": {
+    "es": "cargo",
+    "en": "Cargo"
+   },
+   "short": {
+    "es": "La herramienta de Rust que crea proyectos, baja dependencias, compila y ejecuta: `cargo run`.",
+    "en": "Rust's tool that creates projects, fetches dependencies, builds and runs: `cargo run`."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «cargo» en el lenguaje Rust, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"Cargo\" is in the Rust language, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "rust",
+    "crate"
+   ]
+  },
+  {
+   "id": "crate",
+   "name": {
+    "es": "crate",
+    "en": "crate"
+   },
+   "short": {
+    "es": "Un paquete de Rust, como una caja de código reutilizable. `pulsar-uikit` es un crate.",
+    "en": "A Rust package, like a box of reusable code. `pulsar-uikit` is a crate."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo Rust desde cero. ¿Qué es «crate»? Explícalo con una analogía de la vida diaria y un ejemplo corto comentado.",
+    "en": "I'm learning Rust from scratch. What is \"crate\"? Explain it with a real-life analogy and a short commented example."
+   },
+   "see_also": [
+    "cargo",
+    "rust"
+   ]
+  },
+  {
+   "id": "ownership",
+   "name": {
+    "es": "propiedad",
+    "en": "ownership"
+   },
+   "short": {
+    "es": "La regla de Rust: cada dato tiene un único dueño, y cuando el dueño termina el dato se libera. Evita fallos de memoria sin recolector.",
+    "en": "Rust's rule: every piece of data has a single owner, and when the owner ends the data is freed. It prevents memory bugs without a garbage collector."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «propiedad» en el lenguaje Rust, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"ownership\" is in the Rust language, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "rust",
+    "closure",
+    "shared-ptr"
+   ]
+  },
+  {
+   "id": "result-type",
+   "name": {
+    "es": "Result",
+    "en": "Result"
+   },
+   "short": {
+    "es": "El tipo de Rust que dice «salió bien» (`Ok`) o «salió mal» (`Err`). Con `?` pasas el error hacia arriba.",
+    "en": "The Rust type saying \"it worked\" (`Ok`) or \"it failed\" (`Err`). With `?` you pass the error upwards."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo Rust desde cero. ¿Qué es «Result»? Explícalo con una analogía de la vida diaria y un ejemplo corto comentado.",
+    "en": "I'm learning Rust from scratch. What is \"Result\"? Explain it with a real-life analogy and a short commented example."
+   },
+   "see_also": [
+    "rust",
+    "runtime-error"
+   ]
+  },
+  {
+   "id": "closure",
+   "name": {
+    "es": "clausura",
+    "en": "closure"
+   },
+   "short": {
+    "es": "Una función sin nombre que recuerda las variables de alrededor. En Rust se escribe con dos barras verticales y `move`; es el equivalente de la lambda de C++.",
+    "en": "A nameless function that remembers the variables around it. In Rust it is written with two vertical bars and `move`; it is the equivalent of the C++ lambda."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «clausura» en el lenguaje Rust, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"closure\" is in the Rust language, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "lambda",
+    "callback",
+    "rust"
+   ]
+  },
+  {
+   "id": "trait",
+   "name": {
+    "es": "trait",
+    "en": "trait"
+   },
+   "short": {
+    "es": "Una lista de habilidades que un tipo de Rust promete tener, como una etiqueta «sabe nadar». Permite compartir comportamiento.",
+    "en": "A list of abilities a Rust type promises to have, like a \"can swim\" tag. It lets types share behaviour."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo Rust desde cero. ¿Qué es «trait»? Explícalo con una analogía de la vida diaria y un ejemplo corto comentado.",
+    "en": "I'm learning Rust from scratch. What is \"trait\"? Explain it with a real-life analogy and a short commented example."
+   },
+   "see_also": [
+    "rust",
+    "class"
+   ]
+  },
+  {
+   "id": "git",
+   "name": {
+    "es": "git",
+    "en": "git"
+   },
+   "short": {
+    "es": "Un programa que guarda el historial de cambios de tu código, como las versiones de un documento, y permite trabajar varias personas a la vez.",
+    "en": "A program that keeps your code's history of changes, like versions of a document, and lets several people work at once."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «git» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"git\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "repository",
+    "issue"
+   ]
+  },
+  {
+   "id": "repository",
+   "name": {
+    "es": "repositorio",
+    "en": "repository"
+   },
+   "short": {
+    "es": "La carpeta de un proyecto con todo su historial de git, normalmente alojada en GitHub.",
+    "en": "A project's folder with its whole git history, usually hosted on GitHub."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «repositorio», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"repository\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "git",
+    "issue"
+   ]
+  },
+  {
+   "id": "issue",
+   "name": {
+    "es": "issue",
+    "en": "issue"
+   },
+   "short": {
+    "es": "Una nota en GitHub donde se cuenta un error o una idea y se conversa sobre ella. Es el sitio para pedir ayuda sobre un proyecto.",
+    "en": "A note on GitHub where a bug or an idea is described and discussed. It is the place to ask for help about a project."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «issue»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"issue\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "repository",
+    "git"
+   ]
+  },
+  {
+   "id": "unit-test",
+   "name": {
+    "es": "test unitario",
+    "en": "unit test"
+   },
+   "short": {
+    "es": "Un programa pequeño que comprueba que una pieza concreta de código hace lo que debe, como un cuestionario de una sola pregunta.",
+    "en": "A small program that checks a specific piece of code does what it should, like a one-question quiz."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «test unitario»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"unit test\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": []
+  },
+  {
+   "id": "media-player",
+   "name": {
+    "es": "reproductor",
+    "en": "media player"
+   },
+   "short": {
+    "es": "Un programa o clase que reproduce audio y vídeo. En uikit, `MediaPlayer` abre un archivo, decodifica y te da los fotogramas.",
+    "en": "A program or class that plays audio and video. In uikit, `MediaPlayer` opens a file, decodes it and hands you the frames."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «reproductor» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"media player\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "audio",
+    "ffmpeg"
+   ]
+  },
+  {
+   "id": "audio",
+   "name": {
+    "es": "audio",
+    "en": "audio"
+   },
+   "short": {
+    "es": "El sonido en el ordenador, enviado a los altavoces en trocitos numéricos muy seguidos. uikit lo gestiona con `AudioOutput`.",
+    "en": "Sound in the computer, sent to the speakers as a very rapid stream of numbers. uikit handles it with `AudioOutput`."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «audio»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"audio\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "media-player",
+    "ffmpeg"
+   ]
+  },
+  {
+   "id": "ffmpeg",
+   "name": {
+    "es": "FFmpeg",
+    "en": "FFmpeg"
+   },
+   "short": {
+    "es": "Un conjunto de librerías que sabe leer y decodificar casi cualquier formato de audio y vídeo. El `MediaPlayer` de uikit se apoya en él.",
+    "en": "A set of libraries that can read and decode almost any audio and video format. uikit's `MediaPlayer` builds on it."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «FFmpeg», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"FFmpeg\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "media-player",
+    "audio"
+   ]
+  },
+  {
+   "id": "shortcut",
+   "name": {
+    "es": "atajo de teclado",
+    "en": "keyboard shortcut"
+   },
+   "short": {
+    "es": "Una combinación de teclas que hace algo rápido, como Ctrl+S para guardar. En uikit lo captas con `window.onKey`.",
+    "en": "A key combination that does something fast, like Ctrl+S to save. In uikit you catch it with `window.onKey`."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «atajo de teclado»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"keyboard shortcut\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "keyboard-event",
+    "menu"
+   ]
+  },
+  {
+   "id": "focus",
+   "name": {
+    "es": "foco",
+    "en": "focus"
+   },
+   "short": {
+    "es": "El control que recibirá lo que teclees ahora. Se mueve con Tab y se ve con un anillo alrededor.",
+    "en": "The control that will receive what you type now. It moves with Tab and shows a ring around it."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «foco» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"focus\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "keyboard-event",
+    "text-field"
+   ]
+  },
+  {
+   "id": "pointer-event",
+   "name": {
+    "es": "evento de puntero",
+    "en": "pointer event"
+   },
+   "short": {
+    "es": "Lo que ocurre con el ratón o el dedo: pulsar, mover, soltar. Llega con la posición y el botón usado.",
+    "en": "What happens with the mouse or finger: press, move, release. It arrives with the position and the button used."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «evento de puntero» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"pointer event\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "event",
+    "cursor"
+   ]
+  },
+  {
+   "id": "keyboard-event",
+   "name": {
+    "es": "evento de teclado",
+    "en": "keyboard event"
+   },
+   "short": {
+    "es": "Una pulsación de tecla, con qué tecla fue y qué modificadores (Ctrl, Mayús) estaban apretados.",
+    "en": "A key press, with which key it was and which modifiers (Ctrl, Shift) were held."
+   },
+   "prompt": {
+    "es": "Estoy aprendiendo a crear aplicaciones de escritorio con uikit, una librería de interfaces gráficas en C++. Explícame como a un principiante qué es «evento de teclado» en una interfaz gráfica, con una analogía y un ejemplo muy sencillo en C++.",
+    "en": "I'm learning to build desktop apps with uikit, a C++ GUI library. Explain like I'm a beginner what \"keyboard event\" is in a graphical interface, with an analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "event",
+    "shortcut",
+    "focus"
+   ]
+  },
+  {
+   "id": "drag-and-drop",
+   "name": {
+    "es": "arrastrar y soltar",
+    "en": "drag and drop"
+   },
+   "short": {
+    "es": "Coger algo con el ratón, moverlo y soltarlo en otro sitio. En uikit, una ventana puede recibir archivos arrastrados con `onFilesDropped`.",
+    "en": "Grabbing something with the mouse, moving it and dropping it elsewhere. In uikit a window can receive dragged files with `onFilesDropped`."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «arrastrar y soltar»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"drag and drop\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "pointer-event",
+    "window"
+   ]
+  },
+  {
+   "id": "cursor",
+   "name": {
+    "es": "cursor",
+    "en": "cursor"
+   },
+   "short": {
+    "es": "El dibujito que sigue al ratón (flecha, mano, I del texto). Cambia según lo que haya debajo.",
+    "en": "The little picture that follows the mouse (arrow, hand, text I-beam). It changes depending on what is under it."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «cursor» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"cursor\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "pointer-event"
+   ]
+  },
+  {
+   "id": "text-input",
+   "name": {
+    "es": "entrada de texto",
+    "en": "text input"
+   },
+   "short": {
+    "es": "El texto que el usuario teclea, incluidos acentos y caracteres compuestos que se escriben en varios pasos (como en japonés).",
+    "en": "The text the user types, including accents and composed characters written in several steps (like in Japanese)."
+   },
+   "prompt": {
+    "es": "Soy principiante en interfaces gráficas con C++. ¿Qué es «entrada de texto» (en el contexto de una librería de widgets como uikit) y para qué se usa? Dame una analogía cotidiana y un ejemplo mínimo.",
+    "en": "I'm a beginner at GUI programming with C++. What is \"text input\" (in a widget library such as uikit) and what is it used for? Give me an everyday analogy and a minimal example."
+   },
+   "see_also": [
+    "text-field",
+    "keyboard-event"
+   ]
+  },
+  {
+   "id": "scroll",
+   "name": {
+    "es": "desplazamiento",
+    "en": "scrolling"
+   },
+   "short": {
+    "es": "Mover el contenido hacia arriba o abajo con la rueda del ratón o dos dedos en el panel táctil.",
+    "en": "Moving content up or down with the mouse wheel or two fingers on the touchpad."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «desplazamiento» en informática, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what \"scrolling\" is in computing, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "scroll-view",
+    "pointer-event"
+   ]
+  },
+  {
+   "id": "sdl3",
+   "name": {
+    "es": "SDL3",
+    "en": "SDL3"
+   },
+   "short": {
+    "es": "Una librería que abre ventanas y recibe teclado y ratón en muchos sistemas. uikit la usa por debajo para hablar con el sistema.",
+    "en": "A library that opens windows and receives keyboard and mouse input on many systems. uikit uses it underneath to talk to the system."
+   },
+   "prompt": {
+    "es": "No soy experto: ¿qué es «SDL3» en el mundo de las aplicaciones de escritorio y los gráficos? Cuéntamelo con una analogía sencilla.",
+    "en": "I'm not an expert: what is \"SDL3\" in the world of desktop applications and graphics? Tell me with a simple analogy."
+   },
+   "see_also": [
+    "window",
+    "wayland"
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": {
+    "es": "GPU",
+    "en": "GPU"
+   },
+   "short": {
+    "es": "La tarjeta gráfica o el chip dentro del procesador que dibuja imágenes muy deprisa, haciendo miles de cálculos a la vez.",
+    "en": "The graphics card or chip inside the processor that draws images very fast, doing thousands of calculations at once."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «GPU» en el escritorio de Linux y en las aplicaciones gráficas, con una analogía cotidiana y sin jerga.",
+    "en": "Explain to me like I'm a beginner what \"GPU\" is on the Linux desktop and in graphical applications, with an everyday analogy and no jargon."
+   },
+   "see_also": [
+    "renderer",
+    "vulkan"
+   ]
+  },
+  {
+   "id": "hidpi",
+   "name": {
+    "es": "alta densidad de píxeles",
+    "en": "HiDPI"
+   },
+   "short": {
+    "es": "Pantallas con muchísimos píxeles para su tamaño, donde todo se vería minúsculo si no se escalara. Por eso uikit mide en puntos.",
+    "en": "Displays with very many pixels for their size, where everything would look tiny without scaling. That is why uikit measures in points."
+   },
+   "prompt": {
+    "es": "No soy experto: ¿qué es «alta densidad de píxeles» en el mundo de las aplicaciones de escritorio y los gráficos? Cuéntamelo con una analogía sencilla.",
+    "en": "I'm not an expert: what is \"HiDPI\" in the world of desktop applications and graphics? Tell me with a simple analogy."
+   },
+   "see_also": [
+    "point",
+    "scale"
+   ]
+  },
+  {
+   "id": "terminal",
+   "name": {
+    "es": "terminal",
+    "en": "terminal"
+   },
+   "short": {
+    "es": "La ventana donde escribes órdenes de texto al ordenador en vez de hacer clic. Ahí ejecutas `cmake` o `./hola`.",
+    "en": "The window where you type text commands to the computer instead of clicking. That is where you run `cmake` or `./hello`."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «terminal», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"terminal\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "shell",
+    "path"
+   ]
+  },
+  {
+   "id": "shell",
+   "name": {
+    "es": "intérprete de órdenes",
+    "en": "shell"
+   },
+   "short": {
+    "es": "El programa dentro del terminal que entiende lo que escribes (bash, zsh, fish) y lanza los programas.",
+    "en": "The program inside the terminal that understands what you type (bash, zsh, fish) and launches programs."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «intérprete de órdenes» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"shell\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "terminal",
+    "path"
+   ]
+  },
+  {
+   "id": "path",
+   "name": {
+    "es": "ruta",
+    "en": "path"
+   },
+   "short": {
+    "es": "La dirección de un archivo o carpeta, como `/home/ana/proyecto/main.cpp`. Es relativa si parte de donde estás.",
+    "en": "The address of a file or folder, like `/home/ana/project/main.cpp`. It is relative if it starts from where you are."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «ruta», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"path\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "terminal",
+    "shell"
+   ]
+  },
+  {
+   "id": "root-privileges",
+   "name": {
+    "es": "permisos de administrador",
+    "en": "root privileges"
+   },
+   "short": {
+    "es": "El permiso para cambiar cosas del sistema entero, como instalar programas. Se pide con `sudo` delante del comando.",
+    "en": "The permission to change things on the whole system, like installing programs. You ask for it with `sudo` before the command."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «permisos de administrador» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"root privileges\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "pacman",
+    "apt",
+    "terminal"
+   ]
+  },
+  {
+   "id": "compile-error",
+   "name": {
+    "es": "error de compilación",
+    "en": "compile error"
+   },
+   "short": {
+    "es": "Un mensaje del compilador porque el código está mal escrito (falta un `;`, un nombre mal puesto). Se lee de arriba abajo: el primero suele ser la causa.",
+    "en": "A message from the compiler because the code is badly written (a missing `;`, a misspelt name). Read from the top: the first one is usually the cause."
+   },
+   "prompt": {
+    "es": "Soy principiante y uso Linux (Arch o Debian). Explícame qué es «error de compilación», para qué sirve al programar y cómo se usa, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "I'm a beginner using Linux (Arch or Debian). Explain what \"compile error\" is, what it is for when programming and how it is used, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "compiler",
+    "linker-error"
+   ]
+  },
+  {
+   "id": "linker-error",
+   "name": {
+    "es": "error de enlazado",
+    "en": "linker error"
+   },
+   "short": {
+    "es": "Un fallo al unir tu código con las librerías, típicamente «undefined reference». Suele significar que falta una librería en CMake.",
+    "en": "A failure when joining your code with the libraries, typically \"undefined reference\". It usually means a library is missing in CMake."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «error de enlazado» en Linux cuando desarrollo programas, con una analogía de la vida diaria y los comandos más básicos de ejemplo.",
+    "en": "Explain to me like I'm a beginner what \"linker error\" is on Linux when I develop programs, with a real-life analogy and the most basic example commands."
+   },
+   "see_also": [
+    "linking",
+    "target"
+   ]
+  },
+  {
+   "id": "segfault",
+   "name": {
+    "es": "fallo de segmentación",
+    "en": "segfault"
+   },
+   "short": {
+    "es": "El programa intentó usar memoria que no era suya y el sistema lo mató. Suele pasar al usar algo que ya se destruyó.",
+    "en": "The program tried to use memory that was not its own and the system killed it. It often happens when using something that was already destroyed."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «fallo de segmentación» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"segfault\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "runtime-error"
+   ]
+  },
+  {
+   "id": "runtime-error",
+   "name": {
+    "es": "error en ejecución",
+    "en": "runtime error"
+   },
+   "short": {
+    "es": "Un fallo que aparece cuando el programa ya está corriendo, no al compilar. Por ejemplo dividir entre cero.",
+    "en": "A failure that shows up while the program is already running, not when compiling. For example dividing by zero."
+   },
+   "prompt": {
+    "es": "Soy nuevo en programación. ¿Qué significa «error en ejecución»? Explícalo con palabras sencillas, una analogía y un ejemplo corto.",
+    "en": "I'm new to programming. What does \"runtime error\" mean? Explain it in plain words, with an analogy and a short example."
+   },
+   "see_also": [
+    "compile-error",
+    "segfault"
+   ]
+  },
+  {
+   "id": "main-function",
+   "name": {
+    "es": "función main",
+    "en": "main function"
+   },
+   "short": {
+    "es": "La función `main` donde empieza a ejecutarse todo programa de C++. Cuando termina, el programa acaba.",
+    "en": "The `main` function where every C++ program starts running. When it ends, the program ends."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «función main», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"main function\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "function",
+    "app"
+   ]
+  },
+  {
+   "id": "return-value",
+   "name": {
+    "es": "valor de retorno",
+    "en": "return value"
+   },
+   "short": {
+    "es": "Lo que una función devuelve al terminar, con `return`. En `main`, el 0 significa «todo bien».",
+    "en": "What a function gives back when it finishes, with `return`. In `main`, 0 means \"all went well\"."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «valor de retorno» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"return value\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "function",
+    "main-function"
+   ]
+  },
+  {
+   "id": "string",
+   "name": {
+    "es": "cadena de texto",
+    "en": "string"
+   },
+   "short": {
+    "es": "Un trozo de texto, como `\"Hola\"`. En C++ lo habitual es `std::string`.",
+    "en": "A piece of text, like `\"Hello\"`. In C++ the usual type is `std::string`."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «cadena de texto» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"string\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "std-string",
+    "variable"
+   ]
+  },
+  {
+   "id": "integer",
+   "name": {
+    "es": "entero",
+    "en": "integer"
+   },
+   "short": {
+    "es": "Un número sin decimales (`int`), como 3 o -10. Sirve para contar cosas.",
+    "en": "A number without decimals (`int`), like 3 or -10. It is for counting things."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «entero», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"integer\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "float",
+    "variable"
+   ]
+  },
+  {
+   "id": "float",
+   "name": {
+    "es": "número decimal",
+    "en": "floating-point number"
+   },
+   "short": {
+    "es": "Un número con parte decimal (`float` o `double`), como 3.14. No es exacto del todo: 0.1 + 0.2 no da justo 0.3.",
+    "en": "A number with a decimal part (`float` or `double`), like 3.14. It is not perfectly exact: 0.1 + 0.2 is not exactly 0.3."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «número decimal» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"floating-point number\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "integer",
+    "variable"
+   ]
+  },
+  {
+   "id": "loop",
+   "name": {
+    "es": "bucle",
+    "en": "loop"
+   },
+   "short": {
+    "es": "Una instrucción para repetir código varias veces, como `for (int i = 0; i < 5; ++i)`. Útil para crear muchas filas.",
+    "en": "An instruction to repeat code several times, like `for (int i = 0; i < 5; ++i)`. Useful to create many rows."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «bucle», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"loop\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "std-vector"
+   ]
+  },
+  {
+   "id": "if-else",
+   "name": {
+    "es": "condicional",
+    "en": "conditional"
+   },
+   "short": {
+    "es": "Una decisión en el código: «si esto es cierto haz A, si no haz B», con `if` y `else`.",
+    "en": "A decision in code: \"if this is true do A, otherwise do B\", using `if` and `else`."
+   },
+   "prompt": {
+    "es": "Soy principiante en programación. ¿Qué significa «condicional» en C++? Explícalo paso a paso, con una analogía de la vida diaria y un ejemplo corto de código.",
+    "en": "I'm new to programming. What does \"conditional\" mean in C++? Explain it step by step, with a real-life analogy and a short code example."
+   },
+   "see_also": [
+    "function"
+   ]
+  },
+  {
+   "id": "enum",
+   "name": {
+    "es": "enumeración",
+    "en": "enum"
+   },
+   "short": {
+    "es": "Una lista cerrada de opciones con nombre, como `ButtonStyle::Prominent` o `ButtonStyle::Borderless`. Evita escribir números mágicos.",
+    "en": "A closed list of named options, like `ButtonStyle::Prominent` or `ButtonStyle::Borderless`. It avoids magic numbers."
+   },
+   "prompt": {
+    "es": "Quiero aprender C++ desde cero: explícame qué es «enumeración», para qué sirve y muéstrame un ejemplo mínimo comentado línea a línea.",
+    "en": "I want to learn C++ from scratch: what is \"enum\", what is it for? Show me a minimal example explained line by line."
+   },
+   "see_also": [
+    "struct",
+    "class"
+   ]
+  },
+  {
+   "id": "struct",
+   "name": {
+    "es": "estructura",
+    "en": "struct"
+   },
+   "short": {
+    "es": "Un grupo de datos con nombre guardados juntos, como una ficha: `WindowOptions` agrupa título, ancho y alto.",
+    "en": "A group of named data kept together, like an index card: `WindowOptions` groups title, width and height."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es «estructura» en programación con C++, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a complete beginner what \"struct\" is in C++ programming, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "class",
+    "designated-initializer"
+   ]
+  },
+  {
+   "id": "data-race",
+   "name": {
+    "es": "condición de carrera",
+    "en": "data race"
+   },
+   "short": {
+    "es": "Un fallo que ocurre cuando dos hilos tocan los mismos datos a la vez sin coordinarse: el resultado cambia según quién llegue antes. Por eso en uikit solo el hilo de la interfaz toca los widgets.",
+    "en": "A bug that happens when two threads touch the same data at the same time without coordinating: the result depends on who gets there first. That is why in uikit only the UI thread touches widgets."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es una condición de carrera (data race) entre hilos en programación, con una analogía cotidiana y un ejemplo muy sencillo en C++.",
+    "en": "Explain to me like I'm a beginner what a data race between threads is in programming, with an everyday analogy and a very simple C++ example."
+   },
+   "see_also": [
+    "thread",
+    "ui-thread"
+   ]
+  },
+  {
+   "id": "sampling",
+   "name": {
+    "es": "muestreo",
+    "en": "sampling"
+   },
+   "short": {
+    "es": "Preguntar el valor de algo en un instante concreto en vez de calcular todo de antemano. Así funcionan las animaciones de uikit: en cada fotograma se pregunta «¿cuánto vale ahora?».",
+    "en": "Asking for the value of something at one exact moment instead of computing everything beforehand. This is how uikit animations work: every frame asks \"what is the value now?\"."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué significa muestrear una animación (calcular su valor en cada fotograma según el tiempo) en programación gráfica, con una analogía y un ejemplo sencillo.",
+    "en": "Explain to me like I'm a beginner what it means to sample an animation (compute its value on every frame from the elapsed time) in graphics programming, with an analogy and a simple example."
+   },
+   "see_also": [
+    "animation",
+    "frame"
+   ]
+  },
+  {
+   "id": "refraction",
+   "name": {
+    "es": "refracción",
+    "en": "refraction"
+   },
+   "short": {
+    "es": "La curvatura de la luz al atravesar un cristal, como un vaso de agua que deforma lo que hay detrás. El Liquid Glass de uikit la imita en los bordes del cristal.",
+    "en": "The bending of light as it passes through glass, like a glass of water that distorts what is behind it. uikit's Liquid Glass imitates it at the edges of the glass."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es la refracción de la luz y cómo la imita un efecto de cristal líquido en una interfaz gráfica, con una analogía cotidiana.",
+    "en": "Explain to me like I'm a beginner what refraction of light is and how a liquid glass effect imitates it in a user interface, with an everyday analogy."
+   },
+   "see_also": [
+    "liquid-glass",
+    "blur"
+   ]
+  },
+  {
+   "id": "mo-file",
+   "name": {
+    "es": "archivo .mo",
+    "en": "mo file"
+   },
+   "short": {
+    "es": "La versión compilada y rápida de leer de un archivo .po de traducciones. Se genera con la herramienta msgfmt y es lo que el programa carga en tiempo de ejecución.",
+    "en": "The compiled, fast-to-read version of a .po translation file. It is produced with the msgfmt tool and is what the program loads at run time."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es un archivo .mo de gettext, cómo se crea a partir de un .po con msgfmt y cómo lo usa un programa en Linux.",
+    "en": "Explain to me like I'm a beginner what a gettext .mo file is, how it is made from a .po file with msgfmt, and how a program on Linux uses it."
+   },
+   "see_also": [
+    "po-file",
+    "gettext"
+   ]
+  },
+  {
+   "id": "parsing",
+   "name": {
+    "es": "convertir texto en número",
+    "en": "parsing"
+   },
+   "short": {
+    "es": "Convertir un texto como «12» en un valor que el programa pueda usar (un número), comprobando que de verdad es válido. Si el usuario escribe «abc», hay que avisar en vez de romperse.",
+    "en": "Turning a text such as \"12\" into a value the program can use (a number), checking that it is really valid. If the user types \"abc\" you must warn them instead of crashing."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es el parsing (convertir un texto en un número) en C++ y cómo comprobar errores cuando el texto no es válido, con un ejemplo sencillo.",
+    "en": "Explain to me like I'm a beginner what parsing (turning a text into a number) is in C++ and how to check for errors when the text is not valid, with a simple example."
+   },
+   "see_also": [
+    "std-string",
+    "exception"
+   ]
+  },
+  {
+   "id": "exception",
+   "name": {
+    "es": "excepción",
+    "en": "exception"
+   },
+   "short": {
+    "es": "Un aviso de error que lanza una función cuando no puede hacer su trabajo (por ejemplo convertir «abc» en número) y que interrumpe el programa hasta que algún código lo atrapa con try/catch.",
+    "en": "An error signal a function throws when it cannot do its job (for example turning \"abc\" into a number); it interrupts the program until some code catches it with try/catch."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es una excepción en programación (try/catch), con una analogía cotidiana y un ejemplo muy sencillo en C++ y en Python.",
+    "en": "Explain to me like I'm a beginner what an exception is in programming (try/catch), with an everyday analogy and a very simple example in C++ and Python."
+   },
+   "see_also": [
+    "parsing",
+    "runtime-error"
+   ]
+  },
+  {
+   "id": "switch-case",
+   "name": {
+    "es": "switch",
+    "en": "switch"
+   },
+   "short": {
+    "es": "Una instrucción que elige entre varios casos según el valor de una variable, como un cartel de «si es lunes..., si es martes...» en una sola pieza.",
+    "en": "A statement that chooses between several cases according to the value of a variable, like a \"if Monday..., if Tuesday...\" sign in one piece."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es la instrucción switch/case en C++, con un ejemplo muy sencillo y cuándo usarla en vez de if/else.",
+    "en": "Explain to me like I'm a beginner what the switch/case statement is in C++, with a very simple example and when to use it instead of if/else."
+   },
+   "see_also": [
+    "if-else",
+    "enum"
+   ]
+  },
+  {
+   "id": "decorator",
+   "name": {
+    "es": "decorador",
+    "en": "decorator"
+   },
+   "short": {
+    "es": "En Python, una línea que empieza por @ y se pone encima de una función para registrarla o modificarla. Aquí le dice a un botón «ejecuta esta función al pulsar».",
+    "en": "In Python, a line starting with @ placed above a function that registers or modifies it. Here it tells a button \"run this function on click\"."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es un decorador (@) en Python, con una analogía cotidiana y un ejemplo muy sencillo con un botón.",
+    "en": "Explain to me like I'm a beginner what a decorator (@) is in Python, with an everyday analogy and a very simple example with a button."
+   },
+   "see_also": [
+    "callback",
+    "python"
+   ]
+  },
+  {
+   "id": "context-manager",
+   "name": {
+    "es": "bloque with",
+    "en": "with block"
+   },
+   "short": {
+    "es": "En Python, la instrucción with: prepara algo, ejecuta el bloque con sangría y lo limpia al terminar, incluso si hay un error. En pulsar_uikit sirve para anidar widgets dentro de una ventana o una pila.",
+    "en": "In Python, the with statement: it prepares something, runs the indented block and cleans up afterwards, even on errors. In pulsar_uikit it nests widgets inside a window or a stack."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es el bloque with (gestor de contexto) en Python, con una analogía cotidiana y un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what the with block (context manager) is in Python, with an everyday analogy and a very simple example."
+   },
+   "see_also": [
+    "python",
+    "decorator"
+   ]
+  },
+  {
+   "id": "pkg-config",
+   "name": {
+    "es": "pkg-config",
+    "en": "pkg-config"
+   },
+   "short": {
+    "es": "Una herramienta de línea de comandos que dice al compilador dónde están las cabeceras y los archivos de una librería (lee archivos .pc). Cargo la usa para encontrar uikit-c.",
+    "en": "A small command-line tool that tells compilers where a library's headers and files are (it reads .pc files). Cargo uses it to find uikit-c."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es pkg-config en Linux, para qué sirve al compilar programas y cómo se usa, con un ejemplo sencillo.",
+    "en": "Explain to me like I'm a beginner what pkg-config is on Linux, what it is for when compiling programs and how to use it, with a simple example."
+   },
+   "see_also": [
+    "shared-library",
+    "cargo"
+   ]
+  },
+  {
+   "id": "rc-cell",
+   "name": {
+    "es": "Rc y Cell",
+    "en": "Rc and Cell"
+   },
+   "short": {
+    "es": "Tipos de Rust para compartir un valor entre varios dueños (Rc) y poder cambiarlo aunque esté compartido (Cell). Los usas cuando varios botones deben tocar el mismo contador.",
+    "en": "Rust types to share one value between several owners (Rc) and change it even when shared (Cell). You use them when several buttons must touch the same counter."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué son Rc y Cell en Rust, para qué sirven y cuándo se usan, con una analogía cotidiana y un ejemplo sencillo.",
+    "en": "Explain to me like I'm a beginner what Rc and Cell are in Rust, what they are for and when to use them, with an everyday analogy and a simple example."
+   },
+   "see_also": [
+    "ownership",
+    "closure"
+   ]
+  },
+  {
+   "id": "module",
+   "name": {
+    "es": "módulo",
+    "en": "module"
+   },
+   "short": {
+    "es": "En Python, un archivo (o carpeta) con código que puedes importar desde otro con import.",
+    "en": "In Python, a file (or folder) with code that you can import from another one with import."
+   },
+   "prompt": {
+    "es": "Explícame como si fuera principiante qué es un módulo en Python y cómo se importa con import, con un ejemplo muy sencillo.",
+    "en": "Explain to me like I'm a beginner what a module is in Python and how it is imported with import, with a very simple example."
+   },
+   "see_also": [
+    "python"
+   ]
+  }
+ ]
 }
