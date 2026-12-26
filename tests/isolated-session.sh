@@ -51,7 +51,7 @@ if [ -z "${RUSTUP_HOME-}" ] && [ -d "$HOME/.rustup" ]; then passthrough+=("RUSTU
 
 cd "${UIKIT_SESSION_CWD:-$PWD}"
 # screenshots and logging switches are harmless and useful in tests
-for var in UIKIT_SCREENSHOT UIKIT_SCREENSHOT_FRAMES UIKIT_SCREENSHOT_DELAY UIKIT_VERBOSE UIKIT_SCALE; do
+for var in UIKIT_SCREENSHOT UIKIT_SCREENSHOT_FRAMES UIKIT_SCREENSHOT_DELAY UIKIT_SCREENSHOT_WINDOW UIKIT_APPEARANCE UIKIT_VERBOSE UIKIT_SCALE; do
     [ -n "${!var-}" ] && passthrough+=("$var=${!var}")
 done
 

@@ -1,0 +1,29 @@
+{
+  "ai_url": "https://www.google.com/search?udm=50&q=",
+  "default_language": "en",
+  "languages": {
+    "es": {
+      "page": "es/glosario.md",
+      "title": "Glosario",
+      "intro": "Todas las palabras técnicas de esta documentación, por orden alfabético. Cada una tiene una definición corta y un enlace que abre **Google AI Mode** con una pregunta ya escrita para que te lo explique como a un principiante (necesitas un navegador y, según tu país, que AI Mode esté disponible; la definición corta de aquí funciona sin él).",
+      "ai_label": "Pídele a la IA que te lo explique",
+      "ai_title": "Explícamelo con la IA de Google (AI Mode)",
+      "see_also": "Mira también"
+    },
+    "en": {
+      "page": "en/glossary.md",
+      "title": "Glossary",
+      "intro": "Every technical word used in this documentation, in alphabetical order. Each has a short definition and a link that opens **Google AI Mode** with a ready-made question asking it to explain the word to a beginner (you need a browser and, depending on your country, AI Mode must be available; the short definition here works without it).",
+      "ai_label": "Ask the AI to explain it",
+      "ai_title": "Explain it with Google's AI (AI Mode)",
+      "see_also": "See also"
+    }
+  },
+  "terms": [
+    {"id": "callback",
+     "name": {"es": "callback (función de respuesta)", "en": "callback"},
+     "short": {"es": "Una función que le entregas a otra parte del programa para que la llame cuando ocurra algo, por ejemplo cuando se pulsa un botón.", "en": "A function you hand to another part of the program so it calls it back when something happens, for example when a button is pressed."},
+     "prompt": {"es": "Explícame como si fuera principiante qué es un callback en programación, con una analogía cotidiana y un ejemplo muy sencillo en C++ con un botón.", "en": "Explain to me like I'm a beginner what a callback is in programming, with an everyday analogy and a very simple C++ example with a button."},
+     "see_also": []}
+  ]
+}
