@@ -59,3 +59,14 @@ if(UIKIT_CARGO)
 else()
   message(STATUS "uikit: cargo not found, Rust binding tests not registered")
 endif()
+
+# ---- Documentation (docs/es, docs/en, glossary) ------------------------------------------------------------------------------
+# The glossary check: every [[term]] mark exists, no orphan terms, links are the encoded prompts, generated pages are
+# current. The embed check: code shown in the pages is the code of docs/tutorials/code. (docs/tutorials/check.sh, which also
+# builds and runs the tutorial programs headless, is run by hand or by CI against an installed pulsar-uikit.)
+if(Python3_FOUND)
+  add_test(NAME uikit_docs_glossary
+           COMMAND ${Python3_EXECUTABLE} -I ${PROJECT_SOURCE_DIR}/tools/docs_glossary.py check
+                   --glossary ${PROJECT_SOURCE_DIR}/docs/glossary/terms.json --docs-dir ${PROJECT_SOURCE_DIR}/docs)
+  add_test(NAME uikit_docs_embed COMMAND ${Python3_EXECUTABLE} -I ${PROJECT_SOURCE_DIR}/docs/tutorials/embed.py check)
+endif()
