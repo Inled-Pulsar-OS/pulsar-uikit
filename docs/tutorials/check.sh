@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Makes sure the learning path (docs/es, docs/en, docs/tutorials) is true:
-#   1. every code block marked `<!-- example: PATH -->` in the pages is identical to that file;
+#   1. every code block marked `<!-- example: PATH -->` in the pages is identical to that file (embed.py, which also
+#      picks the //es: / //en: comments by page language);
 #   2. every C++ tutorial program builds (cmake) and starts: it renders a few frames in a private headless session
 #      (Xvfb + its own D-Bus + fake HOME, tests/isolated-session.sh; nothing opens on your desktop) and saves a PNG;
 #   3. the Python and Rust tutorial programs do the same, when python3 / cargo are present;
@@ -19,20 +20,7 @@ mkdir -p "$out"
 fail=0
 
 # ---- 1. the code in the pages is the code that runs -------------------------------------------------------------------------------
-python3 -I - "$root" <<'PY' || fail=1
-import re, sys, pathlib
-root = pathlib.Path(sys.argv[1]); bad = 0; n = 0
-for page in sorted((root / "docs").glob("*/**/*.md")) + sorted((root / "docs").glob("*/*.md")):
-    for m in re.finditer(r"<!-- example: (\S+) -->\n```\w*\n(.*?)\n```", page.read_text(), re.S):
-        n += 1
-        f = root / m.group(1)
-        if not f.exists():
-            print(f"FAIL  {page.relative_to(root)}: {m.group(1)} does not exist"); bad = 1
-        elif m.group(2) != f.read_text().rstrip("\n"):
-            print(f"FAIL  {page.relative_to(root)}: block for {m.group(1)} differs from the file"); bad = 1
-print(f"ok    {n} code blocks in the pages match their files" if not bad else "")
-sys.exit(bad)
-PY
+python3 -I "$here/embed.py" check || fail=1
 
 run_example() { # name, command...
     local name="$1"; shift
