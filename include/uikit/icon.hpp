@@ -31,6 +31,8 @@ enum class Icon : std::uint16_t {
     Gallery,
     // Added in 0.5.5.
     Crop,
+    // Added in 0.5.7: the viewer toolbar of Files (rotate, flip, undo, redo).
+    Refresh, ArrowUndo, ArrowRedo, SwapHorizontal,
 };
 
 }  // namespace uikit

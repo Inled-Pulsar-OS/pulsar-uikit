@@ -119,4 +119,8 @@ pub enum Icon {
     PersonCircleFill = 111,
     Gallery = 112,
     Crop = 113,
+    Refresh = 114,
+    ArrowUndo = 115,
+    ArrowRedo = 116,
+    SwapHorizontal = 117,
 }

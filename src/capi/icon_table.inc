@@ -114,6 +114,10 @@ static const IconName kIconNames[] = {
     {"person_circle_fill", uikit::Icon::PersonCircleFill},
     {"gallery", uikit::Icon::Gallery},
     {"crop", uikit::Icon::Crop},
+    {"refresh", uikit::Icon::Refresh},
+    {"arrow_undo", uikit::Icon::ArrowUndo},
+    {"arrow_redo", uikit::Icon::ArrowRedo},
+    {"swap_horizontal", uikit::Icon::SwapHorizontal},
 };
 static_assert(static_cast<unsigned>(uikit::Icon::None) == static_cast<unsigned>(UIKIT_ICON_NONE));
 static_assert(static_cast<unsigned>(uikit::Icon::Checkmark) == static_cast<unsigned>(UIKIT_ICON_CHECKMARK));
@@ -229,3 +233,7 @@ static_assert(static_cast<unsigned>(uikit::Icon::Power) == static_cast<unsigned>
 static_assert(static_cast<unsigned>(uikit::Icon::PersonCircleFill) == static_cast<unsigned>(UIKIT_ICON_PERSON_CIRCLE_FILL));
 static_assert(static_cast<unsigned>(uikit::Icon::Gallery) == static_cast<unsigned>(UIKIT_ICON_GALLERY));
 static_assert(static_cast<unsigned>(uikit::Icon::Crop) == static_cast<unsigned>(UIKIT_ICON_CROP));
+static_assert(static_cast<unsigned>(uikit::Icon::Refresh) == static_cast<unsigned>(UIKIT_ICON_REFRESH));
+static_assert(static_cast<unsigned>(uikit::Icon::ArrowUndo) == static_cast<unsigned>(UIKIT_ICON_ARROW_UNDO));
+static_assert(static_cast<unsigned>(uikit::Icon::ArrowRedo) == static_cast<unsigned>(UIKIT_ICON_ARROW_REDO));
+static_assert(static_cast<unsigned>(uikit::Icon::SwapHorizontal) == static_cast<unsigned>(UIKIT_ICON_SWAP_HORIZONTAL));

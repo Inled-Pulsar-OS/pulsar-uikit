@@ -119,3 +119,7 @@ class Icon(IntEnum):
     PERSON_CIRCLE_FILL = 111
     GALLERY = 112
     CROP = 113
+    REFRESH = 114
+    ARROW_UNDO = 115
+    ARROW_REDO = 116
+    SWAP_HORIZONTAL = 117

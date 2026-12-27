@@ -52,6 +52,7 @@ MAP = {
  'Tag':'pricetag-outline','DocOnDoc':'copy-outline', 'Terminal':'terminal-outline','Accessibility':'accessibility-outline','Network':'earth-outline','Windows':'browsers-outline',
  'Hourglass':'hourglass-outline','Shield':'shield-outline','Printer':'print-outline','Sparkles':'sparkles-outline',
  'Library':'library-outline','Shuffle':'shuffle-outline','Album':'albums-outline','Gallery':'albums-outline','Crop':'crop-outline',
+ 'Refresh':'refresh-outline','ArrowUndo':'arrow-undo-outline','ArrowRedo':'arrow-redo-outline','SwapHorizontal':'swap-horizontal-outline',
  'Multiply':'close-outline','DeleteLeft':'backspace-outline',
  # selected / active variants: the filled Ionicons
  'GearFill':'settings','BellBadgeFill':'notifications','SpeakerWave3Fill':'volume-high','AppearanceHalf':'contrast-outline',

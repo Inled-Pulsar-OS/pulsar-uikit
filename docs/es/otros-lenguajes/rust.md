@@ -44,7 +44,7 @@ cargo add --path /ruta/a/pulsar-uikit/bindings/rust/pulsar-uikit
 
 ```toml
 [dependencies]
-pulsar-uikit = { version = "0.5.5", path = "/ruta/a/pulsar-uikit/bindings/rust/pulsar-uikit" }
+pulsar-uikit = { version = "0.5.7", path = "/ruta/a/pulsar-uikit/bindings/rust/pulsar-uikit" }
 ```
 
 Pega el código de abajo en `src/main.rs` y ejecuta `cargo run`. Este camino lo hemos probado de principio a fin: crea el proyecto, añade la dependencia, compila y enlaza.
@@ -175,7 +175,7 @@ Los widgets de este crate no se pueden mover a otro hilo (el compilador lo impid
 
 ## 9. Si algo falla
 
-* **`warning: pulsar-uikit-sys@0.5.5: pkg-config could not find uikit-c; linking -luikit_c from the default paths. Install the pulsar-uikit package, or set UIKIT_C_LIB_DIR / PKG_CONFIG_PATH.`**, seguido de **`ld.lld: error: unable to find library -luikit_c`**: el compilador no encuentra la librería. Instala el paquete o exporta `UIKIT_C_LIB_DIR` como en el apartado 2.
+* **`warning: pulsar-uikit-sys@0.5.7: pkg-config could not find uikit-c; linking -luikit_c from the default paths. Install the pulsar-uikit package, or set UIKIT_C_LIB_DIR / PKG_CONFIG_PATH.`**, seguido de **`ld.lld: error: unable to find library -luikit_c`**: el compilador no encuentra la librería. Instala el paquete o exporta `UIKIT_C_LIB_DIR` como en el apartado 2.
 * **`error while loading shared libraries: libuikit_c.so.1: cannot open shared object file`** al *ejecutar*: compiló bien, pero al arrancar no sabe dónde está la librería. Exporta `LD_LIBRARY_PATH` (solo si usas una copia sin instalar).
 * **`error[E0599]: no method named 'handle' found for enum 'std::result::Result<T, E>'`**: te has dejado el `?` tras `App::new(...)`. Sin él tienes la caja `Result`, no la app. Pon el `?`.
 * **No hay pantalla** (SSH, contenedor): el programa termina con un error de tipo `NoDisplay`. Ejecútalo en el escritorio; para pruebas existe `tests/isolated-session.sh`, que usa un servidor gráfico virtual ([Xvfb](https://www.google.com/search?udm=50&q=Expl%C3%ADcame%20como%20si%20fuera%20principiante%20qu%C3%A9%20es%20%C2%ABXvfb%C2%BB%20en%20Linux%20cuando%20desarrollo%20programas%2C%20con%20una%20analog%C3%ADa%20de%20la%20vida%20diaria%20y%20los%20comandos%20m%C3%A1s%20b%C3%A1sicos%20de%20ejemplo. "Explícamelo con la IA de Google (AI Mode)")<!--[[xvfb|Xvfb]]-->).

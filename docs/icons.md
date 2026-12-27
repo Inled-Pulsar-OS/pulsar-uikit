@@ -31,7 +31,7 @@ have no filled drawing (arrows, chevrons, marks) stay outlined. `SidebarItem` al
 | Input and hardware | `Hand HandFill Keyboard KeyboardFill Mouse MouseFill Printer PrinterFill HardDrive UsbDrive Eject Speaker SpeakerSlash SpeakerWave3Fill` |
 | Files and content | `Folder FolderPlus Document DocOnDoc Photo Film Trash Share Import Pencil Grid GridFill List Columns Library Album Gallery MusicNote Captions Heart HeartFill Star House` |
 | Media | `Play Pause SkipBack SkipForward Backward Forward Expand Contract Repeat RepeatOne Shuffle ZoomIn ZoomOut` |
-| Editing | `Crop Pencil Paintbrush` |
+| Editing | `Crop Pencil Paintbrush Refresh ArrowUndo ArrowRedo SwapHorizontal` |
 | Shapes | `Square Circle` |
 
 `Icon::None` means "no icon". Using an icon that is not in the list: add it to `icon.hpp`, to the `MAP` table in

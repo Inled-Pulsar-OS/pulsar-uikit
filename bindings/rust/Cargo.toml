@@ -3,7 +3,7 @@ members = ["pulsar-uikit-sys", "pulsar-uikit"]
 resolver = "2"
 
 [workspace.package]
-version = "0.5.5"
+version = "0.5.7"
 edition = "2021"
 license-file = "../../LICENSE"
 repository = "https://github.com/Inled-Pulsar-OS/pulsar-uikit"

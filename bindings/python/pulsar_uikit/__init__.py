@@ -81,7 +81,7 @@ WidgetKind = _g.WidgetKind
 Key = _g.Key
 Modifiers = _g.Modifiers
 
-__version__ = "0.5.5"
+__version__ = "0.5.7"
 
 __all__ = [
     "AbiMismatchError", "App", "AppearanceMode", "Button", "ButtonStyle", "Checkbox", "ClosedError", "Container",

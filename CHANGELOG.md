@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.7
+
+Icons for the Files viewer toolbar.
+
+- `Icon::Refresh` (Ionicons `refresh-outline`, a clockwise circular arrow), `Icon::ArrowUndo`, `Icon::ArrowRedo` and
+  `Icon::SwapHorizontal` (Ionicons `arrow-undo-outline`, `arrow-redo-outline`, `swap-horizontal-outline`). Appended to
+  `enum class Icon` (values 114 to 117), so existing values do not change; the C enum, the name table and the Python and
+  Rust bindings are regenerated (`tools/gen_c_icons.py`). Version unified to 0.5.7 (0.5.6 was a packaging rebuild).
+
 ## 0.5.5
 
 Tooltips that actually appear, and a crop icon.
