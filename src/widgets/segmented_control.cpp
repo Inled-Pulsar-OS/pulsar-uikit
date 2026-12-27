@@ -80,7 +80,7 @@ void SegmentedControlView::draw(Painter& p) {
         p.fillRoundedRect(r, radius, dark ? Color::white(0.08f) : Color::black(0.055f));
         p.strokeRoundedRect(r, radius, dark ? Color::white(0.08f) : Color::black(0.035f), 0.5f);
         p.pushClip({r.x, r.y, r.width, r.height * 0.5f});
-        p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.07f : 0.35f), 0.6f);
+        p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.05f : 0.28f), 0.5f);
         p.popClip();
     }
 

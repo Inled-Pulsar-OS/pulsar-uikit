@@ -358,7 +358,7 @@ void TextFieldView::draw(Painter& p) {
         }
         if (!dark && (fill.a > 0.001f || focus)) {
             p.pushClip({r.x, r.y, r.width, r.height * 0.5f});
-            p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(0.45f), 0.6f);
+            p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(0.30f), 0.5f);
             p.popClip();
         }
     } else if (m_style == TextFieldStyle::Search) {
@@ -372,12 +372,12 @@ void TextFieldView::draw(Painter& p) {
             g.blurRadius = 14;
             g.saturation = dark ? 1.30f : 1.32f;
             g.tint = dark ? Color::white(0.07f) : Color::white(0.10f);
-            g.border = dark ? Color::white(0.14f) : Color::black(0.06f);
+            g.border = dark ? Color::white(0.08f) : Color::black(0.05f);
             g.bezelWidth = 12;
             g.refraction = 20;
             g.dispersion = 0.12f;
-            g.rimStrength = 1.0f;
-            g.glow = 0.30f;
+            g.rimStrength = dark ? 0.42f : 0.50f;  // thin, low-opacity specular like the base Glass material
+            g.glow = 0.12f;
             g.adaptive = dark ? 0.20f : 0.28f;
             g.legibleLow = dark ? 0.0f : 0.46f;
             g.legibleHigh = dark ? 0.55f : 1.0f;
@@ -386,17 +386,17 @@ void TextFieldView::draw(Painter& p) {
             g.shadowOffsetY = 2.0f;
             g.interaction = std::clamp(hover * 0.35f + (focused ? 0.15f : 0.0f), 0.0f, 1.0f);
             p.drawMaterial(r, radius, g);
-            // Bright catch-light along the top edge: the glass rim catches the light.
+            // Faint catch-light along the top edge (the shader rim already carries the specular).
             p.pushClip({r.x, r.y, r.width, r.height * 0.5f});
-            p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.14f : 0.58f), 0.6f);
+            p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.06f : 0.30f), 0.5f);
             p.popClip();
         } else {
             // Without the lens shader: a lighter translucent glass capsule with a rim and top catch-light.
             if (!dark) p.drawShadow(r, radius, Color::black(0.07f), 4.0f, {0, 1.5f});
             Color fill = dark ? Color::white(0.08f + 0.03f * hoverAmount()) : Color::white(0.16f + 0.04f * hoverAmount());
-            p.fillRoundedRect(r, radius, fill, dark ? Color::white(0.12f) : Color::black(0.06f), 0.5f);
+            p.fillRoundedRect(r, radius, fill, dark ? Color::white(0.09f) : Color::black(0.05f), 0.5f);
             p.pushClip({r.x, r.y, r.width, r.height * 0.5f});
-            p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.10f : 0.62f), 0.6f);
+            p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.05f : 0.34f), 0.5f);
             p.popClip();
         }
         p.drawIcon(Icon::Magnifier, {r.x + 10, r.center().y - 6.5f, 13, 13}, c.secondaryLabel);

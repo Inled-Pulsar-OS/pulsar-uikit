@@ -30,7 +30,7 @@ void drawBezel(Painter& p, const Rect& r, float hover, float press) {
     if (!dark) p.drawShadow(r, radius, Color::black(0.06f), 2.0f, {0, 1});
     p.fillRoundedRect(r, radius, fill, dark ? Color::white(0.06f) : Color::black(0.05f), 0.5f);
     p.pushClip({r.x, r.y, r.width, r.height * 0.5f});
-    p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.10f : 0.55f), 0.7f);
+    p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.06f : 0.36f), 0.5f);
     p.popClip();
 }
 }  // namespace

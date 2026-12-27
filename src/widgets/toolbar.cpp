@@ -398,7 +398,7 @@ void NavPillView::draw(Painter& p) {
     p.drawMaterial(r, radius, glass);
     // Subtle top inner highlight so the capsule edge catches light without a rigid border.
     p.pushClip({r.x, r.y, r.width, r.height * 0.5f});
-    p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(t.isDark() ? 0.12f : 0.60f), 0.7f);
+    p.strokeRoundedRect(r.inset(0.5f), radius - 0.5f, Color::white(t.isDark() ? 0.06f : 0.32f), 0.5f);
     p.popClip();
     const int wash = m_pressedHalf >= 0 ? m_pressedHalf : m_hoverHalf;
     if (wash >= 0) {

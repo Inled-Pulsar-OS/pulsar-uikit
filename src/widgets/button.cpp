@@ -113,7 +113,7 @@ void ButtonView::draw(Painter& p) {
             p.fillRoundedRectAffine(base, radius, fill, hairline, 0.5f, xf);
             if (xf.isIdentity()) {
                 p.pushClip({base.x, base.y, base.width, base.height * 0.5f});
-                p.strokeRoundedRect(base.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.10f : 0.55f), 0.7f);
+                p.strokeRoundedRect(base.inset(0.5f), radius - 0.5f, Color::white(dark ? 0.06f : 0.36f), 0.5f);
                 p.popClip();
             }
             break;
