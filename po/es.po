@@ -150,6 +150,30 @@ msgstr "Explora y gestiona archivos"
 msgid "files;folders;browser;trash;archivos;carpetas;"
 msgstr "archivos;carpetas;explorador;papelera;finder;"
 
+#: ../pulsar-files/data/pulsar-files-viewer-image.desktop:3
+msgid "Image Viewer"
+msgstr "Visor de imágenes"
+
+#: ../pulsar-files/data/pulsar-files-viewer-image.desktop:12
+msgid "View, crop, rotate and recognise text in images in a window of their own"
+msgstr "Ver, recortar, girar y reconocer texto en imágenes en una ventana propia"
+
+#: ../pulsar-files/data/pulsar-files-viewer-image.desktop:20
+msgid "image;picture;photo;viewer;imagen;visor;"
+msgstr "imagen;foto;fotografía;visor;"
+
+#: ../pulsar-files/data/pulsar-files-viewer-pdf.desktop:3
+msgid "PDF Viewer"
+msgstr "Visor de PDF"
+
+#: ../pulsar-files/data/pulsar-files-viewer-pdf.desktop:12
+msgid "View, search, highlight and print PDF documents in a window of their own"
+msgstr "Ver, buscar, resaltar e imprimir documentos PDF en una ventana propia"
+
+#: ../pulsar-files/data/pulsar-files-viewer-pdf.desktop:20
+msgid "pdf;viewer;document;visor;"
+msgstr "pdf;visor;documento;"
+
 #: ../system-monitor/data/es.inled.pulsar.SystemMonitor.desktop:12
 msgid "See processes and CPU, memory, disk and network activity"
 msgstr "Consulta procesos y la actividad de CPU, memoria, disco y red"
@@ -364,6 +388,10 @@ msgstr "Aplicaciones"
 msgid "Type"
 msgstr "Tipo"
 
+#: applications.cpp:180 doc_view.cpp:1487
+msgid "Hidden"
+msgstr "Oculta"
+
 #: applications.cpp:185 main.cpp:2234 panels_input.cpp:457
 #: panels_system.cpp:546
 msgid "Name"
@@ -521,19 +549,19 @@ msgstr "No se puede establecer la aplicación como predeterminada para carpetas.
 msgid "cannot handle this file type."
 msgstr "no puede abrir este tipo de archivo."
 
-#: applications.cpp:1091
+#: applications.cpp:1094
 msgid "Cannot find desktop file for"
 msgstr "No se encuentra el archivo .desktop de"
 
-#: applications.cpp:1097
+#: applications.cpp:1100
 msgid "desktop file has no Exec line."
 msgstr "el archivo .desktop no tiene línea Exec."
 
-#: applications.cpp:1104
+#: applications.cpp:1107
 msgid "Cannot parse Exec line of"
 msgstr "No se puede interpretar la línea Exec de"
 
-#: applications.cpp:1163 applications.cpp:1180
+#: applications.cpp:1166 applications.cpp:1183
 msgid "Program not found:"
 msgstr "Programa no encontrado:"
 
@@ -657,7 +685,7 @@ msgstr "Identificador"
 msgid "Package"
 msgstr "Paquete"
 
-#: appsfolder_ui.cpp:209 doc_view.cpp:1111 file_panels.cpp:834 main.cpp:1114
+#: appsfolder_ui.cpp:209 doc_view.cpp:1445 file_panels.cpp:834 main.cpp:1114
 msgid "Size"
 msgstr "Tamaño"
 
@@ -665,7 +693,7 @@ msgstr "Tamaño"
 msgid "Installed"
 msgstr "Instalada"
 
-#: appsfolder_ui.cpp:210 doc_view.cpp:1118 file_panels.cpp:816 views.cpp:824
+#: appsfolder_ui.cpp:210 doc_view.cpp:1452 file_panels.cpp:816 views.cpp:824
 msgid "Modified"
 msgstr "Modificado"
 
@@ -673,7 +701,7 @@ msgstr "Modificado"
 msgid "Where"
 msgstr "Ubicación"
 
-#: appsfolder_ui.cpp:212 panels_firewall.cpp:237
+#: appsfolder_ui.cpp:212 panels_firewall.cpp:233
 msgid "Description"
 msgstr "Descripción"
 
@@ -770,7 +798,7 @@ msgstr "Se te pedirá tu contraseña."
 msgid "Uninstall"
 msgstr "Desinstalar"
 
-#: appsfolder_ui.cpp:323 doc_view.cpp:915 doc_view.cpp:1083 doc_view.cpp:1266
+#: appsfolder_ui.cpp:323 doc_view.cpp:1004 doc_view.cpp:1240 doc_view.cpp:1244
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -818,7 +846,7 @@ msgstr "Buscar más en AppInstall"
 msgid "Refresh"
 msgstr "Actualizar"
 
-#: archive_preview.cpp:269 panels.cpp:1055
+#: archive_preview.cpp:269 panels.cpp:1067
 msgid "This archive is password protected."
 msgstr "Este archivo comprimido está protegido con contraseña."
 
@@ -854,329 +882,366 @@ msgstr "Identificar"
 msgid "Back"
 msgstr "Atrás"
 
-#: doc_view.cpp:30
+#: doc_view.cpp:31
 msgid "Blue"
 msgstr "Azul"
 
-#: doc_view.cpp:30
+#: doc_view.cpp:31
 msgid "Green"
 msgstr "Verde"
 
-#: doc_view.cpp:30
+#: doc_view.cpp:31
 msgid "Orange"
 msgstr "Naranja"
 
-#: doc_view.cpp:30
+#: doc_view.cpp:31
 msgid "Pink"
 msgstr "Rosa"
 
-#: doc_view.cpp:30
+#: doc_view.cpp:31
 msgid "Yellow"
 msgstr "Amarillo"
 
-#: doc_view.cpp:77 doc_view.cpp:649 main.cpp:552 main.cpp:1015
+#: doc_view.cpp:78 doc_view.cpp:687 main.cpp:552 main.cpp:1015
 msgid "Search"
 msgstr "Buscar"
 
-#: doc_view.cpp:81
+#: doc_view.cpp:82
 msgid "Page"
 msgstr "Página"
 
-#: doc_view.cpp:89
+#: doc_view.cpp:90
 msgid "All pages"
 msgstr "Todas las páginas"
 
-#: doc_view.cpp:129
+#: doc_view.cpp:130
 msgid "This PDF is protected with a password. Open it with another application."
 msgstr "Este PDF está protegido con contraseña. Ábrelo con otra aplicación."
 
-#: doc_view.cpp:154
+#: doc_view.cpp:156
 msgid "This looks like a scanned document. Recognise its text to select and search it."
 msgstr "Parece un documento escaneado. Reconoce su texto para poder seleccionarlo y buscarlo."
 
-#: doc_view.cpp:155 doc_view.cpp:561 doc_view.cpp:650 doc_view.cpp:1522
+#: doc_view.cpp:157 doc_view.cpp:590 doc_view.cpp:688 doc_view.cpp:1919
 msgid "Recognise Text"
 msgstr "Reconocer texto"
 
-#: doc_view.cpp:440 panels.cpp:1105
+#: doc_view.cpp:445 panels.cpp:1117
 msgid "This file can't be previewed."
 msgstr "No se puede previsualizar este archivo."
 
-#: doc_view.cpp:484
+#: doc_view.cpp:489
 msgid "This page can't be shown."
 msgstr "No se puede mostrar esta página."
 
-#: doc_view.cpp:527
+#: doc_view.cpp:555
 msgid "Recognising text…"
 msgstr "Reconociendo texto…"
 
-#: doc_view.cpp:541 panels.cpp:955
+#: doc_view.cpp:569 panels.cpp:967
 msgid "Page %1 of %2"
 msgstr "Página %1 de %2"
 
-#: doc_view.cpp:607
+#: doc_view.cpp:637
 msgid "Recognised text (may contain mistakes)"
 msgstr "Texto reconocido (puede contener errores)"
 
-#: doc_view.cpp:608
+#: doc_view.cpp:638
 msgid "Unsaved changes"
 msgstr "Cambios sin guardar"
 
-#: doc_view.cpp:644
+#: doc_view.cpp:677 viewer_tips.hpp:26
 msgid "Zoom Out"
 msgstr "Alejar"
 
-#: doc_view.cpp:645
+#: doc_view.cpp:678 viewer_tips.hpp:27
 msgid "Zoom In"
 msgstr "Acercar"
 
-#: doc_view.cpp:646
+#: doc_view.cpp:679
 msgid "Fit"
 msgstr "Ajustar"
 
-#: doc_view.cpp:647
-msgid "Left"
-msgstr "Izquierda"
-
-#: doc_view.cpp:647
+#: doc_view.cpp:680
 msgid "Rotate"
 msgstr "Girar"
 
-#: doc_view.cpp:648
+#: doc_view.cpp:683 viewer_tips.hpp:30
+msgid "Previous Page"
+msgstr "Página anterior"
+
+#: doc_view.cpp:684 viewer_tips.hpp:31
+msgid "Next Page"
+msgstr "Página siguiente"
+
+#: doc_view.cpp:686 viewer_tips.hpp:32
 msgid "Flip Horizontally"
 msgstr "Voltear horizontalmente"
 
-#: doc_view.cpp:652 doc_view.cpp:1512 panels_circle.cpp:153
+#: doc_view.cpp:690 doc_view.cpp:1899 panels_circle.cpp:153
 #: search_rows_desktop.cpp:135
 msgid "Highlight"
 msgstr "Resaltado"
 
-#: doc_view.cpp:653
+#: doc_view.cpp:691 viewer_tips.hpp:37
 msgid "Highlight Colour"
 msgstr "Color de resaltado"
 
-#: doc_view.cpp:655
+#: doc_view.cpp:693 doc_view.cpp:1905
+msgid "Remove Highlight"
+msgstr "Quitar resaltado"
+
+#: doc_view.cpp:696
 msgid "Crop"
 msgstr "Recortar"
 
-#: doc_view.cpp:656 views.cpp:819
+#: doc_view.cpp:697 views.cpp:819
 msgid "Information"
 msgstr "Información"
 
-#: doc_view.cpp:657
+#: doc_view.cpp:698
 msgid "Slide Show"
 msgstr "Presentación"
 
-#: doc_view.cpp:658 doc_view.cpp:1240 doc_view.cpp:1267
+#: doc_view.cpp:699 doc_view.cpp:1574 doc_view.cpp:1601 viewer_tips.hpp:42
 msgid "Print"
 msgstr "Imprimir"
 
-#: doc_view.cpp:663 doc_view.cpp:1085 main.cpp:964 panels_firewall.cpp:219
+#: doc_view.cpp:704 doc_view.cpp:1419 main.cpp:964 panels_firewall.cpp:215
 msgid "Save"
 msgstr "Guardar"
 
-#: doc_view.cpp:664 file_ops.cpp:533 variants.cpp:163
+#: doc_view.cpp:705 file_ops.cpp:533 variants.cpp:163 viewer_tips.hpp:44
 msgid "Undo"
 msgstr "Deshacer"
 
-#: doc_view.cpp:691
+#: doc_view.cpp:707 variants.cpp:163 viewer_tips.hpp:45
+msgid "Redo"
+msgstr "Rehacer"
+
+#: doc_view.cpp:743
 msgid "Fit Width"
 msgstr "Ajustar al ancho"
 
-#: doc_view.cpp:692
+#: doc_view.cpp:744
 msgid "Fit Height"
 msgstr "Ajustar al alto"
 
-#: doc_view.cpp:693
+#: doc_view.cpp:745
 msgid "Fit Page"
 msgstr "Ajustar a la página"
 
-#: doc_view.cpp:694
+#: doc_view.cpp:746
 msgid "Actual Size"
 msgstr "Tamaño real"
 
-#: doc_view.cpp:806
-msgid "No matches"
-msgstr "Sin coincidencias"
+#: doc_view.cpp:1002
+msgid "Remove all highlights in this document (%1)?"
+msgstr "¿Quitar todos los resaltados de este documento (%1)?"
 
-#: doc_view.cpp:865
-msgid "Text recognition needs the language data of tesseract (package tesseract-data-eng)."
-msgstr "El reconocimiento de texto necesita los datos de idioma de tesseract (paquete tesseract-data-eng)."
+#: doc_view.cpp:1002
+msgid "Remove all highlights on this page (%1)?"
+msgstr "¿Quitar todos los resaltados de esta página (%1)?"
 
-#: doc_view.cpp:870
-msgid "The page can't be rendered."
-msgstr "No se puede dibujar la página."
+#: doc_view.cpp:1004 main.cpp:2760 panels_adblock.cpp:213
+#: panels_adblock.cpp:243
+msgid "Remove"
+msgstr "Eliminar"
 
-#: doc_view.cpp:892
-msgid "No text was found in this page."
-msgstr "No se encontró texto en esta página."
+#: doc_view.cpp:1018
+msgid "Eraser"
+msgstr "Goma"
 
-#: doc_view.cpp:892 doc_view.cpp:1057 doc_view.cpp:1063 doc_view.cpp:1312
+#: doc_view.cpp:1020
+msgid "Remove All Highlights on This Page…"
+msgstr "Quitar todos los resaltados de esta página…"
+
+#: doc_view.cpp:1021
+msgid "Remove All Highlights in the Document…"
+msgstr "Quitar todos los resaltados del documento…"
+
+#: doc_view.cpp:1037 file_ops.cpp:27 main.cpp:1581 main.cpp:2310
+msgid "items"
+msgstr "elementos"
+
+#: doc_view.cpp:1094 doc_view.cpp:1217 doc_view.cpp:1221 doc_view.cpp:1389
 msgid "OK"
 msgstr "Aceptar"
 
-#: doc_view.cpp:893
+#: doc_view.cpp:1131
+msgid "No matches"
+msgstr "Sin coincidencias"
+
+#: doc_view.cpp:1190
+msgid "Text recognition needs the language data of tesseract (package tesseract-data-eng)."
+msgstr "El reconocimiento de texto necesita los datos de idioma de tesseract (paquete tesseract-data-eng)."
+
+#: doc_view.cpp:1195
+msgid "The page can't be rendered."
+msgstr "No se puede dibujar la página."
+
+#: doc_view.cpp:1217
+msgid "No text was found in this page."
+msgstr "No se encontró texto en esta página."
+
+#: doc_view.cpp:1218
 msgid "Recognised text"
 msgstr "Texto reconocido"
 
-#: doc_view.cpp:914
+#: doc_view.cpp:1239
 msgid "Drag the corners to crop."
 msgstr "Arrastra las esquinas para recortar."
 
-#: doc_view.cpp:916
+#: doc_view.cpp:1241
 msgid "Save a Copy"
 msgstr "Guardar una copia"
 
-#: doc_view.cpp:917
+#: doc_view.cpp:1242
 msgid "Replace Original…"
 msgstr "Reemplazar el original…"
 
-#: doc_view.cpp:918
+#: doc_view.cpp:1243
 msgid "Replace the original image? This can't be undone."
 msgstr "¿Reemplazar la imagen original? Esto no se puede deshacer."
 
-#: doc_view.cpp:919 main.cpp:935 main.cpp:1687
+#: doc_view.cpp:1244 main.cpp:935 main.cpp:1687
 msgid "Replace"
 msgstr "Reemplazar"
 
-#: doc_view.cpp:1017
+#: doc_view.cpp:1349
 msgid "Saving…"
 msgstr "Guardando…"
 
-#: doc_view.cpp:1032
+#: doc_view.cpp:1364
 msgid "The saved file didn't pass verification; the original was not touched."
 msgstr "El archivo guardado no pasó la verificación; el original no se ha tocado."
 
-#: doc_view.cpp:1041
+#: doc_view.cpp:1373
 msgid "The file can't be written here: "
 msgstr "No se puede escribir el archivo aquí: "
 
-#: doc_view.cpp:1061
+#: doc_view.cpp:1393
 msgid "Saved as “%1”."
 msgstr "Guardado como «%1»."
 
-#: doc_view.cpp:1062
+#: doc_view.cpp:1394
 msgid "Metadata, including location, was not copied."
 msgstr "Los metadatos, incluida la ubicación, no se copiaron."
 
-#: doc_view.cpp:1067
+#: doc_view.cpp:1399
 msgid "Changes saved."
 msgstr "Cambios guardados."
 
-#: doc_view.cpp:1082
+#: doc_view.cpp:1416
 msgid "Save the highlights in “%1”?"
 msgstr "¿Guardar los resaltados en «%1»?"
 
-#: doc_view.cpp:1084
+#: doc_view.cpp:1418
 msgid "Don't Save"
 msgstr "No guardar"
 
-#: doc_view.cpp:1112 views.cpp:826
+#: doc_view.cpp:1446 views.cpp:826
 msgid "Dimensions"
 msgstr "Dimensiones"
 
-#: doc_view.cpp:1113 doc_view.cpp:1260
+#: doc_view.cpp:1447 doc_view.cpp:1594
 msgid "Pages"
 msgstr "Páginas"
 
-#: doc_view.cpp:1120
+#: doc_view.cpp:1454
 msgid "Camera"
 msgstr "Cámara"
 
-#: doc_view.cpp:1121
+#: doc_view.cpp:1455
 msgid "Taken"
 msgstr "Fecha de captura"
 
-#: doc_view.cpp:1122
+#: doc_view.cpp:1456
 msgid "Lens"
 msgstr "Objetivo"
 
-#: doc_view.cpp:1123
+#: doc_view.cpp:1457
 msgid "Exposure"
 msgstr "Exposición"
 
-#: doc_view.cpp:1124
+#: doc_view.cpp:1458
 msgid "Aperture"
 msgstr "Apertura"
 
-#: doc_view.cpp:1125
+#: doc_view.cpp:1459
 msgid "ISO"
 msgstr "ISO"
 
-#: doc_view.cpp:1126
+#: doc_view.cpp:1460
 msgid "Focal length"
 msgstr "Distancia focal"
 
-#: doc_view.cpp:1127 panels_system.cpp:830 search_rows_system.cpp:85
+#: doc_view.cpp:1461 panels_system.cpp:830 search_rows_system.cpp:85
 #: search_rows_system.cpp:87
 msgid "Software"
 msgstr "Software"
 
-#: doc_view.cpp:1134
+#: doc_view.cpp:1468
 msgid "This photo contains where it was taken. Be careful when you share it."
 msgstr "Esta foto contiene dónde se tomó. Ten cuidado al compartirla."
 
-#: doc_view.cpp:1150 panels_system.cpp:76 search_rows_system.cpp:19
+#: doc_view.cpp:1484 panels_system.cpp:76 search_rows_system.cpp:19
 msgid "Location"
 msgstr "Ubicación"
 
-#: doc_view.cpp:1153
-msgid "Hidden"
-msgstr "Oculta"
-
-#: doc_view.cpp:1154
+#: doc_view.cpp:1488
 msgid "Hide Location"
 msgstr "Ocultar ubicación"
 
-#: doc_view.cpp:1154
+#: doc_view.cpp:1488
 msgid "Show Location"
 msgstr "Mostrar ubicación"
 
-#: doc_view.cpp:1248
+#: doc_view.cpp:1582
 msgid "Printer"
 msgstr "Impresora"
 
-#: doc_view.cpp:1249
+#: doc_view.cpp:1583
 msgid "No printer found"
 msgstr "No se encontró ninguna impresora"
 
-#: doc_view.cpp:1255
+#: doc_view.cpp:1589
 msgid "Copies"
 msgstr "Copias"
 
-#: doc_view.cpp:1263
+#: doc_view.cpp:1597
 msgid "Two-sided"
 msgstr "A doble cara"
 
-#: doc_view.cpp:1264 main.cpp:624 panels_network.cpp:482 panels_network.cpp:939
+#: doc_view.cpp:1598 main.cpp:624 panels_network.cpp:482 panels_network.cpp:939
 msgid "Off"
 msgstr "Desactivado"
 
-#: doc_view.cpp:1264
+#: doc_view.cpp:1598
 msgid "On"
 msgstr "Activado"
 
-#: doc_view.cpp:1272
+#: doc_view.cpp:1606
 msgid "Pages: use numbers like 1-3,5."
 msgstr "Páginas: usa números como 1-3,5."
 
-#: doc_view.cpp:1283
+#: doc_view.cpp:1617
 msgid "Sending to the printer…"
 msgstr "Enviando a la impresora…"
 
-#: doc_view.cpp:1307
+#: doc_view.cpp:1641
 msgid "Sent to “%1”."
 msgstr "Enviado a «%1»."
 
-#: doc_view.cpp:1312
+#: doc_view.cpp:1646
 msgid "Printing failed: "
 msgstr "Falló la impresión: "
 
-#: doc_view.cpp:1509 main.cpp:87 main.cpp:2393 ui.cpp:263
+#: doc_view.cpp:1896 main.cpp:87 main.cpp:2393 ui.cpp:263
 msgid "Copy"
 msgstr "Copiar"
 
-#: doc_view.cpp:1515
+#: doc_view.cpp:1912
 msgid "Select All"
 msgstr "Seleccionar todo"
 
@@ -1308,10 +1373,6 @@ msgstr "No se encuentra este elemento. Puede que se haya movido o eliminado."
 msgid "Cannot run"
 msgstr "No se puede ejecutar"
 
-#: file_ops.cpp:27 main.cpp:1581 main.cpp:2310 panels.cpp:1014
-msgid "items"
-msgstr "elementos"
-
 #: file_ops.cpp:56 file_ops.cpp:90
 msgid "Cancelling; waiting for safe completion…"
 msgstr "Cancelando; esperando a una finalización segura…"
@@ -1404,7 +1465,7 @@ msgstr "Error al comprimir: la herramienta de compresión devolvió un error"
 msgid "photos"
 msgstr "fotos"
 
-#: file_ops.cpp:442 panels.cpp:1054 panels.cpp:1063
+#: file_ops.cpp:442 panels.cpp:1066 panels.cpp:1075
 msgid "Extracting…"
 msgstr "Descomprimiendo…"
 
@@ -1590,17 +1651,17 @@ msgstr "Permisos"
 msgid "Network Service"
 msgstr "Nombre de la red"
 
-#: firewall_model.cpp:94 panels_firewall.cpp:28 strings_extra.cpp:9
+#: firewall_model.cpp:94 panels_firewall.cpp:26 strings_extra.cpp:9
 #, fuzzy
 #| msgid "Enable Sayri Voice Assistant"
 msgid "Sayri AI Assistant (API)"
 msgstr "Activar asistente de voz Sayri"
 
-#: firewall_model.cpp:95 panels_firewall.cpp:29
+#: firewall_model.cpp:95 panels_firewall.cpp:27
 msgid "Pulsar Phone & Bridge"
 msgstr ""
 
-#: firewall_model.cpp:96 panels_firewall.cpp:30
+#: firewall_model.cpp:96 panels_firewall.cpp:28
 msgid "Pulsar Broadway Remote Apps"
 msgstr ""
 
@@ -1617,29 +1678,35 @@ msgid "OpenSSH Server"
 msgstr ""
 
 #: firewall_model.cpp:112 panels_adblock.cpp:81 panels_adblock.cpp:250
-#: panels_firewall.cpp:210
+#: panels_firewall.cpp:206
 #, fuzzy
 #| msgid "Yellow"
 msgid "Allow"
 msgstr "Amarillo"
 
-#: firewall_model.cpp:113 panels_firewall.cpp:210
+#: firewall_model.cpp:113 panels_firewall.cpp:206
 msgid "Deny"
 msgstr ""
 
-#: firewall_model.cpp:114 panels_firewall.cpp:210
+#: firewall_model.cpp:114 panels_firewall.cpp:206
 #, fuzzy
 #| msgid "Eject"
 msgid "Reject"
 msgstr "Expulsar"
 
-#: firewall_prompt.cpp:66 panels_firewall.cpp:122
+#: firewall_prompt.cpp:45 strings_extra.cpp:25
+#, fuzzy
+#| msgid "Pulsar (Default)"
+msgid "Pulsar Firewall"
+msgstr "Pulsar (Predeterminado)"
+
+#: firewall_prompt.cpp:66 panels_firewall.cpp:120
 #, fuzzy
 #| msgid "Authentication is required to perform this action."
 msgid "Authentication is required to change the firewall."
 msgstr "Se requiere autenticación para realizar esta acción."
 
-#: firewall_prompt.cpp:67 panels_firewall.cpp:144
+#: firewall_prompt.cpp:67 panels_firewall.cpp:142
 msgid "The firewall helper did not answer."
 msgstr ""
 
@@ -1657,7 +1724,7 @@ msgstr "Bloqueado"
 msgid "Only This Session"
 msgstr ""
 
-#: firewall_prompt.cpp:85 panels_firewall.cpp:234 panels_network.cpp:658
+#: firewall_prompt.cpp:85 panels_firewall.cpp:230 panels_network.cpp:658
 msgid "Port"
 msgstr "Puerto"
 
@@ -2432,7 +2499,7 @@ msgstr "Todos los archivos"
 msgid "File name:"
 msgstr "Nombre del archivo:"
 
-#: main.cpp:921 panels_input.cpp:290
+#: main.cpp:921 viewer_tips.hpp:52
 msgid "Play"
 msgstr "Reproducir"
 
@@ -3069,11 +3136,6 @@ msgstr "Eliminar cuenta…"
 msgid "The account and its saved credentials will be removed from this computer. Files stored in the cloud are not deleted."
 msgstr "La cuenta y sus credenciales guardadas se eliminarán de este ordenador. Los archivos guardados en la nube no se borran."
 
-#: main.cpp:2760 panels_adblock.cpp:213 panels_adblock.cpp:243
-#: panels_input.cpp:429
-msgid "Remove"
-msgstr "Eliminar"
-
 #: main.cpp:2781 sidebar.cpp:455
 msgid "Remove from Sidebar"
 msgstr "Quitar de la barra lateral"
@@ -3529,6 +3591,12 @@ msgstr "Wi-Fi"
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
+#: panels.cpp:26 strings_extra.cpp:39
+#, fuzzy
+#| msgid "Pair Your Phone"
+msgid "Pulsar Phone"
+msgstr "Empareja tu teléfono"
+
 #: panels.cpp:29
 msgid "Notifications"
 msgstr "Notificaciones"
@@ -3568,6 +3636,16 @@ msgstr "Rendimiento"
 msgid "Privacy & Security"
 msgstr "Privacidad y seguridad"
 
+#: panels.cpp:43 strings_extra.cpp:23
+msgid "Firewall"
+msgstr ""
+
+#: panels.cpp:44 strings_extra.cpp:29
+#, fuzzy
+#| msgid "Blocked"
+msgid "Ad Blocker"
+msgstr "Bloqueado"
+
 #: panels.cpp:47
 msgid "Keyboard"
 msgstr "Teclado"
@@ -3597,53 +3675,65 @@ msgstr "Cuenta de Inled"
 msgid "Login Items"
 msgstr "Elementos de inicio"
 
-#: panels.cpp:452 views.cpp:861
+#: panels.cpp:453 views.cpp:861
 msgid "This audio file is empty."
 msgstr "Este archivo de audio está vacío."
 
-#: panels.cpp:453
+#: panels.cpp:454
 msgid "Playback isn't available on this device."
 msgstr "La reproducción no está disponible en este dispositivo."
 
-#: panels.cpp:454
+#: panels.cpp:455
 msgid "This file can't be played. It may be damaged or in an unsupported format."
 msgstr "Este archivo no se puede reproducir. Puede estar dañado o en un formato no compatible."
 
-#: panels.cpp:532
+#: panels.cpp:533
 msgid "Extracted to “%1”"
 msgstr "Extraído en “%1”"
 
-#: panels.cpp:536
+#: panels.cpp:537
 msgid "Couldn't extract this archive."
 msgstr "No se pudo extraer este archivo comprimido."
 
-#: panels.cpp:894
+#: panels.cpp:902
 msgid "Mono"
 msgstr "Mono"
 
-#: panels.cpp:894
+#: panels.cpp:902
 msgid "Stereo"
 msgstr "Estéreo"
 
-#: panels.cpp:894
+#: panels.cpp:902
 msgid "channels"
 msgstr "canales"
 
-#: panels.cpp:989
+#: panels.cpp:1001
 msgid "This PDF can't be previewed."
 msgstr "No se puede previsualizar este PDF."
 
-#: panels.cpp:1005
+#: panels.cpp:1017
 msgid "This archive can't be read."
 msgstr "No se puede leer este archivo comprimido."
 
-#: panels.cpp:1044
+#: panels.cpp:1056
 msgid "%1 more items"
 msgstr "%1 elementos más"
 
-#: panels.cpp:1066
+#: panels.cpp:1078
 msgid "Extract"
 msgstr "Extraer"
+
+#: panels_adblock.cpp:61 strings_extra.cpp:31
+#, fuzzy
+#| msgid "Update frequency"
+msgid "Update now"
+msgstr "Frecuencia de actualización"
+
+#: panels_adblock.cpp:68 strings_extra.cpp:32
+#, fuzzy
+#| msgid "Discharging"
+msgid "Discard"
+msgstr "Descargando"
 
 #: panels_adblock.cpp:69 panels_devices.cpp:791 strings_extra.cpp:33
 msgid "Apply"
@@ -3655,6 +3745,10 @@ msgstr "Listas de bloqueo"
 
 #: panels_adblock.cpp:73
 msgid "No lists of your own yet. Add one below."
+msgstr ""
+
+#: panels_adblock.cpp:74 strings_extra.cpp:34
+msgid "Add a list (URL)"
 msgstr ""
 
 #: panels_adblock.cpp:77
@@ -3809,6 +3903,10 @@ msgstr ""
 
 #: panels_adblock.cpp:416
 msgid "It appears in a list that is currently turned off: {names}"
+msgstr ""
+
+#: panels_adblock.cpp:430 strings_extra.cpp:30
+msgid "The ad blocker backend (pulsaros-hblock) is not installed."
 msgstr ""
 
 #: panels_adblock.cpp:438 search_rows_pulsar.cpp:43
@@ -4488,7 +4586,7 @@ msgstr "Aplicaciones en el espacio de trabajo actual"
 msgid "Titlebar Buttons"
 msgstr "Botones de la barra de título"
 
-#: panels_desktop.cpp:1255 panels_vpn.cpp:360
+#: panels_desktop.cpp:1255 panels_vpn.cpp:358
 msgid "Close"
 msgstr "Cerrar"
 
@@ -5297,6 +5395,7 @@ msgid "Output Device"
 msgstr "Dispositivo de salida"
 
 #: panels_devices.cpp:1397 panels_devices.cpp:1399 search_rows_devices.cpp:49
+#: viewer_tips.hpp:55
 msgid "Volume"
 msgstr "Volumen"
 
@@ -5359,7 +5458,7 @@ msgstr "Equilibrio"
 msgid "Test Speakers"
 msgstr "Probar altavoces"
 
-#: panels_devices.cpp:1612 panels_vpn.cpp:401 search_rows_devices.cpp:60
+#: panels_devices.cpp:1612 panels_vpn.cpp:399 search_rows_devices.cpp:60
 #: search_rows_pulsar.cpp:65
 msgid "Apps"
 msgstr "Aplicaciones"
@@ -5570,249 +5669,255 @@ msgstr ""
 msgid "Not available yet"
 msgstr "no disponible"
 
-#: panels_firewall.cpp:28 strings_extra.cpp:10
+#: panels_firewall.cpp:26 strings_extra.cpp:10
 #, fuzzy
 #| msgid "OpenAI-compatible server URL"
 msgid "OpenAI-compatible local server on port 8765"
 msgstr "URL del servidor compatible con OpenAI"
 
-#: panels_firewall.cpp:29 strings_extra.cpp:11
+#: panels_firewall.cpp:27 strings_extra.cpp:11
 msgid "Phone pairing and streaming on port 8989"
 msgstr ""
 
-#: panels_firewall.cpp:30 strings_extra.cpp:12
+#: panels_firewall.cpp:28 strings_extra.cpp:12
 msgid "GTK HTML5 application streaming on port 8085"
 msgstr ""
 
-#: panels_firewall.cpp:31 strings_extra.cpp:14
+#: panels_firewall.cpp:29 strings_extra.cpp:14
 msgid "Local network auto-discovery on port 5353 (UDP)"
 msgstr ""
 
-#: panels_firewall.cpp:31 strings_extra.cpp:13
+#: panels_firewall.cpp:29 strings_extra.cpp:13
 msgid "Network Discovery (mDNS)"
 msgstr ""
 
-#: panels_firewall.cpp:32 strings_extra.cpp:15
+#: panels_firewall.cpp:30 strings_extra.cpp:15
 msgid "Remote Access (SSH)"
 msgstr ""
 
-#: panels_firewall.cpp:32 strings_extra.cpp:16
+#: panels_firewall.cpp:30 strings_extra.cpp:16
 msgid "Secure shell terminal access on port 22"
 msgstr ""
 
-#: panels_firewall.cpp:33 strings_extra.cpp:17
+#: panels_firewall.cpp:31 strings_extra.cpp:17
 #, fuzzy
 #| msgid "Mobile Pairing (OTP)"
 msgid "File Sharing (Samba)"
 msgstr "Emparejamiento móvil (OTP)"
 
-#: panels_firewall.cpp:33 strings_extra.cpp:18
+#: panels_firewall.cpp:31 strings_extra.cpp:18
 msgid "Windows file and printer sharing on port 445"
 msgstr ""
 
-#: panels_firewall.cpp:51 strings_extra.cpp:19
+#: panels_firewall.cpp:49 strings_extra.cpp:19
 #, fuzzy
 #| msgid "Reset to Default"
 msgid "Reset Defaults…"
 msgstr "Restablecer valores predeterminados"
 
-#: panels_firewall.cpp:52 search_rows_pulsar.cpp:32
+#: panels_firewall.cpp:50 search_rows_pulsar.cpp:32
 msgid "Pulsar & System Services"
 msgstr "Servicios de Pulsar y del sistema"
 
-#: panels_firewall.cpp:53 search_rows_pulsar.cpp:32
+#: panels_firewall.cpp:51 search_rows_pulsar.cpp:32
 msgid "Quick toggle for official Pulsar OS features and desktop integration"
 msgstr "Interruptor rápido de las funciones oficiales de Pulsar OS y la integración del escritorio"
 
-#: panels_firewall.cpp:54 search_rows_pulsar.cpp:35
+#: panels_firewall.cpp:52 search_rows_pulsar.cpp:35
 #, fuzzy
 #| msgid "Other Applications"
 msgid "Active Applications"
 msgstr "Otras aplicaciones"
 
-#: panels_firewall.cpp:54
+#: panels_firewall.cpp:52
 msgid "No external listening applications detected"
 msgstr ""
 
-#: panels_firewall.cpp:55 search_rows_pulsar.cpp:35
+#: panels_firewall.cpp:53 search_rows_pulsar.cpp:35
 msgid "Applications currently listening on network ports on this computer"
 msgstr "Aplicaciones que escuchan ahora en puertos de red de este equipo"
 
-#: panels_firewall.cpp:56
+#: panels_firewall.cpp:54
 #, fuzzy
 #| msgid "No folders are configured."
 msgid "No custom rules configured"
 msgstr "No hay carpetas configuradas."
 
-#: panels_firewall.cpp:56 search_rows_pulsar.cpp:37
+#: panels_firewall.cpp:54 search_rows_pulsar.cpp:37
 msgid "Rules"
 msgstr "Reglas"
 
-#: panels_firewall.cpp:57 search_rows_pulsar.cpp:37
+#: panels_firewall.cpp:55 search_rows_pulsar.cpp:37
 msgid "Custom open ports and inbound firewall rules"
 msgstr "Puertos abiertos personalizados y reglas de entrada del cortafuegos"
 
-#: panels_firewall.cpp:64
+#: panels_firewall.cpp:62
 #, fuzzy
 #| msgid "Couldn't change the printer"
 msgid "Couldn't change the firewall"
 msgstr "No se pudo cambiar la impresora"
 
-#: panels_firewall.cpp:69
+#: panels_firewall.cpp:67
 #, fuzzy
 #| msgid "Couldn't change the printer"
 msgid "Couldn't save the preference"
 msgstr "No se pudo cambiar la impresora"
 
-#: panels_firewall.cpp:73
+#: panels_firewall.cpp:71
 msgid "Apply the recommended defaults?"
 msgstr ""
 
-#: panels_firewall.cpp:74
+#: panels_firewall.cpp:72
 msgid "Incoming connections are blocked, outgoing ones allowed, and the ports Pulsar OS services use are opened."
 msgstr ""
 
-#: panels_firewall.cpp:75
+#: panels_firewall.cpp:73
 #, fuzzy
 #| msgid "Couldn't change the default app"
 msgid "Couldn't apply the defaults"
 msgstr "No se pudo cambiar la aplicación predeterminada"
 
-#: panels_firewall.cpp:75
+#: panels_firewall.cpp:73
 #, fuzzy
 #| msgid "Reset to Default"
 msgid "Reset Defaults"
 msgstr "Restablecer valores predeterminados"
 
-#: panels_firewall.cpp:77 panels_firewall.cpp:233
+#: panels_firewall.cpp:75 panels_firewall.cpp:229
 msgid "Add Rule"
 msgstr ""
 
-#: panels_firewall.cpp:123
+#: panels_firewall.cpp:121
 msgid "The helper did not answer."
 msgstr ""
 
-#: panels_firewall.cpp:133
+#: panels_firewall.cpp:131
 #, fuzzy
 #| msgid "Couldn't set the time"
 msgid "Couldn't open the port"
 msgstr "No se pudo establecer la hora"
 
-#: panels_firewall.cpp:135
+#: panels_firewall.cpp:133
 #, fuzzy
 #| msgid "Couldn't set the time"
 msgid "Couldn't close the port"
 msgstr "No se pudo establecer la hora"
 
-#: panels_firewall.cpp:143
+#: panels_firewall.cpp:141
 #, fuzzy
 #| msgid "The video could not be added."
 msgid "The firewall could not be read"
 msgstr "No se pudo añadir el vídeo."
 
-#: panels_firewall.cpp:143
+#: panels_firewall.cpp:141
 #, fuzzy
 #| msgid "is not installed."
 msgid "UFW is not installed"
 msgstr "no está instalado."
 
-#: panels_firewall.cpp:144
+#: panels_firewall.cpp:142
 msgid "Install the ufw package to use the firewall."
 msgstr ""
 
-#: panels_firewall.cpp:154
+#: panels_firewall.cpp:152
 msgid "Firewall is Active"
 msgstr ""
 
-#: panels_firewall.cpp:154
+#: panels_firewall.cpp:152
 #, fuzzy
 #| msgid "Forward disabled"
 msgid "Firewall is Disabled"
 msgstr "Adelante desactivado"
 
-#: panels_firewall.cpp:155
+#: panels_firewall.cpp:153
 msgid "All network traffic is permitted"
 msgstr ""
 
-#: panels_firewall.cpp:155
+#: panels_firewall.cpp:153
 msgid "Incoming traffic blocked, outgoing allowed"
 msgstr ""
 
-#: panels_firewall.cpp:181
+#: panels_firewall.cpp:177
 msgid "Port: {port}/{proto} • {address}"
 msgstr ""
 
-#: panels_firewall.cpp:193
+#: panels_firewall.cpp:189
 #, fuzzy
 #| msgid "Delete"
 msgid "Delete Rule"
 msgstr "Eliminar"
 
-#: panels_firewall.cpp:194
+#: panels_firewall.cpp:190
 #, fuzzy
 #| msgid "Couldn't set the time"
 msgid "Couldn't delete the rule"
 msgstr "No se pudo establecer la hora"
 
-#: panels_firewall.cpp:195
+#: panels_firewall.cpp:191
 msgid "Port {port} ({proto})"
 msgstr ""
 
-#: panels_firewall.cpp:198
+#: panels_firewall.cpp:194
 msgid "Action: {action} • Source: {source}"
 msgstr ""
 
-#: panels_firewall.cpp:198 strings_extra.cpp:22
+#: panels_firewall.cpp:194 strings_extra.cpp:22
 #, fuzzy
 #| msgid "Where"
 msgid "Anywhere"
 msgstr "Ubicación"
 
-#: panels_firewall.cpp:209
+#: panels_firewall.cpp:205
 msgid "Port (1-65535)"
 msgstr ""
 
-#: panels_firewall.cpp:211
+#: panels_firewall.cpp:207
 msgid "TCP/UDP (Any)"
 msgstr ""
 
-#: panels_firewall.cpp:212
+#: panels_firewall.cpp:208
 msgid "Description / App Name"
 msgstr ""
 
-#: panels_firewall.cpp:223
+#: panels_firewall.cpp:219
 msgid "Enter a port between 1 and 65535."
 msgstr ""
 
-#: panels_firewall.cpp:231
+#: panels_firewall.cpp:227
 #, fuzzy
 #| msgid "Couldn't add the login item"
 msgid "Couldn't add the rule"
 msgstr "No se pudo añadir el elemento de inicio"
 
-#: panels_firewall.cpp:235
+#: panels_firewall.cpp:231
 #, fuzzy
 #| msgid "Actions"
 msgid "Action"
 msgstr "Acciones"
 
-#: panels_firewall.cpp:236
+#: panels_firewall.cpp:232
 msgid "Protocol"
 msgstr ""
 
-#: panels_firewall.cpp:266
+#: panels_firewall.cpp:253 strings_extra.cpp:24
+#, fuzzy
+#| msgid "is not installed."
+msgid "The firewall backend (pulsaros-firewall) is not installed."
+msgstr "no está instalado."
+
+#: panels_firewall.cpp:261
 msgid "Notify when an app listens on a closed port"
 msgstr ""
 
-#: panels_firewall.cpp:267 search_rows_pulsar.cpp:27 strings_extra.cpp:20
+#: panels_firewall.cpp:262 search_rows_pulsar.cpp:27 strings_extra.cpp:20
 msgid "Shows an interactive prompt to allow or block the application"
 msgstr "Muestra un aviso interactivo para permitir o bloquear la aplicación"
 
-#: panels_firewall.cpp:268 search_rows_pulsar.cpp:30 strings_extra.cpp:21
+#: panels_firewall.cpp:263 search_rows_pulsar.cpp:30 strings_extra.cpp:21
 msgid "Apply recommended Pulsar OS security defaults"
 msgstr "Aplicar los valores de seguridad recomendados de Pulsar OS"
 
-#: panels_firewall.cpp:268
+#: panels_firewall.cpp:263
 #, fuzzy
 #| msgid "Recommended Applications"
 msgid "Recommended Settings"
@@ -5821,6 +5926,10 @@ msgstr "Aplicaciones recomendadas"
 #: panels_input.cpp:29
 msgid "Faster movements travel further"
 msgstr "Los movimientos rápidos recorren más distancia"
+
+#: panels_input.cpp:57
+msgid "Left"
+msgstr "Izquierda"
 
 #: panels_input.cpp:57 panels_kde.cpp:985 search_rows_input.cpp:9
 msgid "Primary Button"
@@ -8092,7 +8201,7 @@ msgstr ""
 msgid "{orig} MB in RAM  •  {saved} MB saved ({algo})"
 msgstr ""
 
-#: panels_optimizer.cpp:199 panels_vpn.cpp:369
+#: panels_optimizer.cpp:199 panels_vpn.cpp:367
 #, fuzzy
 #| msgid "Active"
 msgid "Inactive"
@@ -8222,6 +8331,10 @@ msgstr "Se requiere autenticación para realizar esta acción."
 msgid "Couldn't flush the memory caches"
 msgstr "No se pudieron listar las zonas horarias"
 
+#: panels_optimizer.cpp:376 strings_extra.cpp:28
+msgid "The Pulsar OS Optimizer (pulsaros-optimizer) is not installed."
+msgstr ""
+
 #: panels_optimizer.cpp:381
 msgid "Flush Page Cache & Compact Memory"
 msgstr ""
@@ -8343,10 +8456,6 @@ msgstr "Establecer como predeterminada"
 #: panels_printing.cpp:313 search_rows_network.cpp:67
 msgid "New jobs go here unless another printer is chosen"
 msgstr "Los trabajos nuevos van aquí salvo que se elija otra impresora"
-
-#: panels_printing.cpp:317
-msgid "Pause"
-msgstr "Pausa"
 
 #: panels_printing.cpp:322
 msgid "Couldn't change the printer"
@@ -9124,187 +9233,213 @@ msgstr "Seguir la recomendación del tema"
 msgid "Couldn't connect to {host}"
 msgstr "No se pudo conectar"
 
-#: panels_vpn.cpp:180 search_rows_pulsar.cpp:69
+#: panels_vpn.cpp:178 search_rows_pulsar.cpp:69
 #, fuzzy
 #| msgid "Grayscale"
 msgid "Tailscale"
 msgstr "Escala de grises"
 
-#: panels_vpn.cpp:261
+#: panels_vpn.cpp:182 strings_extra.cpp:36
+msgid "Tailscale builds a private, encrypted network between your computers and your phone. It also carries Pulsar Phone when you are away from home."
+msgstr ""
+
+#: panels_vpn.cpp:218 strings_extra.cpp:37
+#, fuzzy
+#| msgid "Copying "
+msgid "Copy Pairing Link"
+msgstr "Copiando "
+
+#: panels_vpn.cpp:219 strings_extra.cpp:38
+#, fuzzy
+#| msgid "Phone Bridge"
+msgid "Start Phone Bridge"
+msgstr "Puente del teléfono"
+
+#: panels_vpn.cpp:259
 #, fuzzy
 #| msgid "Couldn't set the time"
 msgid "Couldn't start the phone bridge"
 msgstr "No se pudo establecer la hora"
 
-#: panels_vpn.cpp:266
+#: panels_vpn.cpp:264
 #, fuzzy
 #| msgid "Couldn't change the printer"
 msgid "Couldn't change the sleep setting"
 msgstr "No se pudo cambiar la impresora"
 
-#: panels_vpn.cpp:268
+#: panels_vpn.cpp:266
 #, fuzzy
 #| msgid "Couldn't change the printer"
 msgid "Couldn't change the screen streaming"
 msgstr "No se pudo cambiar la impresora"
 
-#: panels_vpn.cpp:269
+#: panels_vpn.cpp:267
 #, fuzzy
 #| msgid "Couldn't remove the device"
 msgid "Couldn't open the phone screen"
 msgstr "No se pudo quitar el dispositivo"
 
-#: panels_vpn.cpp:292
+#: panels_vpn.cpp:290
 #, fuzzy
 #| msgid "Emptying Trash…"
 msgid "Syncing apps…"
 msgstr "Vaciando la papelera…"
 
-#: panels_vpn.cpp:296
+#: panels_vpn.cpp:294
 msgid "Sync"
 msgstr ""
 
-#: panels_vpn.cpp:299
+#: panels_vpn.cpp:297
 msgid "Apps synced"
 msgstr ""
 
-#: panels_vpn.cpp:299
+#: panels_vpn.cpp:297
 msgid "{count} phone app synced to the desktop menu."
 msgid_plural "{count} phone apps synced to the desktop menu."
 msgstr[0] ""
 msgstr[1] ""
 
-#: panels_vpn.cpp:301
+#: panels_vpn.cpp:299
 #, fuzzy
 #| msgid "Couldn't empty the Trash"
 msgid "Couldn't sync the apps"
 msgstr "No se pudo vaciar la papelera"
 
-#: panels_vpn.cpp:332
+#: panels_vpn.cpp:330
 #, fuzzy
 #| msgid "Accounts Service Isn't Running"
 msgid "Phone Bridge Is Running"
 msgstr "El servicio de cuentas no se está ejecutando"
 
-#: panels_vpn.cpp:332
+#: panels_vpn.cpp:330
 msgid "Phone Bridge Is Stopped"
 msgstr ""
 
-#: panels_vpn.cpp:332
+#: panels_vpn.cpp:330
 msgid "The phone helper did not answer"
 msgstr ""
 
-#: panels_vpn.cpp:334
+#: panels_vpn.cpp:332
 msgid "Start it so your phone can pair and connect."
 msgstr ""
 
-#: panels_vpn.cpp:334
+#: panels_vpn.cpp:332
 #, fuzzy
 #| msgid "You'll need to pair it again to use it with this computer."
 msgid "Your phone can pair and connect to this computer."
 msgstr "Tendrás que emparejarlo de nuevo para usarlo con este ordenador."
 
-#: panels_vpn.cpp:334
+#: panels_vpn.cpp:332
 msgid "pulsar-vpn could not be run."
 msgstr ""
 
-#: panels_vpn.cpp:338
+#: panels_vpn.cpp:336
 #, fuzzy
 #| msgid "Printing Isn't Available"
 msgid "Pairing is unavailable."
 msgstr "La impresión no está disponible"
 
-#: panels_vpn.cpp:341
+#: panels_vpn.cpp:339
 #, fuzzy
 #| msgid "Drawing the icons…"
 msgid "Generating the pairing code…"
 msgstr "Dibujando los iconos…"
 
-#: panels_vpn.cpp:346
+#: panels_vpn.cpp:344
 #, fuzzy
 #| msgid "No saved Wi-Fi networks."
 msgid "Local Wi-Fi Network"
 msgstr "No hay redes Wi-Fi guardadas."
 
-#: panels_vpn.cpp:346
+#: panels_vpn.cpp:344
 msgid "Tailscale Private Network"
 msgstr ""
 
-#: panels_vpn.cpp:349
+#: panels_vpn.cpp:347
 msgid "Local: {lan_ip} • VPN: {vpn_ip}"
 msgstr ""
 
-#: panels_vpn.cpp:357
+#: panels_vpn.cpp:355
 msgid "Start"
 msgstr ""
 
-#: panels_vpn.cpp:357
+#: panels_vpn.cpp:355
 msgid "Stop"
 msgstr "Detener"
 
-#: panels_vpn.cpp:359
+#: panels_vpn.cpp:357
 msgid "Sends your whole desktop and system sound to the phone over Wi-Fi or VPN"
 msgstr ""
 
-#: panels_vpn.cpp:359
+#: panels_vpn.cpp:357
 msgid "Streaming live screen and audio…"
 msgstr ""
 
-#: panels_vpn.cpp:363
+#: panels_vpn.cpp:361
 msgid "Ready to view & control"
 msgstr ""
 
-#: panels_vpn.cpp:363
+#: panels_vpn.cpp:361
 msgid "Viewing in PC window"
 msgstr ""
 
-#: panels_vpn.cpp:365
+#: panels_vpn.cpp:363
 msgid "Open Pulsar Phone on your device and tap 'Stream to PC'"
 msgstr ""
 
-#: panels_vpn.cpp:365
+#: panels_vpn.cpp:363
 msgid "Viewing phone screen and audio"
 msgstr ""
 
-#: panels_vpn.cpp:368
+#: panels_vpn.cpp:366
 msgid "VPN IP: {vpn_ip} • Local IP: {lan_ip} • Port: {port}"
 msgstr ""
 
-#: panels_vpn.cpp:390 search_rows_pulsar.cpp:56
+#: panels_vpn.cpp:383 strings_extra.cpp:40
+#, fuzzy
+#| msgid "is not installed."
+msgid "The Pulsar Phone backend (pulsaros-vpn) is not installed."
+msgstr "no está instalado."
+
+#: panels_vpn.cpp:388 search_rows_pulsar.cpp:56
 msgid "Pair Your Phone"
 msgstr "Empareja tu teléfono"
 
-#: panels_vpn.cpp:393 search_rows_pulsar.cpp:58 search_rows_pulsar.cpp:59
+#: panels_vpn.cpp:390 strings_extra.cpp:41
+msgid "Open Pulsar Phone on your Android device and scan this code. The link contains your pairing token: don't share it."
+msgstr ""
+
+#: panels_vpn.cpp:391 search_rows_pulsar.cpp:58 search_rows_pulsar.cpp:59
 msgid "Phone Bridge"
 msgstr "Puente del teléfono"
 
-#: panels_vpn.cpp:397 search_rows_pulsar.cpp:59 strings_extra.cpp:42
+#: panels_vpn.cpp:395 search_rows_pulsar.cpp:59 strings_extra.cpp:42
 msgid "Keeps this computer awake while your phone is using it"
 msgstr "Mantiene este equipo despierto mientras tu teléfono lo usa"
 
-#: panels_vpn.cpp:397
+#: panels_vpn.cpp:395
 msgid "Prevent Sleep While Connected"
 msgstr ""
 
-#: panels_vpn.cpp:398 search_rows_pulsar.cpp:61 search_rows_pulsar.cpp:63
+#: panels_vpn.cpp:396 search_rows_pulsar.cpp:61 search_rows_pulsar.cpp:63
 #, fuzzy
 #| msgid "Strength"
 msgid "Streaming"
 msgstr "Intensidad"
 
-#: panels_vpn.cpp:399
+#: panels_vpn.cpp:397
 msgid "Show This Screen on the Phone"
 msgstr ""
 
-#: panels_vpn.cpp:400
+#: panels_vpn.cpp:398
 msgid "View & Control the Phone"
 msgstr ""
 
-#: panels_vpn.cpp:401 search_rows_pulsar.cpp:65 strings_extra.cpp:43
+#: panels_vpn.cpp:399 search_rows_pulsar.cpp:65 strings_extra.cpp:43
 msgid "Adds your phone's apps to this computer's application menu"
 msgstr "Añade las aplicaciones de tu teléfono al menú de aplicaciones de este equipo"
 
-#: panels_vpn.cpp:401
+#: panels_vpn.cpp:399
 msgid "Phone Apps in the Menu"
 msgstr ""
 
@@ -11323,84 +11458,6 @@ msgstr "Deformación elástica jelly de los controles (solo en esta ventana)"
 msgid "Jelly intensity: 0 = flat, 1 = designed, 1.5 = extra gelatin"
 msgstr "Intensidad de jelly: 0 = plano, 1 = diseñado, 1,5 = extra gelatina"
 
-#: strings_extra.cpp:23
-msgid "Firewall"
-msgstr ""
-
-#: strings_extra.cpp:24
-#, fuzzy
-#| msgid "is not installed."
-msgid "The firewall backend (pulsaros-firewall) is not installed."
-msgstr "no está instalado."
-
-#: strings_extra.cpp:25
-#, fuzzy
-#| msgid "Pulsar (Default)"
-msgid "Pulsar Firewall"
-msgstr "Pulsar (Predeterminado)"
-
-#: strings_extra.cpp:28
-msgid "The Pulsar OS Optimizer (pulsaros-optimizer) is not installed."
-msgstr ""
-
-#: strings_extra.cpp:29
-#, fuzzy
-#| msgid "Blocked"
-msgid "Ad Blocker"
-msgstr "Bloqueado"
-
-#: strings_extra.cpp:30
-msgid "The ad blocker backend (pulsaros-hblock) is not installed."
-msgstr ""
-
-#: strings_extra.cpp:31
-#, fuzzy
-#| msgid "Update frequency"
-msgid "Update now"
-msgstr "Frecuencia de actualización"
-
-#: strings_extra.cpp:32
-#, fuzzy
-#| msgid "Discharging"
-msgid "Discard"
-msgstr "Descargando"
-
-#: strings_extra.cpp:34
-msgid "Add a list (URL)"
-msgstr ""
-
-#: strings_extra.cpp:36
-msgid "Tailscale builds a private, encrypted network between your computers and your phone. It also carries Pulsar Phone when you are away from home."
-msgstr ""
-
-#: strings_extra.cpp:37
-#, fuzzy
-#| msgid "Copying "
-msgid "Copy Pairing Link"
-msgstr "Copiando "
-
-#: strings_extra.cpp:38
-#, fuzzy
-#| msgid "Phone Bridge"
-msgid "Start Phone Bridge"
-msgstr "Puente del teléfono"
-
-#: strings_extra.cpp:39
-#, fuzzy
-#| msgid "Pair Your Phone"
-msgid "Pulsar Phone"
-msgstr "Empareja tu teléfono"
-
-#: strings_extra.cpp:40
-#, fuzzy
-#| msgid "is not installed."
-msgid "The Pulsar Phone backend (pulsaros-vpn) is not installed."
-msgstr "no está instalado."
-
-#: strings_extra.cpp:41
-msgid "Open Pulsar Phone on your Android device and scan this code. The link contains your pairing token: don't share it."
-msgstr ""
-
 #: tag_manager.cpp:44
 msgid "Red"
 msgstr "Red"
@@ -11649,10 +11706,6 @@ msgstr "Solo icono"
 msgid "Rich items"
 msgstr "Elementos enriquecidos"
 
-#: variants.cpp:163
-msgid "Redo"
-msgstr "Rehacer"
-
 #: variants.cpp:165
 msgid "Colour"
 msgstr "Color"
@@ -11772,6 +11825,86 @@ msgstr "Otras escrituras"
 #: variants.cpp:382
 msgid "Ελληνικά · Русский · Türkçe · Tiếng Việt"
 msgstr "Ελληνικά · Русский · Türkçe · Tiếng Việt"
+
+#: viewer_tips.hpp:28
+msgid "Fit to Window: Width (Ctrl+2), Height (Ctrl+3), Page (Ctrl+1)"
+msgstr "Ajustar a la ventana: ancho (Ctrl+2), alto (Ctrl+3), página (Ctrl+1)"
+
+#: viewer_tips.hpp:29
+msgid "Rotate Right (Ctrl+R), Left (Ctrl+L)"
+msgstr "Girar a la derecha (Ctrl+R), a la izquierda (Ctrl+L)"
+
+#: viewer_tips.hpp:33
+msgid "Search in the Document"
+msgstr "Buscar en el documento"
+
+#: viewer_tips.hpp:34
+msgid "Search the Recognised Text"
+msgstr "Buscar en el texto reconocido"
+
+#: viewer_tips.hpp:35
+msgid "Recognise Text in this Page"
+msgstr "Reconocer el texto de esta página"
+
+#: viewer_tips.hpp:36
+msgid "Highlight the Selected Text"
+msgstr "Resaltar el texto seleccionado"
+
+#: viewer_tips.hpp:38
+msgid "Remove Highlight (Del). With nothing selected: eraser and remove all"
+msgstr "Quitar resaltado (Supr). Sin selección: goma y quitar todos"
+
+#: viewer_tips.hpp:39
+msgid "Crop the Image"
+msgstr "Recortar la imagen"
+
+#: viewer_tips.hpp:40
+msgid "Show Information"
+msgstr "Mostrar información"
+
+#: viewer_tips.hpp:41
+msgid "Start Slide Show"
+msgstr "Iniciar presentación"
+
+#: viewer_tips.hpp:43
+msgid "Save the Changes"
+msgstr "Guardar los cambios"
+
+#: viewer_tips.hpp:46
+msgid "Go to a Page"
+msgstr "Ir a una página"
+
+#: viewer_tips.hpp:47
+msgid "Close the Preview"
+msgstr "Cerrar la previsualización"
+
+#: viewer_tips.hpp:48
+msgid "Open in a Viewer Window"
+msgstr "Abrir en una ventana de visor"
+
+#: viewer_tips.hpp:49
+msgid "Open with the Default Application"
+msgstr "Abrir con la aplicación predeterminada"
+
+#: viewer_tips.hpp:50
+msgid "Back 10 Seconds"
+msgstr "Retroceder 10 segundos"
+
+#: viewer_tips.hpp:51
+msgid "Forward 10 Seconds"
+msgstr "Avanzar 10 segundos"
+
+#: viewer_tips.hpp:52 viewer_tips.hpp:53
+msgid "Space"
+msgstr "Espacio"
+
+#: viewer_tips.hpp:53
+msgid "Pause"
+msgstr "Pausa"
+
+#: viewer_tips.hpp:54
+msgid "Click or drag to move in time"
+msgstr "Clic o arrastra para moverte en el tiempo"
 
 #: views.cpp:830
 msgid "Title"
@@ -12112,11 +12245,6 @@ msgstr "Copiar comando"
 #~| msgid " second"
 #~ msgid "A second window"
 #~ msgstr " segundo"
-
-#, fuzzy
-#~| msgid "Center New Windows"
-#~ msgid "Open another window"
-#~ msgstr "Centrar las ventanas nuevas"
 
 #, fuzzy
 #~| msgid "Toggle Fullscreen"
