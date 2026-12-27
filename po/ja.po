@@ -363,7 +363,7 @@ msgstr "アプリケーション"
 msgid "Type"
 msgstr "種類"
 
-#: applications.cpp:185 main.cpp:2218 panels_input.cpp:457
+#: applications.cpp:185 main.cpp:2234 panels_input.cpp:457
 #: panels_system.cpp:546
 msgid "Name"
 msgstr "名前"
@@ -460,7 +460,7 @@ msgstr "MPEG-4オーディオ"
 msgid "Ogg Audio"
 msgstr "Oggオーディオ"
 
-#: applications.cpp:953 file_model.cpp:973
+#: applications.cpp:953 file_model.cpp:976
 msgid "PDF Document"
 msgstr "PDF書類"
 
@@ -472,7 +472,7 @@ msgstr "HTML書類"
 msgid "Markdown Document"
 msgstr "Markdown書類"
 
-#: applications.cpp:954 file_model.cpp:974
+#: applications.cpp:954 file_model.cpp:977
 msgid "Plain Text"
 msgstr "プレーンテキスト"
 
@@ -504,7 +504,7 @@ msgstr "XZアーカイブ"
 msgid "7-Zip Archive"
 msgstr "7-Zipアーカイブ"
 
-#: applications.cpp:958 file_model.cpp:969
+#: applications.cpp:958 file_model.cpp:972
 msgid "Folder"
 msgstr "フォルダ"
 
@@ -536,11 +536,11 @@ msgstr "次のExec行を解析できません:"
 msgid "Program not found:"
 msgstr "プログラムが見つかりません:"
 
-#: applications.hpp:5 file_panels.cpp:357 file_panels.cpp:831 main.cpp:1447
+#: applications.hpp:5 file_panels.cpp:357 file_panels.cpp:831 main.cpp:1456
 msgid "Open With"
 msgstr "このアプリケーションで開く"
 
-#: applications.hpp:5 main.cpp:2305 main.cpp:2373 main.cpp:2493
+#: applications.hpp:5 main.cpp:2321 main.cpp:2389 main.cpp:2509
 msgid "Properties"
 msgstr "プロパティ"
 
@@ -560,7 +560,7 @@ msgstr "すべての uikit コンポーネントを、実際の動作とコー�
 msgid "uikit;components;widgets;gallery;pulsar;toolkit;"
 msgstr "uikit;コンポーネント;ウィジェット;ギャラリー;pulsar;ツールキット;"
 
-#: appsfolder.hpp:19 file_panels.cpp:282 main.cpp:2518
+#: appsfolder.hpp:19 file_panels.cpp:282 main.cpp:2534
 msgid "Applications"
 msgstr "アプリケーション"
 
@@ -586,67 +586,67 @@ msgstr "ランチャー"
 msgid "macOS application"
 msgstr "レガシーアプリケーション"
 
-#: appsfolder_core.cpp:554 appsfolder_ui.cpp:207
+#: appsfolder_core.cpp:555 appsfolder_ui.cpp:207
 #, fuzzy
 #| msgid "Permissions"
 msgid "Version"
 msgstr "アクセス権"
 
-#: appsfolder_core.cpp:654 appsfolder_core.cpp:655 appsfolder_core.cpp:671
+#: appsfolder_core.cpp:655 appsfolder_core.cpp:656 appsfolder_core.cpp:672
 msgid "Part of Pulsar OS. Removing it could stop the system from working or updating."
 msgstr ""
 
-#: appsfolder_core.cpp:656
+#: appsfolder_core.cpp:657
 msgid "The kernel. The computer would not start without it."
 msgstr ""
 
-#: appsfolder_core.cpp:657
+#: appsfolder_core.cpp:658
 msgid "An essential system package. The computer would not start or update without it."
 msgstr ""
 
-#: appsfolder_core.cpp:659
+#: appsfolder_core.cpp:660
 msgid "Part of the desktop session. Removing it could leave you without a screen to sign in to."
 msgstr ""
 
-#: appsfolder_core.cpp:666
+#: appsfolder_core.cpp:667
 msgid "Files could not find out which package installed this application."
 msgstr ""
 
-#: appsfolder_core.cpp:676
+#: appsfolder_core.cpp:677
 msgid "This is not a valid application bundle."
 msgstr ""
 
-#: appsfolder_core.cpp:693 appsfolder_core.cpp:738
+#: appsfolder_core.cpp:694 appsfolder_core.cpp:739
 #, fuzzy
 #| msgid "No apps are playing sound."
 msgid "No package manager was found."
 msgstr "サウンドを再生しているアプリはありません。"
 
-#: appsfolder_core.cpp:694
+#: appsfolder_core.cpp:695
 msgid "pkexec (PolicyKit) is needed to remove system packages and was not found."
 msgstr ""
 
-#: appsfolder_core.cpp:702
+#: appsfolder_core.cpp:703
 #, fuzzy
 #| msgid "Folder not found."
 msgid "Flatpak was not found."
 msgstr "フォルダが見つかりません。"
 
-#: appsfolder_core.cpp:763
+#: appsfolder_core.cpp:764
 msgid "Only applications with a launcher can be kept in the Dock."
 msgstr ""
 
-#: appsfolder_core.cpp:764
+#: appsfolder_core.cpp:765
 msgid "gsettings was not found."
 msgstr ""
 
-#: appsfolder_core.cpp:766
+#: appsfolder_core.cpp:767
 #, fuzzy
 #| msgid "This setting is not available on this system"
 msgid "The Dock settings are not available in this session."
 msgstr "この設定はこのシステムでは利用できません"
 
-#: appsfolder_ui.cpp:193 main.cpp:1162 main.cpp:1460 main.cpp:1496
+#: appsfolder_ui.cpp:193 main.cpp:1171 main.cpp:1469 main.cpp:1505
 msgid "Cannot open"
 msgstr "開けません:"
 
@@ -656,7 +656,7 @@ msgstr "開けません:"
 msgid "The application could not be started."
 msgstr "アイコンを生成できませんでした。"
 
-#: appsfolder_ui.cpp:206 file_panels.cpp:804 main.cpp:2218
+#: appsfolder_ui.cpp:206 file_panels.cpp:804 main.cpp:2234
 msgid "Kind"
 msgstr "種類"
 
@@ -674,7 +674,7 @@ msgstr "識別"
 msgid "Package"
 msgstr ""
 
-#: appsfolder_ui.cpp:209 file_panels.cpp:834 main.cpp:1114 main.cpp:2218
+#: appsfolder_ui.cpp:209 doc_view.cpp:1111 file_panels.cpp:834 main.cpp:1114
 msgid "Size"
 msgstr "サイズ"
 
@@ -684,7 +684,7 @@ msgstr "サイズ"
 msgid "Installed"
 msgstr "インストール"
 
-#: appsfolder_ui.cpp:210 file_panels.cpp:816 views.cpp:824
+#: appsfolder_ui.cpp:210 doc_view.cpp:1118 file_panels.cpp:816 views.cpp:824
 msgid "Modified"
 msgstr "変更日"
 
@@ -813,7 +813,7 @@ msgstr ""
 msgid "Uninstall"
 msgstr "インストール"
 
-#: appsfolder_ui.cpp:323 file_panels.cpp:409 file_panels.cpp:736 main.cpp:1456
+#: appsfolder_ui.cpp:323 doc_view.cpp:915 doc_view.cpp:1083 doc_view.cpp:1266
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -831,7 +831,7 @@ msgstr ""
 msgid "You don't have permission to remove this."
 msgstr "内容を表示する権限がない可能性があります。"
 
-#: appsfolder_ui.cpp:370 main.cpp:2304 main.cpp:2372 main.cpp:2492
+#: appsfolder_ui.cpp:370 main.cpp:2320 main.cpp:2388 main.cpp:2508
 msgid "Get Info"
 msgstr "情報を見る"
 
@@ -847,7 +847,7 @@ msgstr "ファイルで表示"
 msgid "Add to Dock"
 msgstr "カスタムショートカットを追加"
 
-#: appsfolder_ui.cpp:375 main.cpp:2299 main.cpp:2380
+#: appsfolder_ui.cpp:375 main.cpp:2315 main.cpp:2396
 msgid "Copy Path"
 msgstr "パスをコピー"
 
@@ -869,7 +869,7 @@ msgstr ""
 msgid "Refresh"
 msgstr "更新"
 
-#: archive_preview.cpp:269 panels.cpp:1015
+#: archive_preview.cpp:269 panels.cpp:1055
 msgid "This archive is password protected."
 msgstr "このアーカイブはパスワードで保護されています。"
 
@@ -905,31 +905,425 @@ msgstr "識別"
 msgid "Back"
 msgstr "戻る"
 
+#: doc_view.cpp:30
+msgid "Blue"
+msgstr "ブルー"
+
+#: doc_view.cpp:30
+msgid "Green"
+msgstr "グリーン"
+
+#: doc_view.cpp:30
+msgid "Orange"
+msgstr "オレンジ"
+
+#: doc_view.cpp:30
+msgid "Pink"
+msgstr "ピンク"
+
+#: doc_view.cpp:30
+msgid "Yellow"
+msgstr "イエロー"
+
+#: doc_view.cpp:77 doc_view.cpp:649 main.cpp:552 main.cpp:1015
+msgid "Search"
+msgstr "検索"
+
+#: doc_view.cpp:81
+#, fuzzy
+#| msgid "Page Up"
+msgid "Page"
+msgstr "Page Up"
+
+#: doc_view.cpp:89
+#, fuzzy
+#| msgid "{n} pages"
+msgid "All pages"
+msgstr "{n} ページ"
+
+#: doc_view.cpp:129
+msgid "This PDF is protected with a password. Open it with another application."
+msgstr ""
+
+#: doc_view.cpp:154
+msgid "This looks like a scanned document. Recognise its text to select and search it."
+msgstr ""
+
+#: doc_view.cpp:155 doc_view.cpp:561 doc_view.cpp:650 doc_view.cpp:1522
+#, fuzzy
+#| msgid "Monospace Text"
+msgid "Recognise Text"
+msgstr "等幅テキスト"
+
+#: doc_view.cpp:440 panels.cpp:1105
+msgid "This file can't be previewed."
+msgstr "このファイルをプレビューできません。"
+
+#: doc_view.cpp:484
+#, fuzzy
+#| msgid "This archive can't be read."
+msgid "This page can't be shown."
+msgstr "このアーカイブを読み込めません。"
+
+#: doc_view.cpp:527
+msgid "Recognising text…"
+msgstr ""
+
+#: doc_view.cpp:541 panels.cpp:955
+msgid "Page %1 of %2"
+msgstr "%2ページ中%1ページ"
+
+#: doc_view.cpp:607
+msgid "Recognised text (may contain mistakes)"
+msgstr ""
+
+#: doc_view.cpp:608
+#, fuzzy
+#| msgid "Leave Unchanged"
+msgid "Unsaved changes"
+msgstr "変更しない"
+
+#: doc_view.cpp:644
+#, fuzzy
+#| msgid "Zoom"
+msgid "Zoom Out"
+msgstr "ズーム"
+
+#: doc_view.cpp:645
+#, fuzzy
+#| msgid "Zoom"
+msgid "Zoom In"
+msgstr "ズーム"
+
+#: doc_view.cpp:646
+msgid "Fit"
+msgstr ""
+
+#: doc_view.cpp:647
+msgid "Left"
+msgstr "左"
+
+#: doc_view.cpp:647
+#, fuzzy
+#| msgid "State"
+msgid "Rotate"
+msgstr "状態"
+
+#: doc_view.cpp:648
+msgid "Flip Horizontally"
+msgstr ""
+
+#: doc_view.cpp:652 doc_view.cpp:1512 panels_circle.cpp:153
+#: search_rows_desktop.cpp:135
+msgid "Highlight"
+msgstr "ハイライト"
+
+#: doc_view.cpp:653
+#, fuzzy
+#| msgid "Highlight colors"
+msgid "Highlight Colour"
+msgstr "ハイライトの色"
+
+#: doc_view.cpp:655
+msgid "Crop"
+msgstr ""
+
+#: doc_view.cpp:656 views.cpp:819
+msgid "Information"
+msgstr "情報"
+
+#: doc_view.cpp:657
+#, fuzzy
+#| msgid "Slider"
+msgid "Slide Show"
+msgstr "スライダ"
+
+#: doc_view.cpp:658 doc_view.cpp:1240 doc_view.cpp:1267
+#, fuzzy
+#| msgid "Printing"
+msgid "Print"
+msgstr "プリント中"
+
+#: doc_view.cpp:663 doc_view.cpp:1085 main.cpp:964 panels_firewall.cpp:219
+msgid "Save"
+msgstr "保存"
+
+#: doc_view.cpp:664 file_ops.cpp:533 variants.cpp:163
+msgid "Undo"
+msgstr "取り消す"
+
+#: doc_view.cpp:691
+#, fuzzy
+#| msgid "Fixed Width"
+msgid "Fit Width"
+msgstr "等幅"
+
+#: doc_view.cpp:692
+#, fuzzy
+#| msgid "Night Light"
+msgid "Fit Height"
+msgstr "Night Shift"
+
+#: doc_view.cpp:693
+#, fuzzy
+#| msgid "Web Page"
+msgid "Fit Page"
+msgstr "Webページ"
+
+#: doc_view.cpp:694
+msgid "Actual Size"
+msgstr ""
+
+#: doc_view.cpp:806
+#, fuzzy
+#| msgid "No matches found for "
+msgid "No matches"
+msgstr "一致する項目が見つかりません: "
+
+#: doc_view.cpp:865
+msgid "Text recognition needs the language data of tesseract (package tesseract-data-eng)."
+msgstr ""
+
+#: doc_view.cpp:870
+#, fuzzy
+#| msgid "This file can't be previewed."
+msgid "The page can't be rendered."
+msgstr "このファイルをプレビューできません。"
+
+#: doc_view.cpp:892
+#, fuzzy
+#| msgid "No application found to open this item."
+msgid "No text was found in this page."
+msgstr "この項目を開くアプリケーションが見つかりません。"
+
+#: doc_view.cpp:892 doc_view.cpp:1057 doc_view.cpp:1063 doc_view.cpp:1312
+msgid "OK"
+msgstr "OK"
+
+#: doc_view.cpp:893
+#, fuzzy
+#| msgid "Icon and text"
+msgid "Recognised text"
+msgstr "アイコンとテキスト"
+
+#: doc_view.cpp:914
+msgid "Drag the corners to crop."
+msgstr ""
+
+#: doc_view.cpp:916
+msgid "Save a Copy"
+msgstr ""
+
+#: doc_view.cpp:917
+msgid "Replace Original…"
+msgstr ""
+
+#: doc_view.cpp:918
+msgid "Replace the original image? This can't be undone."
+msgstr ""
+
+#: doc_view.cpp:919 main.cpp:935 main.cpp:1687
+msgid "Replace"
+msgstr "置き換える"
+
+#: doc_view.cpp:1017
+#, fuzzy
+#| msgid "Extracting…"
+msgid "Saving…"
+msgstr "展開中…"
+
+#: doc_view.cpp:1032
+msgid "The saved file didn't pass verification; the original was not touched."
+msgstr ""
+
+#: doc_view.cpp:1041
+#, fuzzy
+#| msgid "This file can't be previewed."
+msgid "The file can't be written here: "
+msgstr "このファイルをプレビューできません。"
+
+#: doc_view.cpp:1061
+#, fuzzy
+#| msgid "Extracted to “%1”"
+msgid "Saved as “%1”."
+msgstr "“%1” に展開しました"
+
+#: doc_view.cpp:1062
+msgid "Metadata, including location, was not copied."
+msgstr ""
+
+#: doc_view.cpp:1067
+#, fuzzy
+#| msgid "Change"
+msgid "Changes saved."
+msgstr "変更"
+
+#: doc_view.cpp:1082
+msgid "Save the highlights in “%1”?"
+msgstr ""
+
+#: doc_view.cpp:1084
+msgid "Don't Save"
+msgstr ""
+
+#: doc_view.cpp:1112 views.cpp:826
+msgid "Dimensions"
+msgstr "寸法"
+
+#: doc_view.cpp:1113 doc_view.cpp:1260
+#, fuzzy
+#| msgid "Images"
+msgid "Pages"
+msgstr "イメージ"
+
+#: doc_view.cpp:1120
+#, fuzzy
+#| msgid "Camera Access"
+msgid "Camera"
+msgstr "カメラへのアクセス"
+
+#: doc_view.cpp:1121
+msgid "Taken"
+msgstr ""
+
+#: doc_view.cpp:1122
+msgid "Lens"
+msgstr ""
+
+#: doc_view.cpp:1123
+msgid "Exposure"
+msgstr ""
+
+#: doc_view.cpp:1124
+#, fuzzy
+#| msgid "Temperature"
+msgid "Aperture"
+msgstr "温度"
+
+#: doc_view.cpp:1125
+msgid "ISO"
+msgstr ""
+
+#: doc_view.cpp:1126
+msgid "Focal length"
+msgstr ""
+
+#: doc_view.cpp:1127 panels_system.cpp:830 search_rows_system.cpp:85
+#: search_rows_system.cpp:87
+msgid "Software"
+msgstr "ソフトウェア"
+
+#: doc_view.cpp:1134
+msgid "This photo contains where it was taken. Be careful when you share it."
+msgstr ""
+
+#: doc_view.cpp:1150 panels_system.cpp:76 search_rows_system.cpp:19
+msgid "Location"
+msgstr "場所"
+
+#: doc_view.cpp:1153
+msgid "Hidden"
+msgstr ""
+
+#: doc_view.cpp:1154
+#, fuzzy
+#| msgid "Location"
+msgid "Hide Location"
+msgstr "場所"
+
+#: doc_view.cpp:1154
+#, fuzzy
+#| msgid "Location"
+msgid "Show Location"
+msgstr "場所"
+
+#: doc_view.cpp:1248
+#, fuzzy
+#| msgid "Printers"
+msgid "Printer"
+msgstr "プリンタ"
+
+#: doc_view.cpp:1249
+#, fuzzy
+#| msgid "No networks found."
+msgid "No printer found"
+msgstr "ネットワークが見つかりません。"
+
+#: doc_view.cpp:1255
+#, fuzzy
+#| msgid "Copied"
+msgid "Copies"
+msgstr "コピーしました"
+
+#: doc_view.cpp:1263
+msgid "Two-sided"
+msgstr ""
+
+#: doc_view.cpp:1264 main.cpp:624 panels_network.cpp:482 panels_network.cpp:939
+msgid "Off"
+msgstr "オフ"
+
+#: doc_view.cpp:1264
+msgid "On"
+msgstr "オン"
+
+#: doc_view.cpp:1272
+msgid "Pages: use numbers like 1-3,5."
+msgstr ""
+
+#: doc_view.cpp:1283
+#, fuzzy
+#| msgid "Drawing the icons…"
+msgid "Sending to the printer…"
+msgstr "アイコンを描画しています…"
+
+#: doc_view.cpp:1307
+#, fuzzy
+#| msgid "Extracted to “%1”"
+msgid "Sent to “%1”."
+msgstr "“%1” に展開しました"
+
+#: doc_view.cpp:1312
+#, fuzzy
+#| msgid "Printing"
+msgid "Printing failed: "
+msgstr "プリント中"
+
+#: doc_view.cpp:1509 main.cpp:87 main.cpp:2393 ui.cpp:263
+msgid "Copy"
+msgstr "コピー"
+
+#: doc_view.cpp:1515
+#, fuzzy
+#| msgid "Selects Them"
+msgid "Select All"
+msgstr "選択する"
+
 #: engine.cpp:625 variants.cpp:111
 msgid "Error"
 msgstr "エラー"
 
-#: file_icons.cpp:213 main.cpp:593 main.cpp:2424
+#: file_icons.cpp:213 main.cpp:602 main.cpp:2440
 msgid "Downloads"
 msgstr "ダウンロード"
 
-#: file_icons.cpp:214 main.cpp:592 main.cpp:2423 search_rows_desktop.cpp:204
+#: file_icons.cpp:214 main.cpp:601 main.cpp:2439 search_rows_desktop.cpp:204
 msgid "Documents"
 msgstr "書類"
 
-#: file_icons.cpp:215 main.cpp:591 main.cpp:2422
+#: file_icons.cpp:215 main.cpp:600 main.cpp:2438
 msgid "Desktop"
 msgstr "デスクトップ"
 
-#: file_icons.cpp:216 main.cpp:594
+#: file_icons.cpp:216 main.cpp:603
 msgid "Pictures"
 msgstr "ピクチャ"
 
-#: file_icons.cpp:217 main.cpp:595 search_rows_desktop.cpp:199
+#: file_icons.cpp:217 main.cpp:604 search_rows_desktop.cpp:199
 msgid "Music"
 msgstr "ミュージック"
 
-#: file_icons.cpp:218 main.cpp:595
+#: file_icons.cpp:218 main.cpp:604
 msgid "Videos"
 msgstr "ビデオ"
 
@@ -941,99 +1335,99 @@ msgstr "パブリック"
 msgid "Subtitles"
 msgstr "字幕"
 
-#: file_model.cpp:653 main.cpp:2574
+#: file_model.cpp:656 main.cpp:2590
 msgid "tag:"
 msgstr "タグ:"
 
-#: file_model.cpp:654 main.cpp:590 main.cpp:2170 views.cpp:1021
+#: file_model.cpp:657 main.cpp:599 main.cpp:2186 views.cpp:1021
 msgid "Recents"
 msgstr "最近の項目"
 
-#: file_model.cpp:656 main.cpp:2529
+#: file_model.cpp:659 main.cpp:2545
 msgid "Computer"
 msgstr "コンピューター"
 
-#: file_model.cpp:657 main.cpp:590 main.cpp:2170 main.cpp:2425
+#: file_model.cpp:660 main.cpp:599 main.cpp:2186 main.cpp:2441
 msgid "Home"
 msgstr "ホーム"
 
-#: file_model.cpp:658 main.cpp:2534 panels_kde.cpp:1157
+#: file_model.cpp:661 main.cpp:2550 panels_kde.cpp:1157
 msgid "Trash"
 msgstr "ゴミ箱"
 
-#: file_model.cpp:967
+#: file_model.cpp:970
 msgid "Symbolic Link"
 msgstr "シンボリックリンク"
 
-#: file_model.cpp:970 pages.cpp:252
+#: file_model.cpp:973 pages.cpp:252
 msgid "Image"
 msgstr "イメージ"
 
-#: file_model.cpp:971 search_rows_desktop.cpp:200
+#: file_model.cpp:974 search_rows_desktop.cpp:200
 msgid "Video"
 msgstr "ビデオ"
 
-#: file_model.cpp:972
+#: file_model.cpp:975
 msgid "Audio"
 msgstr "オーディオ"
 
-#: file_model.cpp:975
+#: file_model.cpp:978
 msgid "Source Code"
 msgstr "ソースコード"
 
-#: file_model.cpp:976
+#: file_model.cpp:979
 msgid "Archive"
 msgstr "アーカイブ"
 
-#: file_model.cpp:977
+#: file_model.cpp:980
 msgid "Unix Executable"
 msgstr "UNIX実行ファイル"
 
-#: file_model.cpp:978 file_model.cpp:984 file_model.cpp:986
+#: file_model.cpp:981 file_model.cpp:987 file_model.cpp:989
 msgid "Document"
 msgstr "書類"
 
-#: file_model.cpp:979
+#: file_model.cpp:982
 msgid "Spreadsheet"
 msgstr "スプレッドシート"
 
-#: file_model.cpp:980
+#: file_model.cpp:983
 msgid "Presentation"
 msgstr "プレゼンテーション"
 
-#: file_model.cpp:981
+#: file_model.cpp:984
 msgid "Disk Image"
 msgstr "ディスクイメージ"
 
-#: file_model.cpp:982
+#: file_model.cpp:985
 msgid "Font"
 msgstr "フォント"
 
-#: file_model.cpp:983
+#: file_model.cpp:986
 msgid "Web Page"
 msgstr "Webページ"
 
-#: file_model.cpp:1003
+#: file_model.cpp:1006
 msgid "Item not found:"
 msgstr "項目が見つかりません:"
 
-#: file_model.cpp:1006
+#: file_model.cpp:1009
 msgid "Only the owner can add execute permission."
 msgstr "実行権限を追加できるのは所有者のみです。"
 
-#: file_model.cpp:1007 file_panels.cpp:199
+#: file_model.cpp:1010 file_panels.cpp:199
 msgid "Cannot change permissions:"
 msgstr "アクセス権を変更できません:"
 
-#: file_model.cpp:1016
+#: file_model.cpp:1019
 msgid "Cannot find this item. It may have been moved or deleted."
 msgstr "この項目が見つかりません。移動または削除された可能性があります。"
 
-#: file_model.cpp:1041
+#: file_model.cpp:1044
 msgid "Cannot run"
 msgstr "実行できません:"
 
-#: file_ops.cpp:27 main.cpp:1572 main.cpp:2294 panels.cpp:1058
+#: file_ops.cpp:27 main.cpp:1581 main.cpp:2310 panels.cpp:1014
 msgid "items"
 msgstr "項目"
 
@@ -1129,7 +1523,7 @@ msgstr "圧縮に失敗しました: アーカイブツールがエラーを返�
 msgid "photos"
 msgstr "写真"
 
-#: file_ops.cpp:442 panels.cpp:1014 panels.cpp:1023
+#: file_ops.cpp:442 panels.cpp:1054 panels.cpp:1063
 msgid "Extracting…"
 msgstr "展開中…"
 
@@ -1173,10 +1567,6 @@ msgstr "新規フォルダの作成を取り消す"
 msgid "Calculating folder size…"
 msgstr "フォルダのサイズを計算中…"
 
-#: file_ops.cpp:533 variants.cpp:163
-msgid "Undo"
-msgstr "取り消す"
-
 #: file_ops.cpp:538
 msgid "Undoing…"
 msgstr "取り消し中…"
@@ -1201,13 +1591,9 @@ msgstr "この項目は存在しません。"
 msgid "Permission denied to change permissions."
 msgstr "アクセス権を変更する権限がありません。"
 
-#: file_panels.cpp:204 main.cpp:1019
+#: file_panels.cpp:204 main.cpp:1028
 msgid "Cannot complete this operation."
 msgstr "この操作を完了できません。"
-
-#: file_panels.cpp:205 jelly.hpp:17 main.cpp:1020 main.cpp:1320
-msgid "OK"
-msgstr "OK"
 
 #: file_panels.cpp:238
 msgid "is in the Trash. Please restore it first."
@@ -1277,7 +1663,7 @@ msgstr "許可されていません（クリックで有効）"
 msgid "Cannot read file permissions."
 msgstr "ファイルのアクセス権を読み込めません。"
 
-#: file_panels.cpp:737 file_panels.cpp:738 file_panels.cpp:785 main.cpp:2374
+#: file_panels.cpp:737 file_panels.cpp:738 file_panels.cpp:785 main.cpp:2390
 msgid "Rename"
 msgstr "名前を変更"
 
@@ -1323,17 +1709,17 @@ msgstr "アクセス権"
 msgid "Network Service"
 msgstr "ネットワーク名"
 
-#: firewall_model.cpp:94
+#: firewall_model.cpp:94 panels_firewall.cpp:28 strings_extra.cpp:9
 #, fuzzy
 #| msgid "Enable Sayri Voice Assistant"
 msgid "Sayri AI Assistant (API)"
 msgstr "Sayri音声アシスタントを有効にする"
 
-#: firewall_model.cpp:95
+#: firewall_model.cpp:95 panels_firewall.cpp:29
 msgid "Pulsar Phone & Bridge"
 msgstr ""
 
-#: firewall_model.cpp:96
+#: firewall_model.cpp:96 panels_firewall.cpp:30
 msgid "Pulsar Broadway Remote Apps"
 msgstr ""
 
@@ -1473,23 +1859,19 @@ msgstr "開く"
 msgid "Cannot write configuration file"
 msgstr "設定ファイルに書き込めません"
 
-#: main.cpp:52
+#: main.cpp:53
 msgid "Back (Alt+←)"
 msgstr "戻る（Alt+←）"
 
-#: main.cpp:54
+#: main.cpp:55
 msgid "Forward (Alt+→)"
 msgstr "進む（Alt+→）"
 
-#: main.cpp:87 main.cpp:2377 ui.cpp:263 ui.cpp:273
-msgid "Copy"
-msgstr "コピー"
-
-#: main.cpp:88 main.cpp:2294
+#: main.cpp:88 main.cpp:2310
 msgid "Paste"
 msgstr "ペースト"
 
-#: main.cpp:90
+#: main.cpp:91
 msgid "Internet Accounts"
 msgstr "インターネットアカウント"
 
@@ -1533,10 +1915,6 @@ msgstr "ゾンビ"
 msgid "Stopped"
 msgstr "停止"
 
-#: main.cpp:153 pages.cpp:276 search_rows_input.cpp:73
-msgid "Settings"
-msgstr "設定"
-
 #: main.cpp:153
 msgid "Traced"
 msgstr "トレース中"
@@ -1544,6 +1922,10 @@ msgstr "トレース中"
 #: main.cpp:154
 msgid "Idle"
 msgstr "アイドル"
+
+#: main.cpp:154 pages.cpp:276 search_rows_input.cpp:73
+msgid "Settings"
+msgstr "設定"
 
 #: main.cpp:155
 msgid "Dead"
@@ -1581,13 +1963,13 @@ msgstr "字幕の遅延 +0.2秒"
 msgid "Memory"
 msgstr "メモリ"
 
-#: main.cpp:193
-msgid "Unable to change setting"
-msgstr "設定を変更できません"
-
 #: main.cpp:194
 msgid "% Memory"
 msgstr "メモリ %"
+
+#: main.cpp:194
+msgid "Unable to change setting"
+msgstr "設定を変更できません"
 
 #: main.cpp:201
 msgid "Virtual"
@@ -1717,7 +2099,7 @@ msgstr "メモリ使用量"
 msgid "SWAP"
 msgstr "スワップ"
 
-#: main.cpp:334
+#: main.cpp:335
 msgid "Enter a path, e.g. ~/Documents"
 msgstr "パスを入力してください。例: ~/Documents"
 
@@ -1734,12 +2116,12 @@ msgid "Reads/s"
 msgstr "読み出し回数/秒"
 
 #: main.cpp:341
-msgid "Go"
-msgstr "移動"
-
-#: main.cpp:341
 msgid "Writes/s"
 msgstr "書き込み回数/秒"
+
+#: main.cpp:342
+msgid "Go"
+msgstr "移動"
 
 #: main.cpp:342
 msgid "Total read"
@@ -1749,7 +2131,7 @@ msgstr "読み出し合計"
 msgid "Total written"
 msgstr "書き込み合計"
 
-#: main.cpp:347
+#: main.cpp:348
 msgid "Go to Folder"
 msgstr "フォルダへ移動"
 
@@ -1833,7 +2215,7 @@ msgstr "スワップアウト"
 msgid "No swap"
 msgstr "スワップなし"
 
-#: main.cpp:466 main.cpp:1064
+#: main.cpp:466 main.cpp:1073
 msgid "available"
 msgstr "利用可能"
 
@@ -1885,10 +2267,6 @@ msgstr "ディスク読み出し"
 msgid "Disk Written"
 msgstr "ディスク書き込み"
 
-#: main.cpp:528 search_rows_desktop.cpp:202
-msgid "Files"
-msgstr "ファイル"
-
 #: main.cpp:528
 msgid "Running For"
 msgstr "実行時間"
@@ -1909,6 +2287,10 @@ msgstr "フォルダを追加…"
 msgid "COMMAND"
 msgstr "コマンド"
 
+#: main.cpp:537 search_rows_desktop.cpp:202
+msgid "Files"
+msgstr "ファイル"
+
 #: main.cpp:550
 msgid " (Exited)"
 msgstr "（終了済み）"
@@ -1920,10 +2302,6 @@ msgstr "ライブラリにフォルダを追加…"
 #: main.cpp:551
 msgid "Open Video… (Ctrl+O)"
 msgstr "ビデオを開く…（Ctrl+O）"
-
-#: main.cpp:552 main.cpp:733 main.cpp:1006 panels_circle.cpp:152
-msgid "Search"
-msgstr "検索"
 
 #: main.cpp:554
 msgid "Library (Esc)"
@@ -1980,11 +2358,6 @@ msgstr "検証済みのプロセスの関連付けがありません。もう一
 #: main.cpp:622
 msgid "Could not safely operate on the target process; no signal was sent"
 msgstr "対象のプロセスを安全に操作できませんでした。シグナルは送信されませんでした"
-
-#: main.cpp:624 panels_desktop.cpp:1009 panels_network.cpp:482
-#: panels_network.cpp:939
-msgid "Off"
-msgstr "オフ"
 
 #: main.cpp:628
 msgid "Add Subtitle File…"
@@ -2054,7 +2427,7 @@ msgstr "5秒ごとに更新"
 msgid "Show Kernel Threads"
 msgstr "カーネルスレッドを表示"
 
-#: main.cpp:713 main.cpp:2491
+#: main.cpp:713 main.cpp:2507
 msgid "Settings…"
 msgstr "設定…"
 
@@ -2098,7 +2471,7 @@ msgstr "再生したビデオがここに表示されます。"
 msgid "Add a folder with videos, or open a file. Your Videos folder is included automatically."
 msgstr "ビデオが入ったフォルダを追加するか、ファイルを開いてください。「ビデオ」フォルダは自動的に含まれます。"
 
-#: main.cpp:774 main.cpp:2169 shell.cpp:229
+#: main.cpp:774 main.cpp:2185 shell.cpp:229
 msgid "home"
 msgstr "ホーム"
 
@@ -2158,17 +2531,13 @@ msgstr "メニュー"
 msgid "Video Player"
 msgstr "ビデオプレーヤー"
 
-#: main.cpp:892
+#: main.cpp:901
 msgid "Cancel queued tasks and safely stop operation"
 msgstr "待機中のタスクをキャンセルして、操作を安全に停止します"
 
-#: main.cpp:895
+#: main.cpp:904
 msgid "Icon size (Ctrl+scroll)"
 msgstr "アイコンのサイズ（Ctrl+スクロール）"
-
-#: main.cpp:903 main.cpp:962
-msgid "File name:"
-msgstr "ファイル名:"
 
 #: main.cpp:906
 msgid "Movies & audio"
@@ -2178,131 +2547,127 @@ msgstr "ムービーとオーディオ"
 msgid "All files"
 msgstr "すべてのファイル"
 
-#: main.cpp:918
-msgid "“%1” already exists. Do you want to replace it?"
-msgstr "“%1”はすでに存在します。置き換えますか？"
+#: main.cpp:912 main.cpp:971
+msgid "File name:"
+msgstr "ファイル名:"
 
 #: main.cpp:921 panels_input.cpp:290
 msgid "Play"
 msgstr "再生"
 
 #: main.cpp:923
-msgid "A file with the same name already exists in this location. Replacing it will overwrite its current contents."
-msgstr "この場所には同じ名前のファイルがすでに存在します。置き換えると、現在の内容が上書きされます。"
-
-#: main.cpp:923
 msgid "Play from Beginning"
 msgstr "最初から再生"
 
-#: main.cpp:926 main.cpp:1678
-msgid "Replace"
-msgstr "置き換える"
+#: main.cpp:927
+msgid "“%1” already exists. Do you want to replace it?"
+msgstr "“%1”はすでに存在します。置き換えますか？"
 
 #: main.cpp:930
 msgid "Show in Files"
 msgstr "ファイルで表示"
 
+#: main.cpp:932
+msgid "A file with the same name already exists in this location. Replacing it will overwrite its current contents."
+msgstr "この場所には同じ名前のファイルがすでに存在します。置き換えると、現在の内容が上書きされます。"
+
 #: main.cpp:934
 msgid "Remove from Recently Played"
 msgstr "最近再生した項目から削除"
-
-#: main.cpp:955 panels_firewall.cpp:219 panels_system.cpp:644
-msgid "Save"
-msgstr "保存"
-
-#: main.cpp:999
-msgid "Back (Alt+Left)"
-msgstr "戻る（Alt+Left）"
-
-#: main.cpp:1000
-msgid "Forward (Alt+Right)"
-msgstr "進む（Alt+Right）"
 
 #: main.cpp:1004
 msgid " dropped frames"
 msgstr " ドロップしたフレーム"
 
-#: main.cpp:1004
-msgid "View (Ctrl+1, Ctrl+2, Ctrl+3)"
-msgstr "表示（Ctrl+1、Ctrl+2、Ctrl+3）"
-
-#: main.cpp:1005
-msgid "Actions"
-msgstr "アクション"
-
 #: main.cpp:1006
 msgid " lines"
 msgstr "行"
-
-#: main.cpp:1007 views.cpp:693
-msgid "Empty"
-msgstr "空にする"
-
-#: main.cpp:1007
-msgid "Empty Trash (Ctrl+Shift+Delete)"
-msgstr "ゴミ箱を空にする（Ctrl+Shift+Delete）"
 
 #: main.cpp:1007
 msgid "No subtitles"
 msgstr "字幕なし"
 
-#: main.cpp:1008 sidebar.cpp:454
+#: main.cpp:1008
+msgid "Back (Alt+Left)"
+msgstr "戻る（Alt+Left）"
+
+#: main.cpp:1009
+msgid "Forward (Alt+Right)"
+msgstr "進む（Alt+Right）"
+
+#: main.cpp:1013
+msgid "View (Ctrl+1, Ctrl+2, Ctrl+3)"
+msgstr "表示（Ctrl+1、Ctrl+2、Ctrl+3）"
+
+#: main.cpp:1014
+msgid "Actions"
+msgstr "アクション"
+
+#: main.cpp:1016 views.cpp:693
+msgid "Empty"
+msgstr "空にする"
+
+#: main.cpp:1016
+msgid "Empty Trash (Ctrl+Shift+Delete)"
+msgstr "ゴミ箱を空にする（Ctrl+Shift+Delete）"
+
+#: main.cpp:1017 sidebar.cpp:454
 msgid "Eject"
 msgstr "取り出す"
 
-#: main.cpp:1008
+#: main.cpp:1017
 msgid "Eject device (Ctrl+E)"
 msgstr "デバイスを取り出す（Ctrl+E）"
-
-#: main.cpp:1055
-msgid "result"
-msgstr "件の結果"
-
-#: main.cpp:1055
-msgid "results"
-msgstr "件の結果"
-
-#: main.cpp:1057
-msgid "items selected"
-msgstr "項目を選択中"
 
 #: main.cpp:1061
 msgid "Video Player Settings"
 msgstr "ビデオプレーヤーの設定"
 
+#: main.cpp:1064
+msgid "result"
+msgstr "件の結果"
+
+#: main.cpp:1064
+msgid "results"
+msgstr "件の結果"
+
+#: main.cpp:1066
+msgid "items selected"
+msgstr "項目を選択中"
+
 #: main.cpp:1079
 msgid "Extra Large"
 msgstr "特大"
-
-#: main.cpp:1087
-msgid "Preparing "
-msgstr "準備中 "
-
-#: main.cpp:1088
-msgid "Copying "
-msgstr "コピー中 "
-
-#: main.cpp:1089
-msgid "Committing "
-msgstr "確定中 "
-
-#: main.cpp:1090
-msgid "Removing source "
-msgstr "元の項目を削除中 "
-
-#: main.cpp:1091
-msgid "Restoring "
-msgstr "復元中 "
-
-#: main.cpp:1092
-msgid "Processing "
-msgstr "処理中 "
 
 #: main.cpp:1093
 msgid "Remove from Library"
 msgstr "ライブラリから削除"
 
-#: main.cpp:1094
+#: main.cpp:1096
+msgid "Preparing "
+msgstr "準備中 "
+
+#: main.cpp:1097
+msgid "Copying "
+msgstr "コピー中 "
+
+#: main.cpp:1098
+msgid "Committing "
+msgstr "確定中 "
+
+#: main.cpp:1099
+msgid "Removing source "
+msgstr "元の項目を削除中 "
+
+#: main.cpp:1100
+msgid "Restoring "
+msgstr "復元中 "
+
+#: main.cpp:1101
+msgid "Processing "
+msgstr "処理中 "
+
+#: main.cpp:1103
 msgid "Safely finishing "
 msgstr "安全に完了中 "
 
@@ -2351,498 +2716,504 @@ msgstr "背景"
 msgid "Folders are searched for videos, four levels deep."
 msgstr "フォルダ内のビデオを、4階層の深さまで検索します。"
 
-#: main.cpp:1117 main.cpp:1377 main.cpp:1984
+#: main.cpp:1126 main.cpp:1386 main.cpp:2000
 msgid "Searching for "
 msgstr "検索中: "
 
-#: main.cpp:1159 panels_network.cpp:484
+#: main.cpp:1168 panels_network.cpp:484
 msgid "Connecting…"
 msgstr "接続中…"
 
-#: main.cpp:1160
+#: main.cpp:1169
 msgid "Waiting for the cloud mount to respond."
 msgstr "クラウドのマウントからの応答を待っています。"
 
-#: main.cpp:1163
+#: main.cpp:1172
 msgid "You may not have permission to view its contents."
 msgstr "内容を表示する権限がない可能性があります。"
-
-#: main.cpp:1165
-msgid "No results found"
-msgstr "結果が見つかりません"
-
-#: main.cpp:1166
-msgid "No matches found for "
-msgstr "一致する項目が見つかりません: "
-
-#: main.cpp:1166
-msgid "in"
-msgstr "内"
-
-#: main.cpp:1168
-msgid "No recent files"
-msgstr "最近使ったファイルはありません"
-
-#: main.cpp:1169
-msgid "Files opened in other applications will appear here."
-msgstr "ほかのアプリケーションで開いたファイルがここに表示されます。"
-
-#: main.cpp:1171
-msgid "Trash is empty"
-msgstr "ゴミ箱は空です"
 
 #: main.cpp:1173
 msgid "No subtitles — drop an .srt file here"
 msgstr "字幕なし — ここに .srt ファイルをドロップしてください"
 
+#: main.cpp:1174
+msgid "No results found"
+msgstr "結果が見つかりません"
+
+#: main.cpp:1175
+msgid "No matches found for "
+msgstr "一致する項目が見つかりません: "
+
+#: main.cpp:1175
+msgid "in"
+msgstr "内"
+
+#: main.cpp:1177
+msgid "No recent files"
+msgstr "最近使ったファイルはありません"
+
 #: main.cpp:1177
 msgid "Subtitles off"
 msgstr "字幕オフ"
 
-#: main.cpp:1238
+#: main.cpp:1178
+msgid "Files opened in other applications will appear here."
+msgstr "ほかのアプリケーションで開いたファイルがここに表示されます。"
+
+#: main.cpp:1180
+msgid "Trash is empty"
+msgstr "ゴミ箱は空です"
+
+#: main.cpp:1247
 msgid "File operations in progress"
 msgstr "ファイル操作を実行中です"
 
-#: main.cpp:1238
+#: main.cpp:1247
 msgid "Waiting for safe completion before closing."
 msgstr "閉じる前に、安全に完了するのを待っています。"
 
-#: main.cpp:1239
+#: main.cpp:1248
 msgid "Keep Window Open"
 msgstr "ウインドウを開いたままにする"
 
-#: main.cpp:1240
+#: main.cpp:1249
 msgid "Cancel and Close"
 msgstr "キャンセルして閉じる"
 
-#: main.cpp:1319
+#: main.cpp:1328
 msgid "Folder not found."
 msgstr "フォルダが見つかりません。"
 
-#: main.cpp:1319
+#: main.cpp:1328
 msgid "does not exist."
 msgstr "は存在しません。"
 
-#: main.cpp:1454 main.cpp:1490
+#: main.cpp:1463 main.cpp:1499
 msgid "is executable, but lacks execute permissions."
 msgstr "は実行可能ですが、実行権限がありません。"
 
-#: main.cpp:1455 main.cpp:1491
+#: main.cpp:1464 main.cpp:1500
 msgid "For security reasons, Files will not run executable files without execute permissions."
 msgstr "セキュリティ上の理由により、Finderは実行権限のない実行ファイルを実行しません。"
 
-#: main.cpp:1457 main.cpp:1493
+#: main.cpp:1466 main.cpp:1502
 msgid "Make Executable and Open"
 msgstr "実行可能にして開く"
 
-#: main.cpp:1534
+#: main.cpp:1543
 msgid "To use this item, please drag it out of the Trash or select Put Back."
 msgstr "この項目を使用するには、ゴミ箱から外にドラッグするか、「元に戻す」を選択してください。"
 
-#: main.cpp:1534
+#: main.cpp:1543
 msgid "is in the Trash."
 msgstr "はゴミ箱に入っています。"
 
-#: main.cpp:1571
+#: main.cpp:1580
 msgid "Permanently delete "
 msgstr "完全に削除しますか: "
 
-#: main.cpp:1574 main.cpp:1622
+#: main.cpp:1583 main.cpp:1631
 msgid "This action cannot be undone."
 msgstr "この操作は取り消せません。"
 
-#: main.cpp:1576 variants.cpp:59 variants.cpp:167
+#: main.cpp:1585 variants.cpp:59 variants.cpp:167
 msgid "Delete"
 msgstr "削除"
 
-#: main.cpp:1622
+#: main.cpp:1631
 msgid "Are you sure you want to permanently delete items in the Trash?"
 msgstr "ゴミ箱内の項目を完全に削除しますか？"
 
-#: main.cpp:1624 main.cpp:2287 main.cpp:2503
+#: main.cpp:1633 main.cpp:2303 main.cpp:2519
 msgid "Empty Trash"
 msgstr "ゴミ箱を空にする"
 
-#: main.cpp:1632
+#: main.cpp:1641
 msgid "Cannot copy files"
 msgstr "ファイルをコピーできません"
 
-#: main.cpp:1632
+#: main.cpp:1641
 msgid "Failed to write to clipboard, please try again."
 msgstr "クリップボードへの書き込みに失敗しました。もう一度お試しください。"
 
-#: main.cpp:1674
+#: main.cpp:1683
 msgid "Already exists:"
 msgstr "すでに存在します:"
 
-#: main.cpp:1675
+#: main.cpp:1684
 msgid "An item with the same name already exists in this location."
 msgstr "この場所には同じ名前の項目がすでに存在します。"
 
-#: main.cpp:1676
+#: main.cpp:1685
 msgid "Apply to all duplicate items."
 msgstr "重複するすべての項目に適用"
 
-#: main.cpp:1677
+#: main.cpp:1686
 msgid "Keep Both"
 msgstr "両方を残す"
 
-#: main.cpp:1686 main.cpp:1695
+#: main.cpp:1695 main.cpp:1704
 msgid "Cannot paste"
 msgstr "ペーストできません"
 
-#: main.cpp:1686
+#: main.cpp:1695
 msgid "Clipboard contains no files or folders to paste."
 msgstr "クリップボードに、ペーストできるファイルやフォルダがありません。"
 
-#: main.cpp:1695
+#: main.cpp:1704
 msgid "Source item no longer exists or cannot be accessed: "
 msgstr "元の項目が存在しないか、アクセスできません: "
 
-#: main.cpp:1715
+#: main.cpp:1724
 msgid "Cannot update clipboard"
 msgstr "クリップボードを更新できません"
 
-#: main.cpp:1715
+#: main.cpp:1724
 msgid "File operation finished, but clipboard could not be updated."
 msgstr "ファイル操作は完了しましたが、クリップボードを更新できませんでした。"
 
-#: main.cpp:1816 panels_system.cpp:240 panels_system.cpp:262
+#: main.cpp:1825 panels_system.cpp:240 panels_system.cpp:262
 #: panels_system.cpp:473
 msgid "Change…"
 msgstr "変更…"
 
-#: main.cpp:2143
+#: main.cpp:1891
+#, fuzzy
+#| msgid "Cannot open terminal."
+msgid "Cannot open the viewer."
+msgstr "ターミナルを開けません。"
+
+#: main.cpp:2159
 msgid "Cannot open terminal."
 msgstr "ターミナルを開けません。"
 
-#: main.cpp:2168
+#: main.cpp:2184
 msgid "Files Settings"
 msgstr "Finder設定"
 
-#: main.cpp:2170
+#: main.cpp:2186
 msgid "Last Visited Folder"
 msgstr "最後に開いたフォルダ"
 
-#: main.cpp:2188 panels_desktop.cpp:1238 panels_input.cpp:57 panels_kde.cpp:984
+#: main.cpp:2204 panels_desktop.cpp:1238 panels_input.cpp:57 panels_kde.cpp:984
 msgid "General"
 msgstr "一般"
 
-#: main.cpp:2188
+#: main.cpp:2204
 msgid "New window opens:"
 msgstr "新規ウインドウで開く項目:"
 
-#: main.cpp:2188 main.cpp:2311 main.cpp:2510
+#: main.cpp:2204 main.cpp:2327 main.cpp:2526
 msgid "Show Hidden Files"
 msgstr "隠しファイルを表示"
 
-#: main.cpp:2189
+#: main.cpp:2205
 msgid "Keep folders on top"
 msgstr "フォルダを常に上に表示"
 
-#: main.cpp:2190
+#: main.cpp:2206
 msgid "Show Path Bar"
 msgstr "パスバーを表示"
 
-#: main.cpp:2190
+#: main.cpp:2206
 msgid "Show Status Bar"
 msgstr "ステータスバーを表示"
 
-#: main.cpp:2190
+#: main.cpp:2206
 msgid "Window"
 msgstr "ウインドウ"
 
-#: main.cpp:2191
+#: main.cpp:2207
 msgid "Settings saved in "
 msgstr "設定の保存先: "
 
-#: main.cpp:2218
+#: main.cpp:2234
 msgid "Date Modified"
 msgstr "変更日"
 
-#: main.cpp:2220
+#: main.cpp:2236
 msgid "Sort By: "
 msgstr "並べ替え: "
 
-#: main.cpp:2227
+#: main.cpp:2243
 msgid "Keep Folders on Top"
 msgstr "フォルダを常に上に表示"
 
-#: main.cpp:2237
+#: main.cpp:2253
 msgid "Columns"
 msgstr "カラム"
 
-#: main.cpp:2237 pages.cpp:84 pages.cpp:211 panels_desktop.cpp:977
+#: main.cpp:2253 pages.cpp:84 pages.cpp:211 panels_desktop.cpp:977
 msgid "Icons"
 msgstr "アイコン"
 
-#: main.cpp:2237
+#: main.cpp:2253
 msgid "List"
 msgstr "リスト"
 
-#: main.cpp:2240
+#: main.cpp:2256
 msgid "View: "
 msgstr "表示: "
 
-#: main.cpp:2263 panels_printing.cpp:286 variants.cpp:50 variants.cpp:61
+#: main.cpp:2279 panels_printing.cpp:286 variants.cpp:50 variants.cpp:61
 msgid "Default"
 msgstr "デフォルト"
 
-#: main.cpp:2266
+#: main.cpp:2282
 msgid "Other Application…"
 msgstr "その他のアプリケーション…"
 
-#: main.cpp:2268
+#: main.cpp:2284
 msgid "Always Open With"
 msgstr "常にこのアプリケーションで開く"
 
-#: main.cpp:2290 main.cpp:2482
+#: main.cpp:2306 main.cpp:2498
 msgid "New Tab"
 msgstr "新規タブ"
 
-#: main.cpp:2291 main.cpp:2489
+#: main.cpp:2307 main.cpp:2505
 msgid "New Folder"
 msgstr "新規フォルダ"
 
-#: main.cpp:2294 main.cpp:2379
+#: main.cpp:2310 main.cpp:2395
 msgid "Paste Item"
 msgstr "項目をペースト"
 
-#: main.cpp:2298 main.cpp:2440 main.cpp:2494
+#: main.cpp:2314 main.cpp:2456 main.cpp:2510
 msgid "Open in Terminal"
 msgstr "ターミナルで開く"
 
-#: main.cpp:2301 main.cpp:2438
+#: main.cpp:2317 main.cpp:2454
 msgid "Add to Sidebar"
 msgstr "サイドバーに追加"
 
-#: main.cpp:2318 main.cpp:2433
+#: main.cpp:2334 main.cpp:2449
 msgid "Scripts"
 msgstr "スクリプト"
 
-#: main.cpp:2336
+#: main.cpp:2352
 msgid "Compress…"
 msgstr "圧縮…"
 
-#: main.cpp:2342
+#: main.cpp:2358
 msgid "Extract Here"
 msgstr "ここに展開"
 
-#: main.cpp:2346
+#: main.cpp:2362
 msgid "Extract to…"
 msgstr "展開先を選択…"
 
-#: main.cpp:2367
+#: main.cpp:2383
 msgid "Put Back"
 msgstr "元に戻す"
 
-#: main.cpp:2369
+#: main.cpp:2385
 msgid "Quick Look"
 msgstr "クイックルック"
 
-#: main.cpp:2375 variants.cpp:157
+#: main.cpp:2391 variants.cpp:157
 msgid "Duplicate"
 msgstr "複製"
 
-#: main.cpp:2378
+#: main.cpp:2394
 msgid "Cut"
 msgstr "カット"
 
-#: main.cpp:2391 main.cpp:2571
+#: main.cpp:2407 main.cpp:2587
 msgid "Tags"
 msgstr "タグ"
 
-#: main.cpp:2392
+#: main.cpp:2408
 msgid "Share with Flydrop"
 msgstr "Flydropで共有"
 
-#: main.cpp:2420
+#: main.cpp:2436
 msgid "Choose Location…"
 msgstr "場所を選択…"
 
-#: main.cpp:2426
+#: main.cpp:2442
 msgid "Move To"
 msgstr "移動先"
 
-#: main.cpp:2436
+#: main.cpp:2452
 msgid "Show in Enclosing Folder"
 msgstr "含まれているフォルダで表示"
 
-#: main.cpp:2439
+#: main.cpp:2455
 msgid "Open in New Tab"
 msgstr "新規タブで開く"
 
-#: main.cpp:2443
+#: main.cpp:2459
 msgid "Delete Immediately…"
 msgstr "すぐに削除…"
 
-#: main.cpp:2443
+#: main.cpp:2459
 msgid "Move to Trash"
 msgstr "ゴミ箱に入れる"
 
-#: main.cpp:2483
+#: main.cpp:2499
 msgid "Close Tab"
 msgstr "タブを閉じる"
 
-#: main.cpp:2484
+#: main.cpp:2500
 msgid "Hide Tab Bar"
 msgstr "タブバーを非表示"
 
-#: main.cpp:2484
+#: main.cpp:2500
 msgid "Show Tab Bar"
 msgstr "タブバーを表示"
 
-#: main.cpp:2490
+#: main.cpp:2506
 msgid "Go to Folder…"
 msgstr "フォルダへ移動…"
 
-#: main.cpp:2498
+#: main.cpp:2514
 msgid "Eject "
 msgstr "取り出し: "
 
-#: main.cpp:2516
+#: main.cpp:2532
 msgid "Favorites"
 msgstr "お気に入り"
 
-#: main.cpp:2527
+#: main.cpp:2543
 msgid "Locations"
 msgstr "場所"
 
-#: main.cpp:2546
+#: main.cpp:2562
 msgid "Ejecting…"
 msgstr "取り出し中…"
 
-#: main.cpp:2546 panels_system.cpp:1200 panels_system.cpp:1213
+#: main.cpp:2562 panels_system.cpp:1200 panels_system.cpp:1213
 #: panels_system.cpp:1226
 msgid "Mount"
 msgstr "マウント"
 
-#: main.cpp:2546
+#: main.cpp:2562
 msgid "Mounting…"
 msgstr "マウント中…"
 
-#: main.cpp:2546 main.cpp:2565
+#: main.cpp:2562 main.cpp:2581
 msgid "Not mounted"
 msgstr "マウントされていません"
 
-#: main.cpp:2547
+#: main.cpp:2563
 msgid "Mounted"
 msgstr "マウント済み"
 
-#: main.cpp:2547
+#: main.cpp:2563
 msgid "Mounted (Read-Only)"
 msgstr "マウント済み（読み出し専用）"
 
-#: main.cpp:2553
+#: main.cpp:2569
 msgid "External Devices"
 msgstr "外部デバイス"
 
-#: main.cpp:2557
+#: main.cpp:2573
 msgid "Cloud"
 msgstr "クラウド"
 
-#: main.cpp:2569
+#: main.cpp:2585
 msgid "Add Cloud Account…"
 msgstr "クラウドアカウントを追加…"
 
-#: main.cpp:2569
+#: main.cpp:2585
 msgid "pulsar-cloud://choose"
 msgstr "pulsar-cloud://choose"
 
-#: main.cpp:2632
+#: main.cpp:2648
 msgid "Device disconnected, returned to home"
 msgstr "デバイスが切断されたため、ホームに戻りました"
 
-#: main.cpp:2636
+#: main.cpp:2652
 msgid "Device is in use"
 msgstr "デバイスは使用中です"
 
-#: main.cpp:2636
+#: main.cpp:2652
 msgid "Please wait for file operations to complete before ejecting."
 msgstr "取り出す前に、ファイル操作が完了するまでお待ちください。"
 
-#: main.cpp:2651
+#: main.cpp:2667
 msgid "Ejecting "
 msgstr "取り出し中: "
 
-#: main.cpp:2658
+#: main.cpp:2674
 msgid "Eject failed"
 msgstr "取り出しに失敗しました"
 
-#: main.cpp:2658
+#: main.cpp:2674
 msgid "was safely ejected and can be removed."
 msgstr "は安全に取り出されました。取り外せます。"
 
-#: main.cpp:2658
+#: main.cpp:2674
 msgid "was unmounted and can be removed."
 msgstr "はマウント解除されました。取り外せます。"
 
-#: main.cpp:2659
+#: main.cpp:2675
 msgid "Cannot eject"
 msgstr "取り出せません:"
 
-#: main.cpp:2677
+#: main.cpp:2693
 msgid "Unmounting "
 msgstr "マウント解除中: "
 
-#: main.cpp:2690
+#: main.cpp:2706
 msgid "was unmounted."
 msgstr "のマウントを解除しました。"
 
-#: main.cpp:2692
+#: main.cpp:2708
 msgid "Unmount failed"
 msgstr "マウント解除に失敗しました"
 
-#: main.cpp:2693
+#: main.cpp:2709
 msgid "Cannot unmount"
 msgstr "マウントを解除できません"
 
-#: main.cpp:2693
+#: main.cpp:2709
 msgid "The mount is still in use."
 msgstr "マウントはまだ使用中です。"
 
-#: main.cpp:2732
+#: main.cpp:2748
 msgid "Remove Account “%1”?"
 msgstr "アカウント“%1”を削除しますか？"
 
-#: main.cpp:2735
+#: main.cpp:2751
 msgid "Unmount"
 msgstr "マウント解除"
 
-#: main.cpp:2737
+#: main.cpp:2753
 msgid "Remove Account…"
 msgstr "アカウントを削除…"
 
-#: main.cpp:2741
+#: main.cpp:2757
 msgid "The account and its saved credentials will be removed from this computer. Files stored in the cloud are not deleted."
 msgstr "アカウントと保存されている認証情報は、このコンピューターから削除されます。クラウドに保存されているファイルは削除されません。"
 
-#: main.cpp:2744 panels_adblock.cpp:213 panels_adblock.cpp:243
+#: main.cpp:2760 panels_adblock.cpp:213 panels_adblock.cpp:243
 #: panels_input.cpp:429
 msgid "Remove"
 msgstr "削除"
 
-#: main.cpp:2765 sidebar.cpp:455
+#: main.cpp:2781 sidebar.cpp:455
 msgid "Remove from Sidebar"
 msgstr "サイドバーから削除"
 
-#: main.cpp:2807 main.cpp:2829
+#: main.cpp:2823 main.cpp:2845
 msgid "Mounting "
 msgstr "マウント中: "
 
-#: main.cpp:2815 main.cpp:2838
+#: main.cpp:2831 main.cpp:2854
 msgid "Cannot mount"
 msgstr "マウントできません:"
 
-#: main.cpp:2815 main.cpp:2837
+#: main.cpp:2831 main.cpp:2853
 msgid "Mount failed"
 msgstr "マウントに失敗しました"
 
-#: main.cpp:2844
+#: main.cpp:2860
 msgid "mounted"
 msgstr "マウント済み"
 
-#: main.cpp:3171
+#: main.cpp:3187
 msgid "Cannot change permissions."
 msgstr "アクセス権を変更できません。"
 
@@ -3308,7 +3679,7 @@ msgstr "ディスプレイ"
 msgid "Battery"
 msgstr "バッテリー"
 
-#: panels.cpp:41
+#: panels.cpp:41 strings_extra.cpp:27
 msgid "Performance"
 msgstr "パフォーマンス"
 
@@ -3345,63 +3716,55 @@ msgstr "Inledアカウント"
 msgid "Login Items"
 msgstr "ログイン項目"
 
-#: panels.cpp:447 views.cpp:861
+#: panels.cpp:452 views.cpp:861
 msgid "This audio file is empty."
 msgstr "このオーディオファイルは空です。"
 
-#: panels.cpp:448
+#: panels.cpp:453
 msgid "Playback isn't available on this device."
 msgstr "このデバイスでは再生できません。"
 
-#: panels.cpp:449
+#: panels.cpp:454
 msgid "This file can't be played. It may be damaged or in an unsupported format."
 msgstr "このファイルは再生できません。破損しているか、非対応の形式の可能性があります。"
 
-#: panels.cpp:527
+#: panels.cpp:532
 msgid "Extracted to “%1”"
 msgstr "“%1” に展開しました"
 
-#: panels.cpp:531
+#: panels.cpp:536
 msgid "Couldn't extract this archive."
 msgstr "このアーカイブを展開できませんでした。"
 
-#: panels.cpp:854
+#: panels.cpp:894
 msgid "Mono"
 msgstr "モノラル"
 
-#: panels.cpp:854
+#: panels.cpp:894
 msgid "Stereo"
 msgstr "ステレオ"
 
-#: panels.cpp:854
+#: panels.cpp:894
 msgid "channels"
 msgstr "チャンネル"
 
-#: panels.cpp:915
-msgid "Page %1 of %2"
-msgstr "%2ページ中%1ページ"
-
-#: panels.cpp:949
+#: panels.cpp:989
 msgid "This PDF can't be previewed."
 msgstr "このPDFをプレビューできません。"
 
-#: panels.cpp:965
+#: panels.cpp:1005
 msgid "This archive can't be read."
 msgstr "このアーカイブを読み込めません。"
 
-#: panels.cpp:1004
+#: panels.cpp:1044
 msgid "%1 more items"
 msgstr "ほか %1 件の項目"
 
-#: panels.cpp:1026
+#: panels.cpp:1066
 msgid "Extract"
 msgstr "展開"
 
-#: panels.cpp:1065
-msgid "This file can't be previewed."
-msgstr "このファイルをプレビューできません。"
-
-#: panels_adblock.cpp:69 panels_devices.cpp:791
+#: panels_adblock.cpp:69 panels_devices.cpp:791 strings_extra.cpp:33
 msgid "Apply"
 msgstr "適用"
 
@@ -3766,17 +4129,9 @@ msgstr ""
 msgid "Text recognition"
 msgstr "テキスト認識"
 
-#: panels_circle.cpp:153 search_rows_desktop.cpp:135
-msgid "Highlight"
-msgstr "ハイライト"
-
 #: panels_desktop.cpp:94
 msgid "Teal"
 msgstr "ティール"
-
-#: panels_desktop.cpp:97
-msgid "Pink"
-msgstr "ピンク"
 
 #: panels_desktop.cpp:98
 msgid "Slate"
@@ -3830,10 +4185,6 @@ msgstr "スタイル"
 #: panels_desktop.cpp:726 panels_kde.cpp:590 search_rows_desktop.cpp:24
 msgid "Add Picture…"
 msgstr "写真を追加…"
-
-#: panels_desktop.cpp:728
-msgid "Images"
-msgstr "イメージ"
 
 #: panels_desktop.cpp:757 search_rows_desktop.cpp:26
 msgid "Add Video…"
@@ -4021,10 +4372,6 @@ msgstr "テーマ"
 #: panels_desktop.cpp:1009 shell.cpp:418 shell.cpp:424
 msgid "Automatic"
 msgstr "自動"
-
-#: panels_desktop.cpp:1009
-msgid "On"
-msgstr "オン"
 
 #: panels_desktop.cpp:1024 search_rows_desktop.cpp:28
 msgid "Automatic follows the desktop's Liquid Glass setting."
@@ -5350,6 +5697,52 @@ msgstr ""
 msgid "Not available yet"
 msgstr "利用できません"
 
+#: panels_firewall.cpp:28 strings_extra.cpp:10
+#, fuzzy
+#| msgid "OpenAI-compatible server URL"
+msgid "OpenAI-compatible local server on port 8765"
+msgstr "OpenAI互換サーバのURL"
+
+#: panels_firewall.cpp:29 strings_extra.cpp:11
+msgid "Phone pairing and streaming on port 8989"
+msgstr ""
+
+#: panels_firewall.cpp:30 strings_extra.cpp:12
+msgid "GTK HTML5 application streaming on port 8085"
+msgstr ""
+
+#: panels_firewall.cpp:31 strings_extra.cpp:14
+msgid "Local network auto-discovery on port 5353 (UDP)"
+msgstr ""
+
+#: panels_firewall.cpp:31 strings_extra.cpp:13
+msgid "Network Discovery (mDNS)"
+msgstr ""
+
+#: panels_firewall.cpp:32 strings_extra.cpp:15
+msgid "Remote Access (SSH)"
+msgstr ""
+
+#: panels_firewall.cpp:32 strings_extra.cpp:16
+msgid "Secure shell terminal access on port 22"
+msgstr ""
+
+#: panels_firewall.cpp:33 strings_extra.cpp:17
+#, fuzzy
+#| msgid "Mobile Pairing (OTP)"
+msgid "File Sharing (Samba)"
+msgstr "モバイルのペアリング（OTP）"
+
+#: panels_firewall.cpp:33 strings_extra.cpp:18
+msgid "Windows file and printer sharing on port 445"
+msgstr ""
+
+#: panels_firewall.cpp:51 strings_extra.cpp:19
+#, fuzzy
+#| msgid "Reset to Default"
+msgid "Reset Defaults…"
+msgstr "デフォルトに戻す"
+
 #: panels_firewall.cpp:52 search_rows_pulsar.cpp:32
 msgid "Pulsar & System Services"
 msgstr ""
@@ -5496,6 +5889,12 @@ msgstr ""
 msgid "Action: {action} • Source: {source}"
 msgstr ""
 
+#: panels_firewall.cpp:198 strings_extra.cpp:22
+#, fuzzy
+#| msgid "Where"
+msgid "Anywhere"
+msgstr "場所"
+
 #: panels_firewall.cpp:209
 msgid "Port (1-65535)"
 msgstr ""
@@ -5532,11 +5931,11 @@ msgstr ""
 msgid "Notify when an app listens on a closed port"
 msgstr ""
 
-#: panels_firewall.cpp:267 search_rows_pulsar.cpp:27
+#: panels_firewall.cpp:267 search_rows_pulsar.cpp:27 strings_extra.cpp:20
 msgid "Shows an interactive prompt to allow or block the application"
 msgstr ""
 
-#: panels_firewall.cpp:268 search_rows_pulsar.cpp:30
+#: panels_firewall.cpp:268 search_rows_pulsar.cpp:30 strings_extra.cpp:21
 msgid "Apply recommended Pulsar OS security defaults"
 msgstr ""
 
@@ -5549,10 +5948,6 @@ msgstr "おすすめのアプリケーション"
 #: panels_input.cpp:29
 msgid "Faster movements travel further"
 msgstr "速く動かすほど、遠くまで移動します"
-
-#: panels_input.cpp:57
-msgid "Left"
-msgstr "左"
 
 #: panels_input.cpp:57 panels_kde.cpp:985 search_rows_input.cpp:9
 msgid "Primary Button"
@@ -8180,10 +8575,6 @@ msgid "Fingerprint & Face login"
 msgstr "指紋・顔ログイン"
 
 #: panels_system.cpp:76 search_rows_system.cpp:19
-msgid "Location"
-msgstr "場所"
-
-#: panels_system.cpp:76 search_rows_system.cpp:19
 msgid "Location Services"
 msgstr "位置情報サービス"
 
@@ -8622,10 +9013,6 @@ msgstr "システムの詳細をコピー"
 msgid "Hardware"
 msgstr "ハードウェア"
 
-#: panels_system.cpp:830 search_rows_system.cpp:85 search_rows_system.cpp:87
-msgid "Software"
-msgstr "ソフトウェア"
-
 #: panels_system.cpp:882 search_rows_system.cpp:93
 msgid "Internet & Cloud Accounts"
 msgstr "インターネットとクラウドのアカウント"
@@ -9021,7 +9408,7 @@ msgstr ""
 msgid "Phone Bridge"
 msgstr ""
 
-#: panels_vpn.cpp:397 search_rows_pulsar.cpp:59
+#: panels_vpn.cpp:397 search_rows_pulsar.cpp:59 strings_extra.cpp:42
 msgid "Keeps this computer awake while your phone is using it"
 msgstr ""
 
@@ -9043,13 +9430,17 @@ msgstr ""
 msgid "View & Control the Phone"
 msgstr ""
 
-#: panels_vpn.cpp:401 search_rows_pulsar.cpp:65
+#: panels_vpn.cpp:401 search_rows_pulsar.cpp:65 strings_extra.cpp:43
 msgid "Adds your phone's apps to this computer's application menu"
 msgstr ""
 
 #: panels_vpn.cpp:401
 msgid "Phone Apps in the Menu"
 msgstr ""
+
+#: plugin.cpp:75
+msgid "Images"
+msgstr "イメージ"
 
 #: search.hpp:6
 #, fuzzy
@@ -11130,25 +11521,85 @@ msgstr "コントロールの弾力的なジェリー変形 (このウインド�
 msgid "Jelly intensity: 0 = flat, 1 = designed, 1.5 = extra gelatin"
 msgstr "ジェリーの強さ: 0 = フラット、1 = 標準、1.5 = ぷるぷる増量"
 
+#: strings_extra.cpp:23
+msgid "Firewall"
+msgstr ""
+
+#: strings_extra.cpp:24
+#, fuzzy
+#| msgid "is not installed."
+msgid "The firewall backend (pulsaros-firewall) is not installed."
+msgstr "はインストールされていません。"
+
+#: strings_extra.cpp:25
+#, fuzzy
+#| msgid "Pulsar (Default)"
+msgid "Pulsar Firewall"
+msgstr "Pulsar（デフォルト）"
+
+#: strings_extra.cpp:28
+msgid "The Pulsar OS Optimizer (pulsaros-optimizer) is not installed."
+msgstr ""
+
+#: strings_extra.cpp:29
+#, fuzzy
+#| msgid "Blocked"
+msgid "Ad Blocker"
+msgstr "ブロック済み"
+
+#: strings_extra.cpp:30
+msgid "The ad blocker backend (pulsaros-hblock) is not installed."
+msgstr ""
+
+#: strings_extra.cpp:31
+#, fuzzy
+#| msgid "Update frequency"
+msgid "Update now"
+msgstr "更新頻度"
+
+#: strings_extra.cpp:32
+#, fuzzy
+#| msgid "Discharging"
+msgid "Discard"
+msgstr "放電中"
+
+#: strings_extra.cpp:34
+msgid "Add a list (URL)"
+msgstr ""
+
+#: strings_extra.cpp:36
+msgid "Tailscale builds a private, encrypted network between your computers and your phone. It also carries Pulsar Phone when you are away from home."
+msgstr ""
+
+#: strings_extra.cpp:37
+#, fuzzy
+#| msgid "Copying "
+msgid "Copy Pairing Link"
+msgstr "コピー中 "
+
+#: strings_extra.cpp:38
+#, fuzzy
+#| msgid "Couldn't set the time"
+msgid "Start Phone Bridge"
+msgstr "時刻を設定できませんでした"
+
+#: strings_extra.cpp:39
+msgid "Pulsar Phone"
+msgstr ""
+
+#: strings_extra.cpp:40
+#, fuzzy
+#| msgid "is not installed."
+msgid "The Pulsar Phone backend (pulsaros-vpn) is not installed."
+msgstr "はインストールされていません。"
+
+#: strings_extra.cpp:41
+msgid "Open Pulsar Phone on your Android device and scan this code. The link contains your pairing token: don't share it."
+msgstr ""
+
 #: tag_manager.cpp:44
 msgid "Red"
 msgstr "レッド"
-
-#: tag_manager.cpp:45
-msgid "Orange"
-msgstr "オレンジ"
-
-#: tag_manager.cpp:46
-msgid "Yellow"
-msgstr "イエロー"
-
-#: tag_manager.cpp:47
-msgid "Green"
-msgstr "グリーン"
-
-#: tag_manager.cpp:48
-msgid "Blue"
-msgstr "ブルー"
 
 #: tag_manager.cpp:49
 msgid "Purple"
@@ -11518,14 +11969,6 @@ msgstr "その他の文字体系"
 msgid "Ελληνικά · Русский · Türkçe · Tiếng Việt"
 msgstr "Ελληνικά · Русский · Türkçe · Tiếng Việt"
 
-#: views.cpp:819
-msgid "Information"
-msgstr "情報"
-
-#: views.cpp:826
-msgid "Dimensions"
-msgstr "寸法"
-
 #: views.cpp:830
 msgid "Title"
 msgstr "タイトル"
@@ -11815,11 +12258,6 @@ msgstr "コマンドをコピー"
 #~| msgid "Process Name"
 #~ msgid "Press me"
 #~ msgstr "プロセス名"
-
-#, fuzzy
-#~| msgid "Selects Them"
-#~ msgid "Select a place"
-#~ msgstr "選択する"
 
 #, fuzzy
 #~| msgid "Favorites"

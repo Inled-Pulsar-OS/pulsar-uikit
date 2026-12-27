@@ -340,7 +340,11 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: applications.cpp:185 main.cpp:2218 panels_input.cpp:457
+#: applications.cpp:180 doc_view.cpp:1153
+msgid "Hidden"
+msgstr ""
+
+#: applications.cpp:185 main.cpp:2234 panels_input.cpp:457
 #: panels_system.cpp:546
 msgid "Name"
 msgstr ""
@@ -437,7 +441,7 @@ msgstr ""
 msgid "Ogg Audio"
 msgstr ""
 
-#: applications.cpp:953 file_model.cpp:973
+#: applications.cpp:953 file_model.cpp:976
 msgid "PDF Document"
 msgstr ""
 
@@ -449,7 +453,7 @@ msgstr ""
 msgid "Markdown Document"
 msgstr ""
 
-#: applications.cpp:954 file_model.cpp:974
+#: applications.cpp:954 file_model.cpp:977
 msgid "Plain Text"
 msgstr ""
 
@@ -481,7 +485,7 @@ msgstr ""
 msgid "7-Zip Archive"
 msgstr ""
 
-#: applications.cpp:958 file_model.cpp:969
+#: applications.cpp:958 file_model.cpp:972
 msgid "Folder"
 msgstr ""
 
@@ -513,11 +517,11 @@ msgstr ""
 msgid "Program not found:"
 msgstr ""
 
-#: applications.hpp:5 file_panels.cpp:357 file_panels.cpp:831 main.cpp:1447
+#: applications.hpp:5 file_panels.cpp:357 file_panels.cpp:831 main.cpp:1456
 msgid "Open With"
 msgstr ""
 
-#: applications.hpp:5 main.cpp:2305 main.cpp:2373 main.cpp:2493
+#: applications.hpp:5 main.cpp:2321 main.cpp:2389 main.cpp:2509
 msgid "Properties"
 msgstr ""
 
@@ -537,7 +541,7 @@ msgstr ""
 msgid "uikit;components;widgets;gallery;pulsar;toolkit;"
 msgstr ""
 
-#: appsfolder.hpp:19 file_panels.cpp:282 main.cpp:2518
+#: appsfolder.hpp:19 file_panels.cpp:282 main.cpp:2534
 msgid "Applications"
 msgstr ""
 
@@ -557,59 +561,59 @@ msgstr ""
 msgid "macOS application"
 msgstr ""
 
-#: appsfolder_core.cpp:554 appsfolder_ui.cpp:207
+#: appsfolder_core.cpp:555 appsfolder_ui.cpp:207
 msgid "Version"
 msgstr ""
 
-#: appsfolder_core.cpp:654 appsfolder_core.cpp:655 appsfolder_core.cpp:671
+#: appsfolder_core.cpp:655 appsfolder_core.cpp:656 appsfolder_core.cpp:672
 msgid "Part of Pulsar OS. Removing it could stop the system from working or updating."
 msgstr ""
 
-#: appsfolder_core.cpp:656
+#: appsfolder_core.cpp:657
 msgid "The kernel. The computer would not start without it."
 msgstr ""
 
-#: appsfolder_core.cpp:657
+#: appsfolder_core.cpp:658
 msgid "An essential system package. The computer would not start or update without it."
 msgstr ""
 
-#: appsfolder_core.cpp:659
+#: appsfolder_core.cpp:660
 msgid "Part of the desktop session. Removing it could leave you without a screen to sign in to."
 msgstr ""
 
-#: appsfolder_core.cpp:666
+#: appsfolder_core.cpp:667
 msgid "Files could not find out which package installed this application."
 msgstr ""
 
-#: appsfolder_core.cpp:676
+#: appsfolder_core.cpp:677
 msgid "This is not a valid application bundle."
 msgstr ""
 
-#: appsfolder_core.cpp:693 appsfolder_core.cpp:738
+#: appsfolder_core.cpp:694 appsfolder_core.cpp:739
 msgid "No package manager was found."
 msgstr ""
 
-#: appsfolder_core.cpp:694
+#: appsfolder_core.cpp:695
 msgid "pkexec (PolicyKit) is needed to remove system packages and was not found."
 msgstr ""
 
-#: appsfolder_core.cpp:702
+#: appsfolder_core.cpp:703
 msgid "Flatpak was not found."
 msgstr ""
 
-#: appsfolder_core.cpp:763
+#: appsfolder_core.cpp:764
 msgid "Only applications with a launcher can be kept in the Dock."
 msgstr ""
 
-#: appsfolder_core.cpp:764
+#: appsfolder_core.cpp:765
 msgid "gsettings was not found."
 msgstr ""
 
-#: appsfolder_core.cpp:766
+#: appsfolder_core.cpp:767
 msgid "The Dock settings are not available in this session."
 msgstr ""
 
-#: appsfolder_ui.cpp:193 main.cpp:1162 main.cpp:1460 main.cpp:1496
+#: appsfolder_ui.cpp:193 main.cpp:1171 main.cpp:1469 main.cpp:1505
 msgid "Cannot open"
 msgstr ""
 
@@ -617,7 +621,7 @@ msgstr ""
 msgid "The application could not be started."
 msgstr ""
 
-#: appsfolder_ui.cpp:206 file_panels.cpp:804 main.cpp:2218
+#: appsfolder_ui.cpp:206 file_panels.cpp:804 main.cpp:2234
 msgid "Kind"
 msgstr ""
 
@@ -633,7 +637,7 @@ msgstr ""
 msgid "Package"
 msgstr ""
 
-#: appsfolder_ui.cpp:209 file_panels.cpp:834 main.cpp:1114 main.cpp:2218
+#: appsfolder_ui.cpp:209 doc_view.cpp:1111 file_panels.cpp:834 main.cpp:1114
 msgid "Size"
 msgstr ""
 
@@ -641,7 +645,7 @@ msgstr ""
 msgid "Installed"
 msgstr ""
 
-#: appsfolder_ui.cpp:210 file_panels.cpp:816 views.cpp:824
+#: appsfolder_ui.cpp:210 doc_view.cpp:1118 file_panels.cpp:816 views.cpp:824
 msgid "Modified"
 msgstr ""
 
@@ -746,7 +750,7 @@ msgstr ""
 msgid "Uninstall"
 msgstr ""
 
-#: appsfolder_ui.cpp:323 file_panels.cpp:409 file_panels.cpp:736 main.cpp:1456
+#: appsfolder_ui.cpp:323 doc_view.cpp:915 doc_view.cpp:1083 doc_view.cpp:1266
 msgid "Cancel"
 msgstr ""
 
@@ -762,7 +766,7 @@ msgstr ""
 msgid "You don't have permission to remove this."
 msgstr ""
 
-#: appsfolder_ui.cpp:370 main.cpp:2304 main.cpp:2372 main.cpp:2492
+#: appsfolder_ui.cpp:370 main.cpp:2320 main.cpp:2388 main.cpp:2508
 msgid "Get Info"
 msgstr ""
 
@@ -774,7 +778,7 @@ msgstr ""
 msgid "Add to Dock"
 msgstr ""
 
-#: appsfolder_ui.cpp:375 main.cpp:2299 main.cpp:2380
+#: appsfolder_ui.cpp:375 main.cpp:2315 main.cpp:2396
 msgid "Copy Path"
 msgstr ""
 
@@ -794,7 +798,7 @@ msgstr ""
 msgid "Refresh"
 msgstr ""
 
-#: archive_preview.cpp:269 panels.cpp:1015
+#: archive_preview.cpp:269 panels.cpp:1055
 msgid "This archive is password protected."
 msgstr ""
 
@@ -830,31 +834,353 @@ msgstr ""
 msgid "Back"
 msgstr ""
 
+#: doc_view.cpp:30
+msgid "Blue"
+msgstr ""
+
+#: doc_view.cpp:30
+msgid "Green"
+msgstr ""
+
+#: doc_view.cpp:30
+msgid "Orange"
+msgstr ""
+
+#: doc_view.cpp:30
+msgid "Pink"
+msgstr ""
+
+#: doc_view.cpp:30
+msgid "Yellow"
+msgstr ""
+
+#: doc_view.cpp:77 doc_view.cpp:649 main.cpp:552 main.cpp:1015
+msgid "Search"
+msgstr ""
+
+#: doc_view.cpp:81
+msgid "Page"
+msgstr ""
+
+#: doc_view.cpp:89
+msgid "All pages"
+msgstr ""
+
+#: doc_view.cpp:129
+msgid "This PDF is protected with a password. Open it with another application."
+msgstr ""
+
+#: doc_view.cpp:154
+msgid "This looks like a scanned document. Recognise its text to select and search it."
+msgstr ""
+
+#: doc_view.cpp:155 doc_view.cpp:561 doc_view.cpp:650 doc_view.cpp:1522
+msgid "Recognise Text"
+msgstr ""
+
+#: doc_view.cpp:440 panels.cpp:1105
+msgid "This file can't be previewed."
+msgstr ""
+
+#: doc_view.cpp:484
+msgid "This page can't be shown."
+msgstr ""
+
+#: doc_view.cpp:527
+msgid "Recognising text…"
+msgstr ""
+
+#: doc_view.cpp:541 panels.cpp:955
+msgid "Page %1 of %2"
+msgstr ""
+
+#: doc_view.cpp:607
+msgid "Recognised text (may contain mistakes)"
+msgstr ""
+
+#: doc_view.cpp:608
+msgid "Unsaved changes"
+msgstr ""
+
+#: doc_view.cpp:644
+msgid "Zoom Out"
+msgstr ""
+
+#: doc_view.cpp:645
+msgid "Zoom In"
+msgstr ""
+
+#: doc_view.cpp:646
+msgid "Fit"
+msgstr ""
+
+#: doc_view.cpp:647
+msgid "Left"
+msgstr ""
+
+#: doc_view.cpp:647
+msgid "Rotate"
+msgstr ""
+
+#: doc_view.cpp:648
+msgid "Flip Horizontally"
+msgstr ""
+
+#: doc_view.cpp:652 doc_view.cpp:1512 panels_circle.cpp:153
+#: search_rows_desktop.cpp:135
+msgid "Highlight"
+msgstr ""
+
+#: doc_view.cpp:653
+msgid "Highlight Colour"
+msgstr ""
+
+#: doc_view.cpp:655
+msgid "Crop"
+msgstr ""
+
+#: doc_view.cpp:656 views.cpp:819
+msgid "Information"
+msgstr ""
+
+#: doc_view.cpp:657
+msgid "Slide Show"
+msgstr ""
+
+#: doc_view.cpp:658 doc_view.cpp:1240 doc_view.cpp:1267
+msgid "Print"
+msgstr ""
+
+#: doc_view.cpp:663 doc_view.cpp:1085 main.cpp:964 panels_firewall.cpp:219
+msgid "Save"
+msgstr ""
+
+#: doc_view.cpp:664 file_ops.cpp:533 variants.cpp:163
+msgid "Undo"
+msgstr ""
+
+#: doc_view.cpp:691
+msgid "Fit Width"
+msgstr ""
+
+#: doc_view.cpp:692
+msgid "Fit Height"
+msgstr ""
+
+#: doc_view.cpp:693
+msgid "Fit Page"
+msgstr ""
+
+#: doc_view.cpp:694
+msgid "Actual Size"
+msgstr ""
+
+#: doc_view.cpp:806
+msgid "No matches"
+msgstr ""
+
+#: doc_view.cpp:865
+msgid "Text recognition needs the language data of tesseract (package tesseract-data-eng)."
+msgstr ""
+
+#: doc_view.cpp:870
+msgid "The page can't be rendered."
+msgstr ""
+
+#: doc_view.cpp:892
+msgid "No text was found in this page."
+msgstr ""
+
+#: doc_view.cpp:892 doc_view.cpp:1057 doc_view.cpp:1063 doc_view.cpp:1312
+msgid "OK"
+msgstr ""
+
+#: doc_view.cpp:893
+msgid "Recognised text"
+msgstr ""
+
+#: doc_view.cpp:914
+msgid "Drag the corners to crop."
+msgstr ""
+
+#: doc_view.cpp:916
+msgid "Save a Copy"
+msgstr ""
+
+#: doc_view.cpp:917
+msgid "Replace Original…"
+msgstr ""
+
+#: doc_view.cpp:918
+msgid "Replace the original image? This can't be undone."
+msgstr ""
+
+#: doc_view.cpp:919 main.cpp:935 main.cpp:1687
+msgid "Replace"
+msgstr ""
+
+#: doc_view.cpp:1017
+msgid "Saving…"
+msgstr ""
+
+#: doc_view.cpp:1032
+msgid "The saved file didn't pass verification; the original was not touched."
+msgstr ""
+
+#: doc_view.cpp:1041
+msgid "The file can't be written here: "
+msgstr ""
+
+#: doc_view.cpp:1061
+msgid "Saved as “%1”."
+msgstr ""
+
+#: doc_view.cpp:1062
+msgid "Metadata, including location, was not copied."
+msgstr ""
+
+#: doc_view.cpp:1067
+msgid "Changes saved."
+msgstr ""
+
+#: doc_view.cpp:1082
+msgid "Save the highlights in “%1”?"
+msgstr ""
+
+#: doc_view.cpp:1084
+msgid "Don't Save"
+msgstr ""
+
+#: doc_view.cpp:1112 views.cpp:826
+msgid "Dimensions"
+msgstr ""
+
+#: doc_view.cpp:1113 doc_view.cpp:1260
+msgid "Pages"
+msgstr ""
+
+#: doc_view.cpp:1120
+msgid "Camera"
+msgstr ""
+
+#: doc_view.cpp:1121
+msgid "Taken"
+msgstr ""
+
+#: doc_view.cpp:1122
+msgid "Lens"
+msgstr ""
+
+#: doc_view.cpp:1123
+msgid "Exposure"
+msgstr ""
+
+#: doc_view.cpp:1124
+msgid "Aperture"
+msgstr ""
+
+#: doc_view.cpp:1125
+msgid "ISO"
+msgstr ""
+
+#: doc_view.cpp:1126
+msgid "Focal length"
+msgstr ""
+
+#: doc_view.cpp:1127 panels_system.cpp:830 search_rows_system.cpp:85
+#: search_rows_system.cpp:87
+msgid "Software"
+msgstr ""
+
+#: doc_view.cpp:1134
+msgid "This photo contains where it was taken. Be careful when you share it."
+msgstr ""
+
+#: doc_view.cpp:1150 panels_system.cpp:76 search_rows_system.cpp:19
+msgid "Location"
+msgstr ""
+
+#: doc_view.cpp:1154
+msgid "Hide Location"
+msgstr ""
+
+#: doc_view.cpp:1154
+msgid "Show Location"
+msgstr ""
+
+#: doc_view.cpp:1248
+msgid "Printer"
+msgstr ""
+
+#: doc_view.cpp:1249
+msgid "No printer found"
+msgstr ""
+
+#: doc_view.cpp:1255
+msgid "Copies"
+msgstr ""
+
+#: doc_view.cpp:1263
+msgid "Two-sided"
+msgstr ""
+
+#: doc_view.cpp:1264 main.cpp:624 panels_network.cpp:482 panels_network.cpp:939
+msgid "Off"
+msgstr ""
+
+#: doc_view.cpp:1264
+msgid "On"
+msgstr ""
+
+#: doc_view.cpp:1272
+msgid "Pages: use numbers like 1-3,5."
+msgstr ""
+
+#: doc_view.cpp:1283
+msgid "Sending to the printer…"
+msgstr ""
+
+#: doc_view.cpp:1307
+msgid "Sent to “%1”."
+msgstr ""
+
+#: doc_view.cpp:1312
+msgid "Printing failed: "
+msgstr ""
+
+#: doc_view.cpp:1509 main.cpp:87 main.cpp:2393 ui.cpp:263
+msgid "Copy"
+msgstr ""
+
+#: doc_view.cpp:1515
+msgid "Select All"
+msgstr ""
+
 #: engine.cpp:625 variants.cpp:111
 msgid "Error"
 msgstr ""
 
-#: file_icons.cpp:213 main.cpp:593 main.cpp:2424
+#: file_icons.cpp:213 main.cpp:602 main.cpp:2440
 msgid "Downloads"
 msgstr ""
 
-#: file_icons.cpp:214 main.cpp:592 main.cpp:2423 search_rows_desktop.cpp:204
+#: file_icons.cpp:214 main.cpp:601 main.cpp:2439 search_rows_desktop.cpp:204
 msgid "Documents"
 msgstr ""
 
-#: file_icons.cpp:215 main.cpp:591 main.cpp:2422
+#: file_icons.cpp:215 main.cpp:600 main.cpp:2438
 msgid "Desktop"
 msgstr ""
 
-#: file_icons.cpp:216 main.cpp:594
+#: file_icons.cpp:216 main.cpp:603
 msgid "Pictures"
 msgstr ""
 
-#: file_icons.cpp:217 main.cpp:595 search_rows_desktop.cpp:199
+#: file_icons.cpp:217 main.cpp:604 search_rows_desktop.cpp:199
 msgid "Music"
 msgstr ""
 
-#: file_icons.cpp:218 main.cpp:595
+#: file_icons.cpp:218 main.cpp:604
 msgid "Videos"
 msgstr ""
 
@@ -866,99 +1192,99 @@ msgstr ""
 msgid "Subtitles"
 msgstr ""
 
-#: file_model.cpp:653 main.cpp:2574
+#: file_model.cpp:656 main.cpp:2590
 msgid "tag:"
 msgstr ""
 
-#: file_model.cpp:654 main.cpp:590 main.cpp:2170 views.cpp:1021
+#: file_model.cpp:657 main.cpp:599 main.cpp:2186 views.cpp:1021
 msgid "Recents"
 msgstr ""
 
-#: file_model.cpp:656 main.cpp:2529
+#: file_model.cpp:659 main.cpp:2545
 msgid "Computer"
 msgstr ""
 
-#: file_model.cpp:657 main.cpp:590 main.cpp:2170 main.cpp:2425
+#: file_model.cpp:660 main.cpp:599 main.cpp:2186 main.cpp:2441
 msgid "Home"
 msgstr ""
 
-#: file_model.cpp:658 main.cpp:2534 panels_kde.cpp:1157
+#: file_model.cpp:661 main.cpp:2550 panels_kde.cpp:1157
 msgid "Trash"
 msgstr ""
 
-#: file_model.cpp:967
+#: file_model.cpp:970
 msgid "Symbolic Link"
 msgstr ""
 
-#: file_model.cpp:970 pages.cpp:252
+#: file_model.cpp:973 pages.cpp:252
 msgid "Image"
 msgstr ""
 
-#: file_model.cpp:971 search_rows_desktop.cpp:200
+#: file_model.cpp:974 search_rows_desktop.cpp:200
 msgid "Video"
 msgstr ""
 
-#: file_model.cpp:972
+#: file_model.cpp:975
 msgid "Audio"
 msgstr ""
 
-#: file_model.cpp:975
+#: file_model.cpp:978
 msgid "Source Code"
 msgstr ""
 
-#: file_model.cpp:976
+#: file_model.cpp:979
 msgid "Archive"
 msgstr ""
 
-#: file_model.cpp:977
+#: file_model.cpp:980
 msgid "Unix Executable"
 msgstr ""
 
-#: file_model.cpp:978 file_model.cpp:984 file_model.cpp:986
+#: file_model.cpp:981 file_model.cpp:987 file_model.cpp:989
 msgid "Document"
 msgstr ""
 
-#: file_model.cpp:979
+#: file_model.cpp:982
 msgid "Spreadsheet"
 msgstr ""
 
-#: file_model.cpp:980
+#: file_model.cpp:983
 msgid "Presentation"
 msgstr ""
 
-#: file_model.cpp:981
+#: file_model.cpp:984
 msgid "Disk Image"
 msgstr ""
 
-#: file_model.cpp:982
+#: file_model.cpp:985
 msgid "Font"
 msgstr ""
 
-#: file_model.cpp:983
+#: file_model.cpp:986
 msgid "Web Page"
 msgstr ""
 
-#: file_model.cpp:1003
+#: file_model.cpp:1006
 msgid "Item not found:"
 msgstr ""
 
-#: file_model.cpp:1006
+#: file_model.cpp:1009
 msgid "Only the owner can add execute permission."
 msgstr ""
 
-#: file_model.cpp:1007 file_panels.cpp:199
+#: file_model.cpp:1010 file_panels.cpp:199
 msgid "Cannot change permissions:"
 msgstr ""
 
-#: file_model.cpp:1016
+#: file_model.cpp:1019
 msgid "Cannot find this item. It may have been moved or deleted."
 msgstr ""
 
-#: file_model.cpp:1041
+#: file_model.cpp:1044
 msgid "Cannot run"
 msgstr ""
 
-#: file_ops.cpp:27 main.cpp:1572 main.cpp:2294 panels.cpp:1058
+#: file_ops.cpp:27 main.cpp:1581 main.cpp:2310 panels.cpp:1014
 msgid "items"
 msgstr ""
 
@@ -1054,7 +1380,7 @@ msgstr ""
 msgid "photos"
 msgstr ""
 
-#: file_ops.cpp:442 panels.cpp:1014 panels.cpp:1023
+#: file_ops.cpp:442 panels.cpp:1054 panels.cpp:1063
 msgid "Extracting…"
 msgstr ""
 
@@ -1098,10 +1424,6 @@ msgstr ""
 msgid "Calculating folder size…"
 msgstr ""
 
-#: file_ops.cpp:533 variants.cpp:163
-msgid "Undo"
-msgstr ""
-
 #: file_ops.cpp:538
 msgid "Undoing…"
 msgstr ""
@@ -1126,12 +1448,8 @@ msgstr ""
 msgid "Permission denied to change permissions."
 msgstr ""
 
-#: file_panels.cpp:204 main.cpp:1019
+#: file_panels.cpp:204 main.cpp:1028
 msgid "Cannot complete this operation."
-msgstr ""
-
-#: file_panels.cpp:205 jelly.hpp:17 main.cpp:1020 main.cpp:1320
-msgid "OK"
 msgstr ""
 
 #: file_panels.cpp:238
@@ -1202,7 +1520,7 @@ msgstr ""
 msgid "Cannot read file permissions."
 msgstr ""
 
-#: file_panels.cpp:737 file_panels.cpp:738 file_panels.cpp:785 main.cpp:2374
+#: file_panels.cpp:737 file_panels.cpp:738 file_panels.cpp:785 main.cpp:2390
 msgid "Rename"
 msgstr ""
 
@@ -1246,15 +1564,15 @@ msgstr ""
 msgid "Network Service"
 msgstr ""
 
-#: firewall_model.cpp:94
+#: firewall_model.cpp:94 panels_firewall.cpp:28 strings_extra.cpp:9
 msgid "Sayri AI Assistant (API)"
 msgstr ""
 
-#: firewall_model.cpp:95
+#: firewall_model.cpp:95 panels_firewall.cpp:29
 msgid "Pulsar Phone & Bridge"
 msgstr ""
 
-#: firewall_model.cpp:96
+#: firewall_model.cpp:96 panels_firewall.cpp:30
 msgid "Pulsar Broadway Remote Apps"
 msgstr ""
 
@@ -1281,6 +1599,10 @@ msgstr ""
 
 #: firewall_model.cpp:114 panels_firewall.cpp:210
 msgid "Reject"
+msgstr ""
+
+#: firewall_prompt.cpp:45 strings_extra.cpp:25
+msgid "Pulsar Firewall"
 msgstr ""
 
 #: firewall_prompt.cpp:66 panels_firewall.cpp:122
@@ -1380,23 +1702,19 @@ msgstr ""
 msgid "Cannot write configuration file"
 msgstr ""
 
-#: main.cpp:52
+#: main.cpp:53
 msgid "Back (Alt+←)"
 msgstr ""
 
-#: main.cpp:54
+#: main.cpp:55
 msgid "Forward (Alt+→)"
 msgstr ""
 
-#: main.cpp:87 main.cpp:2377 ui.cpp:263 ui.cpp:273
-msgid "Copy"
-msgstr ""
-
-#: main.cpp:88 main.cpp:2294
+#: main.cpp:88 main.cpp:2310
 msgid "Paste"
 msgstr ""
 
-#: main.cpp:90
+#: main.cpp:91
 msgid "Internet Accounts"
 msgstr ""
 
@@ -1440,16 +1758,16 @@ msgstr ""
 msgid "Stopped"
 msgstr ""
 
-#: main.cpp:153 pages.cpp:276 search_rows_input.cpp:73
-msgid "Settings"
-msgstr ""
-
 #: main.cpp:153
 msgid "Traced"
 msgstr ""
 
 #: main.cpp:154
 msgid "Idle"
+msgstr ""
+
+#: main.cpp:154 pages.cpp:276 search_rows_input.cpp:73
+msgid "Settings"
 msgstr ""
 
 #: main.cpp:155
@@ -1488,12 +1806,12 @@ msgstr ""
 msgid "Memory"
 msgstr ""
 
-#: main.cpp:193
-msgid "Unable to change setting"
+#: main.cpp:194
+msgid "% Memory"
 msgstr ""
 
 #: main.cpp:194
-msgid "% Memory"
+msgid "Unable to change setting"
 msgstr ""
 
 #: main.cpp:201
@@ -1624,7 +1942,7 @@ msgstr ""
 msgid "SWAP"
 msgstr ""
 
-#: main.cpp:334
+#: main.cpp:335
 msgid "Enter a path, e.g. ~/Documents"
 msgstr ""
 
@@ -1641,11 +1959,11 @@ msgid "Reads/s"
 msgstr ""
 
 #: main.cpp:341
-msgid "Go"
+msgid "Writes/s"
 msgstr ""
 
-#: main.cpp:341
-msgid "Writes/s"
+#: main.cpp:342
+msgid "Go"
 msgstr ""
 
 #: main.cpp:342
@@ -1656,7 +1974,7 @@ msgstr ""
 msgid "Total written"
 msgstr ""
 
-#: main.cpp:347
+#: main.cpp:348
 msgid "Go to Folder"
 msgstr ""
 
@@ -1740,7 +2058,7 @@ msgstr ""
 msgid "No swap"
 msgstr ""
 
-#: main.cpp:466 main.cpp:1064
+#: main.cpp:466 main.cpp:1073
 msgid "available"
 msgstr ""
 
@@ -1792,10 +2110,6 @@ msgstr ""
 msgid "Disk Written"
 msgstr ""
 
-#: main.cpp:528 search_rows_desktop.cpp:202
-msgid "Files"
-msgstr ""
-
 #: main.cpp:528
 msgid "Running For"
 msgstr ""
@@ -1816,6 +2130,10 @@ msgstr ""
 msgid "COMMAND"
 msgstr ""
 
+#: main.cpp:537 search_rows_desktop.cpp:202
+msgid "Files"
+msgstr ""
+
 #: main.cpp:550
 msgid " (Exited)"
 msgstr ""
@@ -1826,10 +2144,6 @@ msgstr ""
 
 #: main.cpp:551
 msgid "Open Video… (Ctrl+O)"
-msgstr ""
-
-#: main.cpp:552 main.cpp:733 main.cpp:1006 panels_circle.cpp:152
-msgid "Search"
 msgstr ""
 
 #: main.cpp:554
@@ -1886,11 +2200,6 @@ msgstr ""
 
 #: main.cpp:622
 msgid "Could not safely operate on the target process; no signal was sent"
-msgstr ""
-
-#: main.cpp:624 panels_desktop.cpp:1009 panels_network.cpp:482
-#: panels_network.cpp:939
-msgid "Off"
 msgstr ""
 
 #: main.cpp:628
@@ -1961,7 +2270,7 @@ msgstr ""
 msgid "Show Kernel Threads"
 msgstr ""
 
-#: main.cpp:713 main.cpp:2491
+#: main.cpp:713 main.cpp:2507
 msgid "Settings…"
 msgstr ""
 
@@ -2005,7 +2314,7 @@ msgstr ""
 msgid "Add a folder with videos, or open a file. Your Videos folder is included automatically."
 msgstr ""
 
-#: main.cpp:774 main.cpp:2169 shell.cpp:229
+#: main.cpp:774 main.cpp:2185 shell.cpp:229
 msgid "home"
 msgstr ""
 
@@ -2065,16 +2374,12 @@ msgstr ""
 msgid "Video Player"
 msgstr ""
 
-#: main.cpp:892
+#: main.cpp:901
 msgid "Cancel queued tasks and safely stop operation"
 msgstr ""
 
-#: main.cpp:895
+#: main.cpp:904
 msgid "Icon size (Ctrl+scroll)"
-msgstr ""
-
-#: main.cpp:903 main.cpp:962
-msgid "File name:"
 msgstr ""
 
 #: main.cpp:906
@@ -2085,8 +2390,8 @@ msgstr ""
 msgid "All files"
 msgstr ""
 
-#: main.cpp:918
-msgid "“%1” already exists. Do you want to replace it?"
+#: main.cpp:912 main.cpp:971
+msgid "File name:"
 msgstr ""
 
 #: main.cpp:921 panels_input.cpp:290
@@ -2094,122 +2399,118 @@ msgid "Play"
 msgstr ""
 
 #: main.cpp:923
-msgid "A file with the same name already exists in this location. Replacing it will overwrite its current contents."
-msgstr ""
-
-#: main.cpp:923
 msgid "Play from Beginning"
 msgstr ""
 
-#: main.cpp:926 main.cpp:1678
-msgid "Replace"
+#: main.cpp:927
+msgid "“%1” already exists. Do you want to replace it?"
 msgstr ""
 
 #: main.cpp:930
 msgid "Show in Files"
 msgstr ""
 
+#: main.cpp:932
+msgid "A file with the same name already exists in this location. Replacing it will overwrite its current contents."
+msgstr ""
+
 #: main.cpp:934
 msgid "Remove from Recently Played"
-msgstr ""
-
-#: main.cpp:955 panels_firewall.cpp:219 panels_system.cpp:644
-msgid "Save"
-msgstr ""
-
-#: main.cpp:999
-msgid "Back (Alt+Left)"
-msgstr ""
-
-#: main.cpp:1000
-msgid "Forward (Alt+Right)"
 msgstr ""
 
 #: main.cpp:1004
 msgid " dropped frames"
 msgstr ""
 
-#: main.cpp:1004
-msgid "View (Ctrl+1, Ctrl+2, Ctrl+3)"
-msgstr ""
-
-#: main.cpp:1005
-msgid "Actions"
-msgstr ""
-
 #: main.cpp:1006
 msgid " lines"
-msgstr ""
-
-#: main.cpp:1007 views.cpp:693
-msgid "Empty"
-msgstr ""
-
-#: main.cpp:1007
-msgid "Empty Trash (Ctrl+Shift+Delete)"
 msgstr ""
 
 #: main.cpp:1007
 msgid "No subtitles"
 msgstr ""
 
-#: main.cpp:1008 sidebar.cpp:454
+#: main.cpp:1008
+msgid "Back (Alt+Left)"
+msgstr ""
+
+#: main.cpp:1009
+msgid "Forward (Alt+Right)"
+msgstr ""
+
+#: main.cpp:1013
+msgid "View (Ctrl+1, Ctrl+2, Ctrl+3)"
+msgstr ""
+
+#: main.cpp:1014
+msgid "Actions"
+msgstr ""
+
+#: main.cpp:1016 views.cpp:693
+msgid "Empty"
+msgstr ""
+
+#: main.cpp:1016
+msgid "Empty Trash (Ctrl+Shift+Delete)"
+msgstr ""
+
+#: main.cpp:1017 sidebar.cpp:454
 msgid "Eject"
 msgstr ""
 
-#: main.cpp:1008
+#: main.cpp:1017
 msgid "Eject device (Ctrl+E)"
-msgstr ""
-
-#: main.cpp:1055
-msgid "result"
-msgstr ""
-
-#: main.cpp:1055
-msgid "results"
-msgstr ""
-
-#: main.cpp:1057
-msgid "items selected"
 msgstr ""
 
 #: main.cpp:1061
 msgid "Video Player Settings"
 msgstr ""
 
+#: main.cpp:1064
+msgid "result"
+msgstr ""
+
+#: main.cpp:1064
+msgid "results"
+msgstr ""
+
+#: main.cpp:1066
+msgid "items selected"
+msgstr ""
+
 #: main.cpp:1079
 msgid "Extra Large"
-msgstr ""
-
-#: main.cpp:1087
-msgid "Preparing "
-msgstr ""
-
-#: main.cpp:1088
-msgid "Copying "
-msgstr ""
-
-#: main.cpp:1089
-msgid "Committing "
-msgstr ""
-
-#: main.cpp:1090
-msgid "Removing source "
-msgstr ""
-
-#: main.cpp:1091
-msgid "Restoring "
-msgstr ""
-
-#: main.cpp:1092
-msgid "Processing "
 msgstr ""
 
 #: main.cpp:1093
 msgid "Remove from Library"
 msgstr ""
 
-#: main.cpp:1094
+#: main.cpp:1096
+msgid "Preparing "
+msgstr ""
+
+#: main.cpp:1097
+msgid "Copying "
+msgstr ""
+
+#: main.cpp:1098
+msgid "Committing "
+msgstr ""
+
+#: main.cpp:1099
+msgid "Removing source "
+msgstr ""
+
+#: main.cpp:1100
+msgid "Restoring "
+msgstr ""
+
+#: main.cpp:1101
+msgid "Processing "
+msgstr ""
+
+#: main.cpp:1103
 msgid "Safely finishing "
 msgstr ""
 
@@ -2258,498 +2559,502 @@ msgstr ""
 msgid "Folders are searched for videos, four levels deep."
 msgstr ""
 
-#: main.cpp:1117 main.cpp:1377 main.cpp:1984
+#: main.cpp:1126 main.cpp:1386 main.cpp:2000
 msgid "Searching for "
 msgstr ""
 
-#: main.cpp:1159 panels_network.cpp:484
+#: main.cpp:1168 panels_network.cpp:484
 msgid "Connecting…"
 msgstr ""
 
-#: main.cpp:1160
+#: main.cpp:1169
 msgid "Waiting for the cloud mount to respond."
 msgstr ""
 
-#: main.cpp:1163
+#: main.cpp:1172
 msgid "You may not have permission to view its contents."
-msgstr ""
-
-#: main.cpp:1165
-msgid "No results found"
-msgstr ""
-
-#: main.cpp:1166
-msgid "No matches found for "
-msgstr ""
-
-#: main.cpp:1166
-msgid "in"
-msgstr ""
-
-#: main.cpp:1168
-msgid "No recent files"
-msgstr ""
-
-#: main.cpp:1169
-msgid "Files opened in other applications will appear here."
-msgstr ""
-
-#: main.cpp:1171
-msgid "Trash is empty"
 msgstr ""
 
 #: main.cpp:1173
 msgid "No subtitles — drop an .srt file here"
 msgstr ""
 
+#: main.cpp:1174
+msgid "No results found"
+msgstr ""
+
+#: main.cpp:1175
+msgid "No matches found for "
+msgstr ""
+
+#: main.cpp:1175
+msgid "in"
+msgstr ""
+
+#: main.cpp:1177
+msgid "No recent files"
+msgstr ""
+
 #: main.cpp:1177
 msgid "Subtitles off"
 msgstr ""
 
-#: main.cpp:1238
+#: main.cpp:1178
+msgid "Files opened in other applications will appear here."
+msgstr ""
+
+#: main.cpp:1180
+msgid "Trash is empty"
+msgstr ""
+
+#: main.cpp:1247
 msgid "File operations in progress"
 msgstr ""
 
-#: main.cpp:1238
+#: main.cpp:1247
 msgid "Waiting for safe completion before closing."
 msgstr ""
 
-#: main.cpp:1239
+#: main.cpp:1248
 msgid "Keep Window Open"
 msgstr ""
 
-#: main.cpp:1240
+#: main.cpp:1249
 msgid "Cancel and Close"
 msgstr ""
 
-#: main.cpp:1319
+#: main.cpp:1328
 msgid "Folder not found."
 msgstr ""
 
-#: main.cpp:1319
+#: main.cpp:1328
 msgid "does not exist."
 msgstr ""
 
-#: main.cpp:1454 main.cpp:1490
+#: main.cpp:1463 main.cpp:1499
 msgid "is executable, but lacks execute permissions."
 msgstr ""
 
-#: main.cpp:1455 main.cpp:1491
+#: main.cpp:1464 main.cpp:1500
 msgid "For security reasons, Files will not run executable files without execute permissions."
 msgstr ""
 
-#: main.cpp:1457 main.cpp:1493
+#: main.cpp:1466 main.cpp:1502
 msgid "Make Executable and Open"
 msgstr ""
 
-#: main.cpp:1534
+#: main.cpp:1543
 msgid "To use this item, please drag it out of the Trash or select Put Back."
 msgstr ""
 
-#: main.cpp:1534
+#: main.cpp:1543
 msgid "is in the Trash."
 msgstr ""
 
-#: main.cpp:1571
+#: main.cpp:1580
 msgid "Permanently delete "
 msgstr ""
 
-#: main.cpp:1574 main.cpp:1622
+#: main.cpp:1583 main.cpp:1631
 msgid "This action cannot be undone."
 msgstr ""
 
-#: main.cpp:1576 variants.cpp:59 variants.cpp:167
+#: main.cpp:1585 variants.cpp:59 variants.cpp:167
 msgid "Delete"
 msgstr ""
 
-#: main.cpp:1622
+#: main.cpp:1631
 msgid "Are you sure you want to permanently delete items in the Trash?"
 msgstr ""
 
-#: main.cpp:1624 main.cpp:2287 main.cpp:2503
+#: main.cpp:1633 main.cpp:2303 main.cpp:2519
 msgid "Empty Trash"
 msgstr ""
 
-#: main.cpp:1632
+#: main.cpp:1641
 msgid "Cannot copy files"
 msgstr ""
 
-#: main.cpp:1632
+#: main.cpp:1641
 msgid "Failed to write to clipboard, please try again."
 msgstr ""
 
-#: main.cpp:1674
+#: main.cpp:1683
 msgid "Already exists:"
 msgstr ""
 
-#: main.cpp:1675
+#: main.cpp:1684
 msgid "An item with the same name already exists in this location."
 msgstr ""
 
-#: main.cpp:1676
+#: main.cpp:1685
 msgid "Apply to all duplicate items."
 msgstr ""
 
-#: main.cpp:1677
+#: main.cpp:1686
 msgid "Keep Both"
 msgstr ""
 
-#: main.cpp:1686 main.cpp:1695
+#: main.cpp:1695 main.cpp:1704
 msgid "Cannot paste"
 msgstr ""
 
-#: main.cpp:1686
+#: main.cpp:1695
 msgid "Clipboard contains no files or folders to paste."
 msgstr ""
 
-#: main.cpp:1695
+#: main.cpp:1704
 msgid "Source item no longer exists or cannot be accessed: "
 msgstr ""
 
-#: main.cpp:1715
+#: main.cpp:1724
 msgid "Cannot update clipboard"
 msgstr ""
 
-#: main.cpp:1715
+#: main.cpp:1724
 msgid "File operation finished, but clipboard could not be updated."
 msgstr ""
 
-#: main.cpp:1816 panels_system.cpp:240 panels_system.cpp:262
+#: main.cpp:1825 panels_system.cpp:240 panels_system.cpp:262
 #: panels_system.cpp:473
 msgid "Change…"
 msgstr ""
 
-#: main.cpp:2143
+#: main.cpp:1891
+msgid "Cannot open the viewer."
+msgstr ""
+
+#: main.cpp:2159
 msgid "Cannot open terminal."
 msgstr ""
 
-#: main.cpp:2168
+#: main.cpp:2184
 msgid "Files Settings"
 msgstr ""
 
-#: main.cpp:2170
+#: main.cpp:2186
 msgid "Last Visited Folder"
 msgstr ""
 
-#: main.cpp:2188 panels_desktop.cpp:1238 panels_input.cpp:57 panels_kde.cpp:984
+#: main.cpp:2204 panels_desktop.cpp:1238 panels_input.cpp:57 panels_kde.cpp:984
 msgid "General"
 msgstr ""
 
-#: main.cpp:2188
+#: main.cpp:2204
 msgid "New window opens:"
 msgstr ""
 
-#: main.cpp:2188 main.cpp:2311 main.cpp:2510
+#: main.cpp:2204 main.cpp:2327 main.cpp:2526
 msgid "Show Hidden Files"
 msgstr ""
 
-#: main.cpp:2189
+#: main.cpp:2205
 msgid "Keep folders on top"
 msgstr ""
 
-#: main.cpp:2190
+#: main.cpp:2206
 msgid "Show Path Bar"
 msgstr ""
 
-#: main.cpp:2190
+#: main.cpp:2206
 msgid "Show Status Bar"
 msgstr ""
 
-#: main.cpp:2190
+#: main.cpp:2206
 msgid "Window"
 msgstr ""
 
-#: main.cpp:2191
+#: main.cpp:2207
 msgid "Settings saved in "
 msgstr ""
 
-#: main.cpp:2218
+#: main.cpp:2234
 msgid "Date Modified"
 msgstr ""
 
-#: main.cpp:2220
+#: main.cpp:2236
 msgid "Sort By: "
 msgstr ""
 
-#: main.cpp:2227
+#: main.cpp:2243
 msgid "Keep Folders on Top"
 msgstr ""
 
-#: main.cpp:2237
+#: main.cpp:2253
 msgid "Columns"
 msgstr ""
 
-#: main.cpp:2237 pages.cpp:84 pages.cpp:211 panels_desktop.cpp:977
+#: main.cpp:2253 pages.cpp:84 pages.cpp:211 panels_desktop.cpp:977
 msgid "Icons"
 msgstr ""
 
-#: main.cpp:2237
+#: main.cpp:2253
 msgid "List"
 msgstr ""
 
-#: main.cpp:2240
+#: main.cpp:2256
 msgid "View: "
 msgstr ""
 
-#: main.cpp:2263 panels_printing.cpp:286 variants.cpp:50 variants.cpp:61
+#: main.cpp:2279 panels_printing.cpp:286 variants.cpp:50 variants.cpp:61
 msgid "Default"
 msgstr ""
 
-#: main.cpp:2266
+#: main.cpp:2282
 msgid "Other Application…"
 msgstr ""
 
-#: main.cpp:2268
+#: main.cpp:2284
 msgid "Always Open With"
 msgstr ""
 
-#: main.cpp:2290 main.cpp:2482
+#: main.cpp:2306 main.cpp:2498
 msgid "New Tab"
 msgstr ""
 
-#: main.cpp:2291 main.cpp:2489
+#: main.cpp:2307 main.cpp:2505
 msgid "New Folder"
 msgstr ""
 
-#: main.cpp:2294 main.cpp:2379
+#: main.cpp:2310 main.cpp:2395
 msgid "Paste Item"
 msgstr ""
 
-#: main.cpp:2298 main.cpp:2440 main.cpp:2494
+#: main.cpp:2314 main.cpp:2456 main.cpp:2510
 msgid "Open in Terminal"
 msgstr ""
 
-#: main.cpp:2301 main.cpp:2438
+#: main.cpp:2317 main.cpp:2454
 msgid "Add to Sidebar"
 msgstr ""
 
-#: main.cpp:2318 main.cpp:2433
+#: main.cpp:2334 main.cpp:2449
 msgid "Scripts"
 msgstr ""
 
-#: main.cpp:2336
+#: main.cpp:2352
 msgid "Compress…"
 msgstr ""
 
-#: main.cpp:2342
+#: main.cpp:2358
 msgid "Extract Here"
 msgstr ""
 
-#: main.cpp:2346
+#: main.cpp:2362
 msgid "Extract to…"
 msgstr ""
 
-#: main.cpp:2367
+#: main.cpp:2383
 msgid "Put Back"
 msgstr ""
 
-#: main.cpp:2369
+#: main.cpp:2385
 msgid "Quick Look"
 msgstr ""
 
-#: main.cpp:2375 variants.cpp:157
+#: main.cpp:2391 variants.cpp:157
 msgid "Duplicate"
 msgstr ""
 
-#: main.cpp:2378
+#: main.cpp:2394
 msgid "Cut"
 msgstr ""
 
-#: main.cpp:2391 main.cpp:2571
+#: main.cpp:2407 main.cpp:2587
 msgid "Tags"
 msgstr ""
 
-#: main.cpp:2392
+#: main.cpp:2408
 msgid "Share with Flydrop"
 msgstr ""
 
-#: main.cpp:2420
+#: main.cpp:2436
 msgid "Choose Location…"
 msgstr ""
 
-#: main.cpp:2426
+#: main.cpp:2442
 msgid "Move To"
 msgstr ""
 
-#: main.cpp:2436
+#: main.cpp:2452
 msgid "Show in Enclosing Folder"
 msgstr ""
 
-#: main.cpp:2439
+#: main.cpp:2455
 msgid "Open in New Tab"
 msgstr ""
 
-#: main.cpp:2443
+#: main.cpp:2459
 msgid "Delete Immediately…"
 msgstr ""
 
-#: main.cpp:2443
+#: main.cpp:2459
 msgid "Move to Trash"
 msgstr ""
 
-#: main.cpp:2483
+#: main.cpp:2499
 msgid "Close Tab"
 msgstr ""
 
-#: main.cpp:2484
+#: main.cpp:2500
 msgid "Hide Tab Bar"
 msgstr ""
 
-#: main.cpp:2484
+#: main.cpp:2500
 msgid "Show Tab Bar"
 msgstr ""
 
-#: main.cpp:2490
+#: main.cpp:2506
 msgid "Go to Folder…"
 msgstr ""
 
-#: main.cpp:2498
+#: main.cpp:2514
 msgid "Eject "
 msgstr ""
 
-#: main.cpp:2516
+#: main.cpp:2532
 msgid "Favorites"
 msgstr ""
 
-#: main.cpp:2527
+#: main.cpp:2543
 msgid "Locations"
 msgstr ""
 
-#: main.cpp:2546
+#: main.cpp:2562
 msgid "Ejecting…"
 msgstr ""
 
-#: main.cpp:2546 panels_system.cpp:1200 panels_system.cpp:1213
+#: main.cpp:2562 panels_system.cpp:1200 panels_system.cpp:1213
 #: panels_system.cpp:1226
 msgid "Mount"
 msgstr ""
 
-#: main.cpp:2546
+#: main.cpp:2562
 msgid "Mounting…"
 msgstr ""
 
-#: main.cpp:2546 main.cpp:2565
+#: main.cpp:2562 main.cpp:2581
 msgid "Not mounted"
 msgstr ""
 
-#: main.cpp:2547
+#: main.cpp:2563
 msgid "Mounted"
 msgstr ""
 
-#: main.cpp:2547
+#: main.cpp:2563
 msgid "Mounted (Read-Only)"
 msgstr ""
 
-#: main.cpp:2553
+#: main.cpp:2569
 msgid "External Devices"
 msgstr ""
 
-#: main.cpp:2557
+#: main.cpp:2573
 msgid "Cloud"
 msgstr ""
 
-#: main.cpp:2569
+#: main.cpp:2585
 msgid "Add Cloud Account…"
 msgstr ""
 
-#: main.cpp:2569
+#: main.cpp:2585
 msgid "pulsar-cloud://choose"
 msgstr ""
 
-#: main.cpp:2632
+#: main.cpp:2648
 msgid "Device disconnected, returned to home"
 msgstr ""
 
-#: main.cpp:2636
+#: main.cpp:2652
 msgid "Device is in use"
 msgstr ""
 
-#: main.cpp:2636
+#: main.cpp:2652
 msgid "Please wait for file operations to complete before ejecting."
 msgstr ""
 
-#: main.cpp:2651
+#: main.cpp:2667
 msgid "Ejecting "
 msgstr ""
 
-#: main.cpp:2658
+#: main.cpp:2674
 msgid "Eject failed"
 msgstr ""
 
-#: main.cpp:2658
+#: main.cpp:2674
 msgid "was safely ejected and can be removed."
 msgstr ""
 
-#: main.cpp:2658
+#: main.cpp:2674
 msgid "was unmounted and can be removed."
 msgstr ""
 
-#: main.cpp:2659
+#: main.cpp:2675
 msgid "Cannot eject"
 msgstr ""
 
-#: main.cpp:2677
+#: main.cpp:2693
 msgid "Unmounting "
 msgstr ""
 
-#: main.cpp:2690
+#: main.cpp:2706
 msgid "was unmounted."
 msgstr ""
 
-#: main.cpp:2692
+#: main.cpp:2708
 msgid "Unmount failed"
 msgstr ""
 
-#: main.cpp:2693
+#: main.cpp:2709
 msgid "Cannot unmount"
 msgstr ""
 
-#: main.cpp:2693
+#: main.cpp:2709
 msgid "The mount is still in use."
 msgstr ""
 
-#: main.cpp:2732
+#: main.cpp:2748
 msgid "Remove Account “%1”?"
 msgstr ""
 
-#: main.cpp:2735
+#: main.cpp:2751
 msgid "Unmount"
 msgstr ""
 
-#: main.cpp:2737
+#: main.cpp:2753
 msgid "Remove Account…"
 msgstr ""
 
-#: main.cpp:2741
+#: main.cpp:2757
 msgid "The account and its saved credentials will be removed from this computer. Files stored in the cloud are not deleted."
 msgstr ""
 
-#: main.cpp:2744 panels_adblock.cpp:213 panels_adblock.cpp:243
+#: main.cpp:2760 panels_adblock.cpp:213 panels_adblock.cpp:243
 #: panels_input.cpp:429
 msgid "Remove"
 msgstr ""
 
-#: main.cpp:2765 sidebar.cpp:455
+#: main.cpp:2781 sidebar.cpp:455
 msgid "Remove from Sidebar"
 msgstr ""
 
-#: main.cpp:2807 main.cpp:2829
+#: main.cpp:2823 main.cpp:2845
 msgid "Mounting "
 msgstr ""
 
-#: main.cpp:2815 main.cpp:2838
+#: main.cpp:2831 main.cpp:2854
 msgid "Cannot mount"
 msgstr ""
 
-#: main.cpp:2815 main.cpp:2837
+#: main.cpp:2831 main.cpp:2853
 msgid "Mount failed"
 msgstr ""
 
-#: main.cpp:2844
+#: main.cpp:2860
 msgid "mounted"
 msgstr ""
 
-#: main.cpp:3171
+#: main.cpp:3187
 msgid "Cannot change permissions."
 msgstr ""
 
@@ -3184,6 +3489,10 @@ msgstr ""
 msgid "Bluetooth"
 msgstr ""
 
+#: panels.cpp:26 strings_extra.cpp:39
+msgid "Pulsar Phone"
+msgstr ""
+
 #: panels.cpp:29
 msgid "Notifications"
 msgstr ""
@@ -3213,12 +3522,20 @@ msgstr ""
 msgid "Battery"
 msgstr ""
 
-#: panels.cpp:41
+#: panels.cpp:41 strings_extra.cpp:27
 msgid "Performance"
 msgstr ""
 
 #: panels.cpp:42
 msgid "Privacy & Security"
+msgstr ""
+
+#: panels.cpp:43 strings_extra.cpp:23
+msgid "Firewall"
+msgstr ""
+
+#: panels.cpp:44 strings_extra.cpp:29
+msgid "Ad Blocker"
 msgstr ""
 
 #: panels.cpp:47
@@ -3250,63 +3567,63 @@ msgstr ""
 msgid "Login Items"
 msgstr ""
 
-#: panels.cpp:447 views.cpp:861
+#: panels.cpp:452 views.cpp:861
 msgid "This audio file is empty."
 msgstr ""
 
-#: panels.cpp:448
+#: panels.cpp:453
 msgid "Playback isn't available on this device."
 msgstr ""
 
-#: panels.cpp:449
+#: panels.cpp:454
 msgid "This file can't be played. It may be damaged or in an unsupported format."
 msgstr ""
 
-#: panels.cpp:527
+#: panels.cpp:532
 msgid "Extracted to “%1”"
 msgstr ""
 
-#: panels.cpp:531
+#: panels.cpp:536
 msgid "Couldn't extract this archive."
 msgstr ""
 
-#: panels.cpp:854
+#: panels.cpp:894
 msgid "Mono"
 msgstr ""
 
-#: panels.cpp:854
+#: panels.cpp:894
 msgid "Stereo"
 msgstr ""
 
-#: panels.cpp:854
+#: panels.cpp:894
 msgid "channels"
 msgstr ""
 
-#: panels.cpp:915
-msgid "Page %1 of %2"
-msgstr ""
-
-#: panels.cpp:949
+#: panels.cpp:989
 msgid "This PDF can't be previewed."
 msgstr ""
 
-#: panels.cpp:965
+#: panels.cpp:1005
 msgid "This archive can't be read."
 msgstr ""
 
-#: panels.cpp:1004
+#: panels.cpp:1044
 msgid "%1 more items"
 msgstr ""
 
-#: panels.cpp:1026
+#: panels.cpp:1066
 msgid "Extract"
 msgstr ""
 
-#: panels.cpp:1065
-msgid "This file can't be previewed."
+#: panels_adblock.cpp:61 strings_extra.cpp:31
+msgid "Update now"
 msgstr ""
 
-#: panels_adblock.cpp:69 panels_devices.cpp:791
+#: panels_adblock.cpp:68 strings_extra.cpp:32
+msgid "Discard"
+msgstr ""
+
+#: panels_adblock.cpp:69 panels_devices.cpp:791 strings_extra.cpp:33
 msgid "Apply"
 msgstr ""
 
@@ -3316,6 +3633,10 @@ msgstr ""
 
 #: panels_adblock.cpp:73
 msgid "No lists of your own yet. Add one below."
+msgstr ""
+
+#: panels_adblock.cpp:74 strings_extra.cpp:34
+msgid "Add a list (URL)"
 msgstr ""
 
 #: panels_adblock.cpp:77
@@ -3448,6 +3769,10 @@ msgstr ""
 
 #: panels_adblock.cpp:416
 msgid "It appears in a list that is currently turned off: {names}"
+msgstr ""
+
+#: panels_adblock.cpp:430 strings_extra.cpp:30
+msgid "The ad blocker backend (pulsaros-hblock) is not installed."
 msgstr ""
 
 #: panels_adblock.cpp:438 search_rows_pulsar.cpp:43
@@ -3633,16 +3958,8 @@ msgstr ""
 msgid "Text recognition"
 msgstr ""
 
-#: panels_circle.cpp:153 search_rows_desktop.cpp:135
-msgid "Highlight"
-msgstr ""
-
 #: panels_desktop.cpp:94
 msgid "Teal"
-msgstr ""
-
-#: panels_desktop.cpp:97
-msgid "Pink"
 msgstr ""
 
 #: panels_desktop.cpp:98
@@ -3696,10 +4013,6 @@ msgstr ""
 
 #: panels_desktop.cpp:726 panels_kde.cpp:590 search_rows_desktop.cpp:24
 msgid "Add Picture…"
-msgstr ""
-
-#: panels_desktop.cpp:728
-msgid "Images"
 msgstr ""
 
 #: panels_desktop.cpp:757 search_rows_desktop.cpp:26
@@ -3887,10 +4200,6 @@ msgstr ""
 
 #: panels_desktop.cpp:1009 shell.cpp:418 shell.cpp:424
 msgid "Automatic"
-msgstr ""
-
-#: panels_desktop.cpp:1009
-msgid "On"
 msgstr ""
 
 #: panels_desktop.cpp:1024 search_rows_desktop.cpp:28
@@ -5201,6 +5510,46 @@ msgstr ""
 msgid "Not available yet"
 msgstr ""
 
+#: panels_firewall.cpp:28 strings_extra.cpp:10
+msgid "OpenAI-compatible local server on port 8765"
+msgstr ""
+
+#: panels_firewall.cpp:29 strings_extra.cpp:11
+msgid "Phone pairing and streaming on port 8989"
+msgstr ""
+
+#: panels_firewall.cpp:30 strings_extra.cpp:12
+msgid "GTK HTML5 application streaming on port 8085"
+msgstr ""
+
+#: panels_firewall.cpp:31 strings_extra.cpp:14
+msgid "Local network auto-discovery on port 5353 (UDP)"
+msgstr ""
+
+#: panels_firewall.cpp:31 strings_extra.cpp:13
+msgid "Network Discovery (mDNS)"
+msgstr ""
+
+#: panels_firewall.cpp:32 strings_extra.cpp:15
+msgid "Remote Access (SSH)"
+msgstr ""
+
+#: panels_firewall.cpp:32 strings_extra.cpp:16
+msgid "Secure shell terminal access on port 22"
+msgstr ""
+
+#: panels_firewall.cpp:33 strings_extra.cpp:17
+msgid "File Sharing (Samba)"
+msgstr ""
+
+#: panels_firewall.cpp:33 strings_extra.cpp:18
+msgid "Windows file and printer sharing on port 445"
+msgstr ""
+
+#: panels_firewall.cpp:51 strings_extra.cpp:19
+msgid "Reset Defaults…"
+msgstr ""
+
 #: panels_firewall.cpp:52 search_rows_pulsar.cpp:32
 msgid "Pulsar & System Services"
 msgstr ""
@@ -5321,6 +5670,10 @@ msgstr ""
 msgid "Action: {action} • Source: {source}"
 msgstr ""
 
+#: panels_firewall.cpp:198 strings_extra.cpp:22
+msgid "Anywhere"
+msgstr ""
+
 #: panels_firewall.cpp:209
 msgid "Port (1-65535)"
 msgstr ""
@@ -5349,15 +5702,19 @@ msgstr ""
 msgid "Protocol"
 msgstr ""
 
+#: panels_firewall.cpp:257 strings_extra.cpp:24
+msgid "The firewall backend (pulsaros-firewall) is not installed."
+msgstr ""
+
 #: panels_firewall.cpp:266
 msgid "Notify when an app listens on a closed port"
 msgstr ""
 
-#: panels_firewall.cpp:267 search_rows_pulsar.cpp:27
+#: panels_firewall.cpp:267 search_rows_pulsar.cpp:27 strings_extra.cpp:20
 msgid "Shows an interactive prompt to allow or block the application"
 msgstr ""
 
-#: panels_firewall.cpp:268 search_rows_pulsar.cpp:30
+#: panels_firewall.cpp:268 search_rows_pulsar.cpp:30 strings_extra.cpp:21
 msgid "Apply recommended Pulsar OS security defaults"
 msgstr ""
 
@@ -5367,10 +5724,6 @@ msgstr ""
 
 #: panels_input.cpp:29
 msgid "Faster movements travel further"
-msgstr ""
-
-#: panels_input.cpp:57
-msgid "Left"
 msgstr ""
 
 #: panels_input.cpp:57 panels_kde.cpp:985 search_rows_input.cpp:9
@@ -7745,6 +8098,10 @@ msgstr ""
 msgid "Couldn't flush the memory caches"
 msgstr ""
 
+#: panels_optimizer.cpp:376 strings_extra.cpp:28
+msgid "The Pulsar OS Optimizer (pulsaros-optimizer) is not installed."
+msgstr ""
+
 #: panels_optimizer.cpp:381
 msgid "Flush Page Cache & Compact Memory"
 msgstr ""
@@ -7962,10 +8319,6 @@ msgstr ""
 #: panels_system.cpp:72 panels_system.cpp:542 search_rows_system.cpp:17
 #: search_rows_system.cpp:48
 msgid "Fingerprint & Face login"
-msgstr ""
-
-#: panels_system.cpp:76 search_rows_system.cpp:19
-msgid "Location"
 msgstr ""
 
 #: panels_system.cpp:76 search_rows_system.cpp:19
@@ -8405,10 +8758,6 @@ msgstr ""
 msgid "Hardware"
 msgstr ""
 
-#: panels_system.cpp:830 search_rows_system.cpp:85 search_rows_system.cpp:87
-msgid "Software"
-msgstr ""
-
 #: panels_system.cpp:882 search_rows_system.cpp:93
 msgid "Internet & Cloud Accounts"
 msgstr ""
@@ -8633,6 +8982,18 @@ msgstr ""
 msgid "Tailscale"
 msgstr ""
 
+#: panels_vpn.cpp:184 strings_extra.cpp:36
+msgid "Tailscale builds a private, encrypted network between your computers and your phone. It also carries Pulsar Phone when you are away from home."
+msgstr ""
+
+#: panels_vpn.cpp:220 strings_extra.cpp:37
+msgid "Copy Pairing Link"
+msgstr ""
+
+#: panels_vpn.cpp:221 strings_extra.cpp:38
+msgid "Start Phone Bridge"
+msgstr ""
+
 #: panels_vpn.cpp:261
 msgid "Couldn't start the phone bridge"
 msgstr ""
@@ -8751,15 +9112,23 @@ msgstr ""
 msgid "VPN IP: {vpn_ip} • Local IP: {lan_ip} • Port: {port}"
 msgstr ""
 
+#: panels_vpn.cpp:385 strings_extra.cpp:40
+msgid "The Pulsar Phone backend (pulsaros-vpn) is not installed."
+msgstr ""
+
 #: panels_vpn.cpp:390 search_rows_pulsar.cpp:56
 msgid "Pair Your Phone"
+msgstr ""
+
+#: panels_vpn.cpp:392 strings_extra.cpp:41
+msgid "Open Pulsar Phone on your Android device and scan this code. The link contains your pairing token: don't share it."
 msgstr ""
 
 #: panels_vpn.cpp:393 search_rows_pulsar.cpp:58 search_rows_pulsar.cpp:59
 msgid "Phone Bridge"
 msgstr ""
 
-#: panels_vpn.cpp:397 search_rows_pulsar.cpp:59
+#: panels_vpn.cpp:397 search_rows_pulsar.cpp:59 strings_extra.cpp:42
 msgid "Keeps this computer awake while your phone is using it"
 msgstr ""
 
@@ -8779,12 +9148,16 @@ msgstr ""
 msgid "View & Control the Phone"
 msgstr ""
 
-#: panels_vpn.cpp:401 search_rows_pulsar.cpp:65
+#: panels_vpn.cpp:401 search_rows_pulsar.cpp:65 strings_extra.cpp:43
 msgid "Adds your phone's apps to this computer's application menu"
 msgstr ""
 
 #: panels_vpn.cpp:401
 msgid "Phone Apps in the Menu"
+msgstr ""
+
+#: plugin.cpp:75
+msgid "Images"
 msgstr ""
 
 #: search.hpp:6
@@ -10800,22 +11173,6 @@ msgstr ""
 msgid "Red"
 msgstr ""
 
-#: tag_manager.cpp:45
-msgid "Orange"
-msgstr ""
-
-#: tag_manager.cpp:46
-msgid "Yellow"
-msgstr ""
-
-#: tag_manager.cpp:47
-msgid "Green"
-msgstr ""
-
-#: tag_manager.cpp:48
-msgid "Blue"
-msgstr ""
-
 #: tag_manager.cpp:49
 msgid "Purple"
 msgstr ""
@@ -11182,14 +11539,6 @@ msgstr ""
 
 #: variants.cpp:382
 msgid "Ελληνικά · Русский · Türkçe · Tiếng Việt"
-msgstr ""
-
-#: views.cpp:819
-msgid "Information"
-msgstr ""
-
-#: views.cpp:826
-msgid "Dimensions"
 msgstr ""
 
 #: views.cpp:830
