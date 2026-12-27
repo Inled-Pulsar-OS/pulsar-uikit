@@ -33,11 +33,9 @@ private:
     [[nodiscard]] Rect knobRect(float fraction) const;
     [[nodiscard]] float fraction() const;
     [[nodiscard]] float valueAt(float x) const;
-    [[nodiscard]] bool glassActive() const { return m_pressed || m_dragging || m_sliding; }
     void setFromPosition(float x);
     void trackDrag(float x);
     void startSlideTo(float x);
-    void kickGlass();
 
     float m_value;
     float m_min;
@@ -54,10 +52,7 @@ private:
     detail::JellySpring m_sx{1.0f};  // GTK range jelly knob scale (raw, no render clamp)
     detail::JellySpring m_sy{1.0f};
     double m_springT = 0;
-    // GTK range_glass_* capsule growth spring (0 = resting handle, 1 = pressed glass).
-    float m_glassT = 0;
-    float m_glassV = 0;
-    // Trough click: 0.22s ease-out slide with the capsule on screen, like range_anim_*.
+    // Trough click: 0.22s ease-out slide with the pill held up, like range_anim_*.
     bool m_sliding = false;
     float m_animFrom = 0;
     float m_animTo = 0;
