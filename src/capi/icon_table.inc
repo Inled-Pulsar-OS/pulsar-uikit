@@ -113,6 +113,7 @@ static const IconName kIconNames[] = {
     {"power", uikit::Icon::Power},
     {"person_circle_fill", uikit::Icon::PersonCircleFill},
     {"gallery", uikit::Icon::Gallery},
+    {"crop", uikit::Icon::Crop},
 };
 static_assert(static_cast<unsigned>(uikit::Icon::None) == static_cast<unsigned>(UIKIT_ICON_NONE));
 static_assert(static_cast<unsigned>(uikit::Icon::Checkmark) == static_cast<unsigned>(UIKIT_ICON_CHECKMARK));
@@ -227,3 +228,4 @@ static_assert(static_cast<unsigned>(uikit::Icon::GridFill) == static_cast<unsign
 static_assert(static_cast<unsigned>(uikit::Icon::Power) == static_cast<unsigned>(UIKIT_ICON_POWER));
 static_assert(static_cast<unsigned>(uikit::Icon::PersonCircleFill) == static_cast<unsigned>(UIKIT_ICON_PERSON_CIRCLE_FILL));
 static_assert(static_cast<unsigned>(uikit::Icon::Gallery) == static_cast<unsigned>(UIKIT_ICON_GALLERY));
+static_assert(static_cast<unsigned>(uikit::Icon::Crop) == static_cast<unsigned>(UIKIT_ICON_CROP));

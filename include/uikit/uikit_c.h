@@ -283,7 +283,8 @@ typedef enum UikitIconValue {
     UIKIT_ICON_GRID_FILL = 109,
     UIKIT_ICON_POWER = 110,
     UIKIT_ICON_PERSON_CIRCLE_FILL = 111,
-    UIKIT_ICON_GALLERY = 112
+    UIKIT_ICON_GALLERY = 112,
+    UIKIT_ICON_CROP = 113
 } UikitIconValue;
 /* END GENERATED ICONS */
 typedef uint16_t UikitIcon;

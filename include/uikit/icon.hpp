@@ -29,6 +29,8 @@ enum class Icon : std::uint16_t {
     PrinterFill, People, ClockFill, GridFill, Power, PersonCircleFill,
     // Added after 0.4 (appended, so the values of the enumerators above never change).
     Gallery,
+    // Added in 0.5.5.
+    Crop,
 };
 
 }  // namespace uikit

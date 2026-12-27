@@ -118,4 +118,5 @@ pub enum Icon {
     Power = 110,
     PersonCircleFill = 111,
     Gallery = 112,
+    Crop = 113,
 }

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pulsar-uikit"
-version = "0.5.4"
+version = "0.5.5"
 description = "Python bindings for pulsar-uikit, the Liquid Glass UI toolkit of Pulsar OS (ctypes over libuikit_c, nothing to compile)"
 readme = "README.md"
 requires-python = ">=3.9"

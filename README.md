@@ -2,7 +2,7 @@
 
 `libuikit`, the Liquid Glass UI toolkit shared by every Pulsar OS application: C++ widgets and layout, an SDL3 +
 OpenGL/Vulkan renderer with backdrop-blur glass material, media, i18n, settings and D-Bus services, a C API
-(`uikit_c.h`) and Python and Rust bindings. Version 0.5.4.
+(`uikit_c.h`) and Python and Rust bindings. Version 0.5.5.
 
 ## Get it
 

@@ -376,7 +376,12 @@ void Window::Impl::drawTooltip(Painter& p) {
     auto w = tooltipWidget.lock();
     if (!w || w->tooltip().empty() || !w->host()) return;
     double elapsed = frameTime - tooltipSince;
-    if (elapsed < kTooltipDelay) return;
+    if (elapsed < kTooltipDelay) {
+        // render() clears the wake-up the pointer move scheduled, so any frame drawn during the delay (a hover
+        // animation) would otherwise lose it and the tooltip would only appear after the next unrelated repaint.
+        scheduleFrame(tooltipSince + kTooltipDelay + 0.002);
+        return;
+    }
     const Theme& t = theme();
     Font font = t.font(TextStyle::Subheadline);
     float tw = p.measureText(w->tooltip(), font);

@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.5.5
+
+Tooltips that actually appear, and a crop icon.
+
+- Fix: a tooltip is shown 0.9 s after the pointer rests on a widget, but `Window::render()` cleared the wake-up that the
+  pointer move had scheduled. Any frame drawn during the delay (the hover animation of a button always is) lost it, and
+  the tooltip only appeared after some unrelated repaint, so on a quiet window it never showed. `drawTooltip` now
+  schedules the frame again until the delay has passed.
+- `Icon::Crop` (Ionicons `crop-outline`, also the filled variant): the two crossed corners of the classic crop tool.
+  Appended to `enum class Icon` (value 113), so existing values do not change; the C enum, the name table and the Python
+  and Rust bindings are regenerated (`tools/gen_c_icons.py`). Version unified to 0.5.5 in CMake, PKGBUILD,
+  DEBIAN/control, README, the bindings and the docs.
+
 ## 0.5.4
 
 The glass thumb of gtk-jelly, restored without changing the shape. Version unified to 0.5.4 in CMake, PKGBUILD,

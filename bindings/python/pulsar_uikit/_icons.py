@@ -118,3 +118,4 @@ class Icon(IntEnum):
     POWER = 110
     PERSON_CIRCLE_FILL = 111
     GALLERY = 112
+    CROP = 113
