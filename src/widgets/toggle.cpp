@@ -14,9 +14,10 @@ namespace uikit {
 namespace {
 constexpr float kLabelGap = 8;
 constexpr float kKnobInset = 2.0f;
-constexpr float kKnobWidth = 20.0f;   // GTK CSS: switch > slider min-width 20, min-height 14
-constexpr float kKnobHeight = 14.0f;
-constexpr Color kSwitchGreen{0x3C / 255.0f, 0xBE / 255.0f, 0x6E / 255.0f, 1.0f};
+// macOS (Tahoe) proportions: 42 x 24 track, white 24 x 20 pill thumb with a 2 pt inset. (iOS uses 51 x 31 with
+// a 27 round thumb, too large for dense desktop forms.) The ON colour is the theme accent.
+constexpr float kKnobWidth = 24.0f;
+constexpr float kKnobHeight = 20.0f;
 }  // namespace
 
 // --- BooleanControlView ----------------------------------------------------------------------
@@ -166,15 +167,15 @@ void ToggleView::draw(Painter& p) {
     const Rect track = trackRect();
     const float radius = track.height * 0.5f;
 
-    // Track: soft neutral off capsule, luminous green gradient on. A faint inner rim separates it from the card.
+    // Track: soft neutral off capsule, accent gradient on. A faint inner rim separates it from the card.
     const Color off = c.toggleOff.mix(Color::white(dark ? 0.05f : 0.06f), hover);
-    const Color onFill = kSwitchGreen.mix(Color::white(0.05f), hover * 0.5f);
+    const Color onFill = c.accent.mix(Color::white(0.05f), hover * 0.5f);
     const Color trackFill = off.mix(onFill, on);
     p.fillRoundedRect(track, radius, trackFill);
     if (on > 0.01f) {
         p.pushOpacity(on);
-        p.fillVerticalGradient(track, radius, Color::hex(0x55D488).mix(Color::white(0.04f), hover * 0.4f),
-                               Color::hex(0x2EA85B).mix(Color::white(0.02f), hover * 0.4f));
+        p.fillVerticalGradient(track, radius, c.accent.lighter(0.10f).mix(Color::white(0.04f), hover * 0.4f),
+                               c.accent.lighter(-0.06f).mix(Color::white(0.02f), hover * 0.4f));
         p.pushClip({track.x, track.y, track.width, track.height * 0.55f});
         p.strokeRoundedRect(track.inset(0.5f), radius - 0.5f, Color::white(0.26f), 0.7f);
         p.popClip();
@@ -183,7 +184,7 @@ void ToggleView::draw(Painter& p) {
         p.strokeRoundedRect(track.inset(0.25f), radius - 0.25f, Color::black(dark ? 0.20f : 0.07f), 0.5f);
     }
 
-    // Knob: GTK switch > slider, 20x14 white pill with 0 1px 2px rgba(0,0,0,.15) shadow.
+    // Knob: white pill with a soft shadow.
     // Jelly physics from gtkswitch.c, render scale clamped like gtkwidget.c.
     const double tNow = now();
     const float dt = m_springT > 0.0 ? static_cast<float>(tNow - m_springT) : 0.0f;
@@ -197,9 +198,8 @@ void ToggleView::draw(Painter& p) {
     const Rect knob{centerX - kKnobWidth * 0.5f, centerY - kKnobHeight * 0.5f, kKnobWidth, kKnobHeight};
     const float knobRadius = kKnobHeight * 0.5f;
     const bool pressed = m_leftDown;
-    // Pressed liquid-glass bead: the 1.20 x 1.32 pull is clamped less tightly across the handle so
-    // the knob visibly swells (24 x 16.8) instead of only turning transparent.
-    const Affine2D xf = pressed ? m_jelly.affine(knob, 0.72f, 1.26f, 0.86f, 1.20f) : m_jelly.affine(knob);
+    // Pressed: the same white pill, stretched wider and a little taller (never past the track).
+    const Affine2D xf = pressed ? m_jelly.affine(knob, 0.80f, 1.22f, 0.86f, 1.10f) : m_jelly.affine(knob);
 
     // Shadow follows the deformed silhouette (small blur, so its bounds are enough).
     float minX = 1e9f, minY = 1e9f, maxX = -1e9f, maxY = -1e9f;
@@ -212,34 +212,16 @@ void ToggleView::draw(Painter& p) {
         maxY = std::max(maxY, q.y);
     }
     const Rect bounds{minX, minY, maxX - minX, maxY - minY};
-    const float gs1 = std::clamp(m_jelly.x, 0.72f, 1.26f);
-    const float gs2 = std::clamp(m_jelly.y, 0.86f, pressed ? 1.20f : 1.04f);
     // Physical elevation: stronger soft shadow when the knob sits on the neutral OFF track.
     const float shadowA = 0.15f + (1.0f - on) * (dark ? 0.14f : 0.09f);
     p.drawShadow(bounds, std::min(bounds.width, bounds.height) * 0.48f, Color::black(shadowA), 3.0f, {0, 1.5f});
 
-    if (pressed) {
-        // CSS switch:active > slider: the bead turns into a liquid-glass capsule. It keeps a faint
-        // body and a full bright inset rim (checked: rgba(255,255,255,.25); unchecked: glass), so
-        // the 1.20 x 1.04 jelly growth under the pointer is clearly visible instead of vanishing.
-        const Color body = m_on ? Color::white(0.25f) : Color::white(dark ? 0.10f : 0.16f);
-        p.fillRoundedRectAffine(knob, CornerRadii(knobRadius), body, Color::transparent(), 0, xf);
-        const float inset = 0.7f;
-        const Color rim = m_on ? Color::white(dark ? 0.52f : 0.82f) : Color::white(dark ? 0.40f : 0.66f);
-        const float lw = 1.1f * std::max(0.8f, std::min(gs1, gs2));
-        p.strokeRoundedRectAffine(knob.inset(inset), CornerRadii(std::max(1.0f, knobRadius - inset)), rim, lw, xf);
-        const float straight = std::max(0.0f, knob.width * 0.5f - knobRadius * 0.85f);
-        const Point t0 = xf.apply({centerX - straight, knob.top() + 2.2f});
-        const Point t1 = xf.apply({centerX + straight, knob.top() + 2.2f});
-        p.drawLine(t0, t1, Color::white(dark ? 0.55f : 0.85f), 1.0f * std::max(0.8f, std::min(gs1, gs2)));
-    } else {
-        p.fillRoundedRectAffine(knob, CornerRadii(knobRadius), Color::white(),
-                                dark ? Color::white(0.16f) : Color::black(0.06f), 0.5f, xf);
-        if (xf.isIdentity()) {
-            p.pushClip({knob.x, knob.y, knob.width, knob.height * 0.5f});
-            p.strokeRoundedRect(knob.inset(0.5f), knobRadius - 0.5f, Color::white(dark ? 0.20f : 0.90f), 0.6f);
-            p.popClip();
-        }
+    p.fillRoundedRectAffine(knob, CornerRadii(knobRadius), Color::white(),
+                            dark ? Color::white(0.16f) : Color::black(0.06f), 0.5f, xf);
+    if (xf.isIdentity()) {
+        p.pushClip({knob.x, knob.y, knob.width, knob.height * 0.5f});
+        p.strokeRoundedRect(knob.inset(0.5f), knobRadius - 0.5f, Color::white(dark ? 0.20f : 0.90f), 0.6f);
+        p.popClip();
     }
 
     if (!m_label.empty()) {

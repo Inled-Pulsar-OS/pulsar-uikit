@@ -163,11 +163,11 @@ struct ThemeMetrics {
     float spacingLarge = 20;
 
     float toggleWidth = 42;
-    float toggleHeight = 18;
+    float toggleHeight = 24;
     float checkboxSize = 15;
     float sliderTrackHeight = 5;
-    float sliderKnobWidth = 22;   ///< compact rest handle squircle
-    float sliderKnobHeight = 18;
+    float sliderKnobWidth = 26;   ///< white pill thumb (macOS / iOS proportions)
+    float sliderKnobHeight = 16;
     float scrollbarWidth = 7;
 
     float animationFast = 0.15f;   ///< seconds
