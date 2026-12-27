@@ -7,6 +7,8 @@
 
 namespace uikit {
 
+/// Horizontal slider. The thumb is a white pill; while it is held or dragged it grows and turns into a lens of glass
+/// of the same shape (`Material::Knob`), cross-fading back to white on release (about 0.16 s; instant with reduce-motion).
 class SliderView : public ControlView {
 public:
     SliderView(float value, float min, float max);
@@ -24,6 +26,14 @@ public:
     void onPointerMove(const PointerEvent& e) override;
     void onPointerUp(const PointerEvent& e) override;
     bool onKeyDown(const KeyEvent& e) override;
+
+    /// Test and screenshot hook: keeps the thumb in its held (glass) state without a pointer.
+    void holdForTesting(bool held) {
+        m_forceHeld = held;
+        invalidate();
+    }
+    /// Thumb glass amount now: 0 = opaque white pill, 1 = glass.
+    [[nodiscard]] float thumbGlass() const { return m_glass.value(now()); }
 
 protected:
     void focusRingShape(Rect& rect, CornerRadii& radii) const override;
@@ -57,6 +67,8 @@ private:
     float m_animFrom = 0;
     float m_animTo = 0;
     double m_animStart = 0;
+    bool m_forceHeld = false;
+    Animated<float> m_glass{0.0f};  // white pill -> glass cross-fade while held
     Animated<float> m_visual;  // springs after programmatic value changes
     std::function<void(float)> m_onChange;
 };

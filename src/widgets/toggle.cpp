@@ -5,6 +5,7 @@
 #include <cmath>
 
 #include "../render/font.hpp"
+#include "thumb_glass.hpp"
 #include "uikit/app.hpp"
 #include "uikit/painter.hpp"
 #include "uikit/widgets/checkbox.hpp"
@@ -158,6 +159,20 @@ void ToggleView::onPointerUp(const PointerEvent& e) {
     invalidate();
 }
 
+void ToggleView::holdForTesting(bool held) {
+    m_forceHeld = held;
+    if (!m_leftDown) {
+        // Same press / release spring the pointer would start.
+        m_jelly.setAmount(jellyAmount());
+        if (held)
+            m_jelly.pull(1.200f, 1.320f, 700.0f, 8.0f);
+        else
+            m_jelly.pull(1.0f, 1.0f, 620.0f, 11.0f);
+        m_springT = now();
+    }
+    invalidate();
+}
+
 void ToggleView::draw(Painter& p) {
     const Theme& t = theme();
     const auto& c = t.colors;
@@ -197,7 +212,7 @@ void ToggleView::draw(Painter& p) {
     const float centerY = track.center().y;
     const Rect knob{centerX - kKnobWidth * 0.5f, centerY - kKnobHeight * 0.5f, kKnobWidth, kKnobHeight};
     const float knobRadius = kKnobHeight * 0.5f;
-    const bool pressed = m_leftDown;
+    const bool pressed = m_leftDown || m_forceHeld;
     // Pressed: the same white pill, stretched wider and a little taller (never past the track).
     const Affine2D xf = pressed ? m_jelly.affine(knob, 0.80f, 1.22f, 0.86f, 1.10f) : m_jelly.affine(knob);
 
@@ -214,15 +229,26 @@ void ToggleView::draw(Painter& p) {
     const Rect bounds{minX, minY, maxX - minX, maxY - minY};
     // Physical elevation: stronger soft shadow when the knob sits on the neutral OFF track.
     const float shadowA = 0.15f + (1.0f - on) * (dark ? 0.14f : 0.09f);
-    p.drawShadow(bounds, std::min(bounds.width, bounds.height) * 0.48f, Color::black(shadowA), 3.0f, {0, 1.5f});
+    // White pill -> glass while held (same shape, only the material changes), back to white on release.
+    detail::thumbGlassTo(m_glass, pressed, tNow);
+    const float glass = std::clamp(sample(m_glass), 0.0f, 1.0f);
+    // Exterior shadow: it never shows through the glass.
+    p.drawShadow(bounds, std::min(bounds.width, bounds.height) * 0.48f, Color::black(shadowA), 3.0f, {0, 1.5f}, 0,
+                 true);
 
-    p.fillRoundedRectAffine(knob, CornerRadii(knobRadius), Color::white(),
-                            dark ? Color::white(0.16f) : Color::black(0.06f), 0.5f, xf);
-    if (xf.isIdentity()) {
-        p.pushClip({knob.x, knob.y, knob.width, knob.height * 0.5f});
-        p.strokeRoundedRect(knob.inset(0.5f), knobRadius - 0.5f, Color::white(dark ? 0.20f : 0.90f), 0.6f);
-        p.popClip();
+    if (glass < 0.999f) {
+        p.pushOpacity(1.0f - glass);
+        p.fillRoundedRectAffine(knob, CornerRadii(knobRadius), Color::white(),
+                                dark ? Color::white(0.16f) : Color::black(0.06f), 0.5f, xf);
+        if (xf.isIdentity()) {
+            p.pushClip({knob.x, knob.y, knob.width, knob.height * 0.5f});
+            p.strokeRoundedRect(knob.inset(0.5f), knobRadius - 0.5f, Color::white(dark ? 0.20f : 0.90f), 0.6f);
+            p.popClip();
+        }
+        p.popOpacity();
     }
+    // The jelly is a stretch along the drag (axis-aligned for a switch), so the lens takes the deformed bounds.
+    detail::drawThumbGlass(p, t, bounds, glass);
 
     if (!m_label.empty()) {
         Rect cr = contentRect();

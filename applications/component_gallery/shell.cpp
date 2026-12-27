@@ -19,6 +19,13 @@ namespace gallery {
 
 namespace {
 
+/// Puts every slider and switch under `w` in (or out of) the held state; used by --hold for documentation captures.
+void holdThumbs(Widget& w, bool held) {
+    if (auto* s = dynamic_cast<SliderView*>(&w)) s->holdForTesting(held);
+    if (auto* t = dynamic_cast<ToggleView*>(&w)) t->holdForTesting(held);
+    for (const auto& c : w.children()) holdThumbs(*c, held);
+}
+
 struct LanguageChoice {
     const char* code;
     const char* name;  // native names are never translated
@@ -109,6 +116,7 @@ private:
     Element homeContent();
     void show(const std::string& id, bool record = true);
     void rebuildCurrent();
+    void applyHold();
     void buildToolbar();
     Element settingsPopoverContent();
     void rebuildSidebar(const std::string& filter);
@@ -168,6 +176,7 @@ void Shell::start() {
         auto content = ScrollView(page).fillWidth();
         m_detail = content.node();
         m_window.setContent(content);
+        applyHold();
         if (p && p->autoOpen != AutoOpen::None) {
             const AutoOpen kind = p->autoOpen;
             m_app.after(0.25, [this, kind] { openFirstOverlay(*m_detail, kind); });
@@ -265,9 +274,22 @@ void Shell::show(const std::string& id, bool record) {
     auto scroll = ScrollView(pageContent(*page)).scrollEdge(ScrollEdgeStyle::Soft, 28);
     m_detail = scroll.node();
     m_split->setDetail(scroll);
+    applyHold();
     if (page->autoOpen != AutoOpen::None && !m_options.screenshot.empty()) {
         const AutoOpen kind = page->autoOpen;
         m_app.after(0.3, [this, kind] { openFirstOverlay(*m_detail, kind); });
+    }
+}
+
+void Shell::applyHold() {
+    if (!m_options.hold || !m_detail) return;
+    // Capture aid: keep every slider and switch in its held state (thumb turned into glass).
+    holdThumbs(*m_detail, true);
+    if (m_options.releaseAfter > 0) {
+        std::weak_ptr<Widget> root = m_detail;
+        m_app.after(m_options.releaseAfter, [root] {
+            if (auto w = root.lock()) holdThumbs(*w, false);
+        });
     }
 }
 

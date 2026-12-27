@@ -10,7 +10,7 @@ Shared base for two-state controls with an optional text label (switch, checkbox
 
 ## `ToggleView` (the node)
 
-macOS switch with jelly knob: solid track, knob grows and stretches while held/dragged.
+macOS switch with jelly knob: solid track; while held or dragged the white pill knob grows, stretches (jelly) and turns into a lens of glass of the same shape (`Material::Knob`), cross-fading back to white on release (about 0.16 s; instant with reduce-motion).
 
 ## `Toggle` (the builder you use in application code)
 

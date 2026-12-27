@@ -3,12 +3,22 @@
 > Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
 
 Jelly is the gelatin-like response of the stock controls. A button squashes under the pointer and wobbles back when
-released, a switch knob swells and stretches while you drag it, a slider thumb swells as a white pill, the window's
+released, a switch knob swells and stretches while you drag it, a slider thumb swells as a pill and, like the switch knob, turns from opaque white into glass while held, the window's
 traffic lights stretch towards the pointer and [spring](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22spring%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[spring|spring]]--> back, popovers and the segmented control overshoot a little.
 
 The effect was **designed by Angelo Mario Pavia** ([@Agnell02010](https://github.com/Agnell02010)) for the Pulsar OS
 GTK theme (`pulsaros-gtk-jelly`, a patched GTK 4 with anisotropic spring physics) and ported to uikit from his
 version of the toolkit. The spring constants in the stock [widgets](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22widget%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[widget|widgets]]--> are his.
+
+## Held: white pill to glass
+
+Slider thumbs and switch knobs are opaque white pills at rest. While held or dragged they grow (and stretch, with jelly
+on) and turn into a lens of glass of the same pill shape, which refracts the track and whatever is behind them; on
+release they cross-fade back to white (0.16 s, both ways). With reduce-motion the swap is instant but the glass still
+shows while held; with reduce-transparency the lens is a solid pill.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/components/slider-held-dark.png"><img alt="slider held: glass thumbs" src="images/components/slider-held.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/components/toggle-held-dark.png"><img alt="switch held: glass knobs" src="images/components/toggle-held.png"></picture>
 
 ## It costs nothing at rest
 

@@ -6,6 +6,8 @@ Header: `#include <uikit/widgets/slider.hpp>`
 
 ## `SliderView` (the node)
 
+Horizontal slider. The thumb is a white pill; while it is held or dragged it grows and turns into a lens of glass of the same shape (`Material::Knob`), cross-fading back to white on release (about 0.16 s; instant with reduce-motion).
+
 ## `Slider` (the builder you use in application code)
 
 ```cpp

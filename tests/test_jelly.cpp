@@ -330,3 +330,77 @@ TEST_CASE("jelly widgets: a press, drag and release leave the control idle (no p
     host.clock += 5.0;
     CHECK(host.redraws == settled);
 }
+
+// --- Glass thumb: white pill -> lens of glass while held ------------------------------------------
+
+#include "widgets/thumb_glass.hpp"
+
+TEST_CASE("glass thumb: smooth fade both ways, same duration") {
+    JellyEnv env;
+    Animated<float> g{0.0f};
+    detail::thumbGlassTo(g, true, 10.0);  // pressed
+    CHECK(g.value(10.0) == doctest::Approx(0.0f));
+    const float mid = g.value(10.0 + detail::kThumbGlassFade * 0.5);
+    CHECK(mid > 0.1f);
+    CHECK(mid < 0.99f);
+    CHECK(g.value(10.0 + detail::kThumbGlassFade + 0.001) == doctest::Approx(1.0f));
+    float prev = -1.0f;
+    for (int i = 0; i <= 20; ++i) {  // monotonic, no overshoot (opacity must stay in 0..1)
+        const float v = g.value(10.0 + detail::kThumbGlassFade * i / 20.0);
+        CHECK(v >= prev - 1e-5f);
+        CHECK(v <= 1.0f);
+        prev = v;
+    }
+    detail::thumbGlassTo(g, false, 11.0);  // released
+    CHECK(g.value(11.0) == doctest::Approx(1.0f));
+    const float back = g.value(11.0 + detail::kThumbGlassFade * 0.5);
+    CHECK(back > 0.01f);
+    CHECK(back < 0.9f);
+    CHECK(g.value(11.0 + detail::kThumbGlassFade + 0.001) == doctest::Approx(0.0f));
+}
+
+TEST_CASE("glass thumb: reduce-motion swaps instantly but the glass still shows while held") {
+    JellyEnv env;
+    setenv("UIKIT_REDUCE_MOTION", "1", 1);
+    reloadForTesting(true);
+    REQUIRE(reducedMotion());
+    Animated<float> g{0.0f};
+    detail::thumbGlassTo(g, true, 5.0);
+    CHECK(g.value(5.0) == doctest::Approx(1.0f));
+    CHECK_FALSE(g.isAnimating(5.0));
+    detail::thumbGlassTo(g, false, 6.0);
+    CHECK(g.value(6.0) == doctest::Approx(0.0f));
+}
+
+TEST_CASE("glass thumb: the lens is a real material in light and dark, with no shadow of its own") {
+    for (Appearance a : {Appearance::Light, Appearance::Dark}) {
+        Theme t = Theme::make(a);
+        const MaterialStyle s = detail::thumbGlassStyle(t);
+        CHECK(s.bezelWidth > 0);  // refracts what is behind
+        CHECK(s.refraction > 0);
+        CHECK(s.shadowOpacity == doctest::Approx(0.0f));  // the pill shadow is drawn once by the widget
+        CHECK(s.border.a > 0);                            // thin rim
+        CHECK(s.tint.a < 0.5f);                           // translucent, not a white fill
+    }
+}
+
+TEST_CASE("glass thumb: hold hook leaves the value alone and the control keeps working") {
+    JellyEnv env;
+    test::TestHost host;
+    bool last = false;
+    auto toggle = Toggle("x").onChange([&](bool on) { last = on; });
+    host.attach(toggle.node(), {200, 30});
+    toggle->holdForTesting(true);
+    CHECK_FALSE(toggle.on());
+    CHECK(toggle->knobGlass() == doctest::Approx(0.0f));  // the fade only advances while drawing
+    toggle->holdForTesting(false);
+    toggle->onKeyDown(KeyEvent{Key::Space});
+    CHECK(toggle.on());
+    CHECK(last);
+
+    auto slider = Slider(0.5f);
+    host.attach(slider.node(), {200, 30});
+    slider->holdForTesting(true);
+    CHECK(slider.value() == doctest::Approx(0.5f));
+    CHECK(slider->thumbGlass() == doctest::Approx(0.0f));
+}

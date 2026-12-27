@@ -184,7 +184,7 @@ pub fn is_ui_thread() -> bool {
     unsafe { sys::uikit_is_ui_thread() }
 }
 
-/// The version of the pulsar-uikit release that provides the library, e.g. `"0.5.3"`.
+/// The version of the pulsar-uikit release that provides the library, e.g. `"0.5.4"`.
 pub fn library_version() -> String {
     unsafe { string_from(sys::uikit_version_string()) }
 }

@@ -35,7 +35,9 @@ protected:
     std::function<void(bool)> m_onChange;
 };
 
-/// macOS switch with jelly knob: solid track, knob grows and stretches while held/dragged.
+/// macOS switch with jelly knob: solid track; while held or dragged the white pill knob grows, stretches (jelly) and
+/// turns into a lens of glass of the same shape (`Material::Knob`), cross-fading back to white on release (about 0.16 s;
+/// instant with reduce-motion).
 class ToggleView : public BooleanControlView {
 public:
     using BooleanControlView::BooleanControlView;
@@ -44,6 +46,11 @@ public:
     bool onPointerDown(const PointerEvent& e) override;
     void onPointerMove(const PointerEvent& e) override;
     void onPointerUp(const PointerEvent& e) override;
+
+    /// Test and screenshot hook: keeps the knob in its held (glass) state without a pointer.
+    void holdForTesting(bool held);
+    /// Knob glass amount now: 0 = opaque white pill, 1 = glass.
+    [[nodiscard]] float knobGlass() const { return m_glass.value(now()); }
 
 protected:
     void focusRingShape(Rect& rect, CornerRadii& radii) const override;
@@ -63,6 +70,8 @@ private:
     float m_dragStart = 0;
     bool m_leftDown = false;
     bool m_dragging = false;
+    bool m_forceHeld = false;
+    Animated<float> m_glass{0.0f};  // white pill -> glass cross-fade while held
 };
 
 class Toggle : public WidgetHandle<Toggle, ToggleView> {

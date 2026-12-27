@@ -4,6 +4,7 @@
 #include <cmath>
 
 #include "uikit/app.hpp"
+#include "thumb_glass.hpp"
 #include "uikit/painter.hpp"
 
 namespace uikit {
@@ -168,7 +169,7 @@ void SliderView::draw(Painter& p) {
     const float norm = grabbing ? std::clamp(m_dragVelocity / 1800.0f, 0.0f, 1.0f) : 0.0f;
     const float amount = jellyAmount();  // 0 = no jelly: the pill still grows smoothly while held
     const float stretch = grabbing ? 0.32f * norm : 0.0f;
-    const float held = grabbing || m_sliding ? 1.0f : 0.0f;
+    const float held = grabbing || m_sliding || m_forceHeld ? 1.0f : 0.0f;
     const float targetX = 1.0f + held * (0.14f + (0.10f + stretch) * amount);
     const float targetY = 1.0f + held * (0.14f + (0.04f - stretch * 0.72f) * amount);
     m_sx.step(targetX, dt, 620.0f, 12.0f);
@@ -182,11 +183,21 @@ void SliderView::draw(Painter& p) {
                      base.width * sx, base.height * sy};
     const float r = thumb.height * 0.5f;
     const float lift = std::clamp((sy - 1.0f) / 0.14f, 0.0f, 1.0f);  // a bigger pill floats a little higher
-    p.drawShadow(thumb, r, Color::black((dark ? 0.42f : 0.22f) + 0.06f * lift), 3.5f + 1.5f * lift, {0, 1.5f});
-    p.fillRoundedRect(thumb, r, Color::white(), dark ? Color::white(0.16f) : Color::black(0.07f), 0.5f);
-    p.pushClip({thumb.x, thumb.y, thumb.width, thumb.height * 0.5f});
-    p.strokeRoundedRect(thumb.inset(0.5f), r - 0.5f, Color::white(dark ? 0.22f : 0.92f), 0.7f);
-    p.popClip();
+    // White pill -> glass while held (same shape, only the material changes), back to white on release.
+    detail::thumbGlassTo(m_glass, grabbing || m_sliding || m_forceHeld, tNow);
+    const float glass = std::clamp(sample(m_glass), 0.0f, 1.0f);
+    // Exterior shadow: it never shows through the glass.
+    p.drawShadow(thumb, r, Color::black((dark ? 0.42f : 0.22f) + 0.06f * lift), 3.5f + 1.5f * lift, {0, 1.5f}, 0,
+                 true);
+    if (glass < 0.999f) {
+        p.pushOpacity(1.0f - glass);
+        p.fillRoundedRect(thumb, r, Color::white(), dark ? Color::white(0.16f) : Color::black(0.07f), 0.5f);
+        p.pushClip({thumb.x, thumb.y, thumb.width, thumb.height * 0.5f});
+        p.strokeRoundedRect(thumb.inset(0.5f), r - 0.5f, Color::white(dark ? 0.22f : 0.92f), 0.7f);
+        p.popClip();
+        p.popOpacity();
+    }
+    detail::drawThumbGlass(p, t, thumb, glass);
 
     // Frames only while something still moves: the handle springs, the capsule growth, the trough slide, a value
     // glide, or the pointer-speed estimate decaying while the pointer rests on a held handle. Nothing at rest.

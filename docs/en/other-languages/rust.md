@@ -44,7 +44,7 @@ cargo add --path /path/to/pulsar-uikit/bindings/rust/pulsar-uikit
 
 ```toml
 [dependencies]
-pulsar-uikit = { version = "0.5.3", path = "/path/to/pulsar-uikit/bindings/rust/pulsar-uikit" }
+pulsar-uikit = { version = "0.5.4", path = "/path/to/pulsar-uikit/bindings/rust/pulsar-uikit" }
 ```
 
 Paste the code below into `src/main.rs` and run `cargo run`. This route was tested end to end: create the project, add the dependency, compile and link.
@@ -175,7 +175,7 @@ The widgets of this crate cannot be moved to another thread (the compiler preven
 
 ## 9. If something fails
 
-* **`warning: pulsar-uikit-sys@0.5.3: pkg-config could not find uikit-c; linking -luikit_c from the default paths. Install the pulsar-uikit package, or set UIKIT_C_LIB_DIR / PKG_CONFIG_PATH.`**, followed by **`ld.lld: error: unable to find library -luikit_c`**: the compiler cannot find the library. Install the package or export `UIKIT_C_LIB_DIR` as in section 2.
+* **`warning: pulsar-uikit-sys@0.5.4: pkg-config could not find uikit-c; linking -luikit_c from the default paths. Install the pulsar-uikit package, or set UIKIT_C_LIB_DIR / PKG_CONFIG_PATH.`**, followed by **`ld.lld: error: unable to find library -luikit_c`**: the compiler cannot find the library. Install the package or export `UIKIT_C_LIB_DIR` as in section 2.
 * **`error while loading shared libraries: libuikit_c.so.1: cannot open shared object file`** when *running*: it compiled fine, but at start-up the program does not know where the library is. Export `LD_LIBRARY_PATH` (only if you use an uninstalled copy).
 * **`error[E0599]: no method named 'handle' found for enum 'std::result::Result<T, E>'`**: you left out the `?` after `App::new(...)`. Without it you hold the `Result` box, not the app. Add the `?`.
 * **No screen** (SSH, container): the program ends with a `NoDisplay` error. Run it on the desktop; for tests there is `tests/isolated-session.sh`, which uses a virtual graphics server ([Xvfb](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%22Xvfb%22%20is%20on%20Linux%20when%20I%20develop%20programs%2C%20with%20a%20real-life%20analogy%20and%20the%20most%20basic%20example%20commands. "Explain it with Google's AI (AI Mode)")<!--[[xvfb|Xvfb]]-->).

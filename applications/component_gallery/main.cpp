@@ -22,7 +22,7 @@ namespace {
 
 void usage() {
     std::puts(
-        "usage: uikit-gallery [--page <id>] [--screenshot <file.png>] [--appearance light|dark] [--accent <name>]\n                     [--lang <code>] [--size WxH] [--bare] [--no-jelly] [--delay <s>]\n       uikit-gallery --list-pages | --check | --help");
+        "usage: uikit-gallery [--page <id>] [--screenshot <file.png>] [--appearance light|dark] [--accent <name>]\n                     [--lang <code>] [--size WxH] [--bare] [--no-jelly] [--delay <s>]\n                     [--hold [--release-after <s>]]\n       uikit-gallery --list-pages | --check | --help");
 }
 
 int checkPages() {
@@ -73,6 +73,8 @@ int main(int argc, char** argv) {
         else if (a == "--lang") o.language = value();
         else if (a == "--bare") o.bare = true;
         else if (a == "--no-jelly") o.noJelly = true;
+        else if (a == "--hold") o.hold = true;
+        else if (a == "--release-after") o.releaseAfter = std::atof(value().c_str());
         else if (a == "--delay") o.delay = std::atof(value().c_str());
         else if (a == "--size") {
             const std::string v = value();
