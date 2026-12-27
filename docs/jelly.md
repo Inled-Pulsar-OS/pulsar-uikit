@@ -3,7 +3,7 @@
 > Reference page. New to programming? Start with the [beginner path](en/README.md) (English) or the [ruta para principiantes](es/README.md) (español); every technical word links to the [glossary](en/glossary.md).
 
 Jelly is the gelatin-like response of the stock controls. A button squashes under the pointer and wobbles back when
-released, a switch knob swells and stretches while you drag it, a slider grows a glass capsule, the window's
+released, a switch knob swells and stretches while you drag it, a slider thumb swells as a white pill, the window's
 traffic lights stretch towards the pointer and [spring](https://www.google.com/search?udm=50&q=I%27m%20learning%20to%20build%20desktop%20apps%20with%20uikit%2C%20a%20C%2B%2B%20GUI%20library.%20Explain%20like%20I%27m%20a%20beginner%20what%20%22spring%22%20is%20in%20a%20graphical%20interface%2C%20with%20an%20analogy%20and%20a%20very%20simple%20C%2B%2B%20example. "Explain it with Google's AI (AI Mode)")<!--[[spring|spring]]--> back, popovers and the segmented control overshoot a little.
 
 The effect was **designed by Angelo Mario Pavia** ([@Agnell02010](https://github.com/Agnell02010)) for the Pulsar OS
