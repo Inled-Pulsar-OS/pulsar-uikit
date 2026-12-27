@@ -74,7 +74,7 @@ To check that everything is in place:
 PYTHONPATH=bindings/python python3 -c "import pulsar_uikit; print(pulsar_uikit.library_version())"
 ```
 
-It must print a version number (for example `0.5.0`).
+It must print a version number (for example `0.5.3`).
 
 ## 3. Hello world, line by line
 

@@ -4,7 +4,7 @@ Three version numbers exist; they move independently.
 
 | What | Where | Example | Changes when |
 |---|---|---|---|
-| The toolkit | `uikit_version_string()`, `pulsar-uikit` package | `0.5.0` | every release |
+| The toolkit | `uikit_version_string()`, `pulsar-uikit` package | `0.5.3` | every release |
 | The C++ ABI | `libuikit.so.0` (soname) | `0` | C++ ABI breaks (not covered by this page) |
 | The **C ABI** | `UIKIT_C_ABI_VERSION`, `libuikit_c.so.<major>` | `1.0` | see below |
 
@@ -47,7 +47,7 @@ A breaking change makes a new major: the header says `UIKIT_C_ABI_VERSION_MAJOR 
 version follows (`find_package(uikit-c 2.0)`), and `libuikit_c.so.1` may be shipped next to it for a while by a compat package.
 
 The CMake package `uikit-c` has version **1.0**, the C ABI version, with `SameMajorVersion` compatibility. The
-pkg-config file `uikit-c.pc` reports the toolkit's version (`pkg-config --modversion uikit-c` is `0.5.0`) and the C ABI
+pkg-config file `uikit-c.pc` reports the toolkit's version (`pkg-config --modversion uikit-c` is `0.5.3`) and the C ABI
 as a variable: `pkg-config --variable=abi_version uikit-c` is `1.0`.
 
 ## What the guard rails are
